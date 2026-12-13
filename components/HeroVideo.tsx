@@ -40,37 +40,6 @@ const fadeUp = {
   },
 };
 
-/*
- * Christmas 2026 only (rendered when useChristmasSeason() is true).
- * Santa hat sits on the top tip of the script "E" — the wordmark's highest
- * point, ~46% across the logo image — tilted -15deg.
- */
-function SantaHat() {
-  return (
-    <svg
-      aria-hidden
-      viewBox="0 0 40 40"
-      className="pointer-events-none absolute"
-      style={{
-        height: "clamp(26px, 5vmin, 36px)",
-        width: "auto",
-        left: "46%",
-        top: 0,
-        transform: "translate(-50%, -62%) rotate(-15deg)",
-        transformOrigin: "50% 100%",
-        filter: "drop-shadow(0 1px 2px rgba(0,0,0,0.35))",
-      }}
-    >
-      {/* red cone, tip bending to the left */}
-      <path d="M8 31 C10 20 13 11 6 7 C16 5 27 13 33 31 Z" fill="#CC2200" />
-      {/* white fur band */}
-      <rect x="4" y="29" width="32" height="7" rx="3.5" fill="#FFFFFF" />
-      {/* pompom */}
-      <circle cx="6" cy="7" r="4" fill="#FFFFFF" />
-    </svg>
-  );
-}
-
 // Fixed per-flake settings (no Math.random, so renders are stable).
 const SNOWFLAKES = [
   { left: 4, size: 4, duration: 11, delay: 0, opacity: 0.5 },
@@ -182,18 +151,15 @@ export default function HeroVideo() {
           />
           {/* The wordmark is the page's H1; the sr-only text gives it keywords. */}
           <h1>
-            <span className="relative inline-block overflow-visible align-top">
-              <Image
-                src="/images/logo.png"
-                alt="Ellaina"
-                width={640}
-                height={230}
-                priority
-                style={{ height: "clamp(170px, 28vmin, 480px)", width: "auto" }}
-                className="block object-contain brightness-0 invert"
-              />
-              {festive && <SantaHat />}
-            </span>
+            <Image
+              src="/images/logo.png"
+              alt="Ellaina"
+              width={640}
+              height={230}
+              priority
+              style={{ height: "clamp(170px, 28vmin, 480px)", width: "auto" }}
+              className="block object-contain brightness-0 invert"
+            />
             <span className="sr-only">
               {lang === "el"
                 ? " — Εξαιρετικό Παρθένο Ελαιόλαδο από την Ελλάδα"

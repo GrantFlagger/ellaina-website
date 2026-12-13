@@ -11,6 +11,39 @@ import { useCart } from "@/context/CartContext";
 import { useAuth } from "@/context/AuthContext";
 import { CUSTOMER_AUTH_ENABLED, PRODUCT_PURCHASES_ENABLED } from "@/lib/availability";
 import { translations } from "@/lib/translations";
+import { useChristmasSeason } from "@/lib/useChristmasSeason";
+
+/*
+ * Christmas 2026 only (rendered when useChristmasSeason() is true).
+ * Small Santa hat on the navbar wordmark: sits on the top tip of the script
+ * "E" (the wordmark's highest point, ~46% across logo.png), tilted -15deg.
+ * Not affected by the logo's invert/brightness filter, so it stays red.
+ */
+function SantaHat() {
+  return (
+    <svg
+      aria-hidden
+      viewBox="0 0 40 40"
+      className="pointer-events-none absolute"
+      style={{
+        height: "clamp(20px, 3vmin, 28px)",
+        width: "auto",
+        left: "46%",
+        top: 0,
+        transform: "translate(-50%, -55%) rotate(-15deg)",
+        transformOrigin: "50% 100%",
+        filter: "drop-shadow(0 1px 1.5px rgba(0,0,0,0.3))",
+      }}
+    >
+      {/* red cone, tip bending to the left */}
+      <path d="M8 31 C10 20 13 11 6 7 C16 5 27 13 33 31 Z" fill="#CC2200" />
+      {/* white fur band */}
+      <rect x="4" y="29" width="32" height="7" rx="3.5" fill="#FFFFFF" />
+      {/* pompom */}
+      <circle cx="6" cy="7" r="4" fill="#FFFFFF" />
+    </svg>
+  );
+}
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -26,6 +59,7 @@ export default function Navbar() {
   const { user, isAuthenticated } = useAuth();
   const t = translations[lang].nav;
   const pathname = usePathname();
+  const festive = useChristmasSeason();
 
   const ABOUT_GROUP = [
     { label: lang === "el" ? "Οι αξίες μας" : "Our values", href: "/about" },
@@ -132,14 +166,17 @@ export default function Navbar() {
               className={`h-9 md:h-10 w-auto object-contain transition-opacity duration-300 group-hover:opacity-75 ${logoFilter}`}
               aria-hidden
             />
-            <Image
-              src="/images/logo.png"
-              alt="Ellaina"
-              width={297}
-              height={129.6}
-              className={`h-12 md:h-14 w-auto object-contain transition-opacity duration-300 group-hover:opacity-80 ${logoFilter}`}
-              priority
-            />
+            <span className="relative inline-block overflow-visible">
+              <Image
+                src="/images/logo.png"
+                alt="Ellaina"
+                width={297}
+                height={129.6}
+                className={`block h-12 md:h-14 w-auto object-contain transition-opacity duration-300 group-hover:opacity-80 ${logoFilter}`}
+                priority
+              />
+              {festive && <SantaHat />}
+            </span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-1.5">
@@ -373,7 +410,7 @@ export default function Navbar() {
           >
             <nav className="flex flex-col px-5 pt-3 pb-6 gap-0">
               {/* About group — collapsible accordion on mobile */}
-              {CUSTOMER_AUTH_ENABLED && <motion.div
+              <motion.div
                 initial={{ opacity: 0, x: -12 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.2 }}
@@ -417,7 +454,7 @@ export default function Navbar() {
                     </motion.div>
                   )}
                 </AnimatePresence>
-              </motion.div>}
+              </motion.div>
 
               {/* Shop + Benefits */}
               {NAV_LINKS.map((link, i) => {
@@ -510,7 +547,8 @@ export default function Navbar() {
                 </Link>
               </motion.div>
 
-              {/* Profile — straight link, mobile */}
+              {/* Profile — straight link, mobile (only when accounts are enabled) */}
+              {CUSTOMER_AUTH_ENABLED && (
               <motion.div
                 initial={{ opacity: 0, x: -12 }}
                 animate={{ opacity: 1, x: 0 }}
@@ -534,6 +572,7 @@ export default function Navbar() {
                     : (lang === "el" ? "Σύνδεση / Εγγραφή" : "Sign in / Register")}
                 </Link>
               </motion.div>
+              )}
 
               <motion.div
                 initial={{ opacity: 0, x: -12 }}
