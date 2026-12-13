@@ -42,7 +42,7 @@ export default function Navbar() {
   // so the on-page order is: About us → Shop → Benefits → B2B → Contact.
   const NAV_LINKS = [
     { label: t.products, href: "/shop" },
-    { label: lang === "el" ? "Οφέλη & Συνταγές" : "Benefits & Recipes", href: "/benefits" },
+    { label: lang === "el" ? "Οφέλη" : "Benefits", href: "/benefits" },
     { label: t.recipes, href: "/cookbook" },
   ] as const;
 

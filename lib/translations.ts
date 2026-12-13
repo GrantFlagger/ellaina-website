@@ -147,7 +147,7 @@ const en = {
     heroLine:        'The festive table with Ellaina',
     cookbookHeading: 'Christmas recipes',
     cookbookNote:    'Ideas for the festive table, finished with a drizzle of good oil.',
-    shopTagline:     'The perfect festive gift',
+    shopTagline:     'A festive gift — coming soon',
   },
   checkoutPage: {
     eyebrow:       "Order",
@@ -316,7 +316,7 @@ const el: typeof en = {
     heroLine:        'Γιορτινό τραπέζι με Ellaina',
     cookbookHeading: 'Χριστουγεννιάτικες συνταγές',
     cookbookNote:    'Ιδέες για το γιορτινό τραπέζι, με μια γενναιόδωρη σταγόνα καλό λάδι.',
-    shopTagline:     'Ιδανικό γιορτινό δώρο',
+    shopTagline:     'Γιορτινό δώρο — σύντομα διαθέσιμο',
   },
   checkoutPage: {
     eyebrow:       "Παραγγελία",
