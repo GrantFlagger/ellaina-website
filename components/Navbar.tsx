@@ -402,11 +402,11 @@ export default function Navbar() {
         {mobileOpen && (
           <motion.div
             key="mobile-menu"
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.28, ease: [0.4, 0, 0.2, 1] }}
-            className="md:hidden overflow-hidden bg-cream dark:bg-night border-t border-light dark:border-white/10"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.22, ease: [0.4, 0, 0.2, 1] }}
+            className="md:hidden fixed left-0 right-0 top-20 h-[calc(100dvh-5rem)] overflow-y-auto bg-cream dark:bg-night border-t border-light dark:border-white/10 z-40"
           >
             <nav className="flex flex-col px-5 pt-3 pb-6 gap-0">
               {/* About group — collapsible accordion on mobile */}

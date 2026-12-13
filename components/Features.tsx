@@ -94,7 +94,7 @@ export default function Features() {
               <h3 className="font-heading text-[1.05rem] font-semibold leading-snug text-cream">
                 {feature.title}
               </h3>
-              <p className="mt-2.5 font-body text-[0.8125rem] leading-[1.65] text-cream/60">
+              <p className="mt-2.5 font-body text-sm leading-[1.65] text-cream/75">
                 {feature.description}
               </p>
             </motion.div>

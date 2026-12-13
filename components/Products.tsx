@@ -165,10 +165,10 @@ function ProductCard({ size }: { size: ProductSize }) {
           <h3 className="font-heading text-[1.05rem] font-semibold leading-snug text-bark dark:text-cream">
             {name}
           </h3>
-          <p className="mt-0.5 font-body text-xs font-semibold uppercase tracking-widest text-bark/35 dark:text-cream/35">
+          <p className="mt-0.5 font-body text-xs font-semibold uppercase tracking-widest text-bark/55 dark:text-cream/50">
             {size.volume}
           </p>
-          <p className="mt-2 font-body text-xs leading-relaxed text-bark/55 dark:text-cream/50 line-clamp-2">
+          <p className="mt-2 font-body text-sm leading-relaxed text-bark/65 dark:text-cream/60 line-clamp-2">
             {descriptor}
           </p>
 
