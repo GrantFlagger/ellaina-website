@@ -32,6 +32,9 @@ export default function ShopProduct() {
         <motion.p variants={fadeUp} className="mb-3 font-body text-xs font-semibold uppercase tracking-[0.26em] text-secondary">
           {t.collection}
         </motion.p>
+        <motion.h1 variants={fadeUp} className="font-heading text-3xl font-bold tracking-tight text-bark dark:text-cream sm:text-4xl">
+          {t.pageHeading}
+        </motion.h1>
         <motion.div variants={fadeUp} className="mt-5 h-px w-10 bg-secondary" />
       </motion.div>
 

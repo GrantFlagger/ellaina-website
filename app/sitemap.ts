@@ -20,9 +20,10 @@ const STATIC_ROUTES = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = new Date();
   return [
-    ...STATIC_ROUTES.map((path) => ({ url: `${SITE_URL}${path}` })),
-    ...PRODUCT_SIZES.map((p) => ({ url: `${SITE_URL}/shop/${p.id}` })),
-    ...RECIPES.map((r) => ({ url: `${SITE_URL}/cookbook/${r.id}` })),
+    ...STATIC_ROUTES.map((path) => ({ url: `${SITE_URL}${path}`, lastModified })),
+    ...PRODUCT_SIZES.map((p) => ({ url: `${SITE_URL}/shop/${p.id}`, lastModified })),
+    ...RECIPES.map((r) => ({ url: `${SITE_URL}/cookbook/${r.id}`, lastModified })),
   ];
 }

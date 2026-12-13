@@ -40,6 +40,7 @@ export default function Footer() {
   const QUICK_LINKS = [
     { label: t.links.ourValues,       href: "/about" },
     { label: t.links.products,       href: "/shop" },
+    { label: t.links.cookbook,       href: "/cookbook" },
     { label: "B2B",                  href: "/b2b" },
     { label: t.links.sustainability, href: "/sustainability" },
     { label: lang === "el" ? "Αποστολή & Επιστροφές" : "Shipping & Returns", href: "/shipping" },

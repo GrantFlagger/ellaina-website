@@ -43,6 +43,7 @@ export default function Navbar() {
   const NAV_LINKS = [
     { label: t.products, href: "/shop" },
     { label: lang === "el" ? "Οφέλη & Συνταγές" : "Benefits & Recipes", href: "/benefits" },
+    { label: t.recipes, href: "/cookbook" },
   ] as const;
 
   const CONTACT_LINK = { label: t.contact, href: "/contact" } as const;
