@@ -142,6 +142,13 @@ const en = {
     added:         'Added',
     trustBadges: ['Cold Pressed', 'Koroneiki Variety', 'Greece', 'Lab Certified'],
   },
+  // Christmas 2026 touches — shown only while isChristmasSeason() is true (lib/seasonal.ts).
+  seasonal: {
+    heroLine:        'The festive table with Ellaina',
+    cookbookHeading: 'Christmas recipes',
+    cookbookNote:    'Ideas for the festive table, finished with a drizzle of good oil.',
+    shopTagline:     'The perfect festive gift',
+  },
   checkoutPage: {
     eyebrow:       "Order",
     heading:       "Complete Your Order",
@@ -304,6 +311,12 @@ const el: typeof en = {
     addToCart:     'Προσθήκη στο Καλάθι',
     added:         'Προστέθηκε',
     trustBadges: ['Ψυχρή Έκθλιψη', 'Ποικιλία Κορωνέικη', 'Ελλάδα', 'Πιστοποιημένο Εργαστήριο'],
+  },
+  seasonal: {
+    heroLine:        'Γιορτινό τραπέζι με Ellaina',
+    cookbookHeading: 'Χριστουγεννιάτικες συνταγές',
+    cookbookNote:    'Ιδέες για το γιορτινό τραπέζι, με μια γενναιόδωρη σταγόνα καλό λάδι.',
+    shopTagline:     'Ιδανικό γιορτινό δώρο',
   },
   checkoutPage: {
     eyebrow:       "Παραγγελία",

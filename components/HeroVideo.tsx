@@ -14,6 +14,7 @@ import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { translations } from "@/lib/translations";
+import { useChristmasSeason } from "@/lib/useChristmasSeason";
 
 // Toggle to "left" to compare the drop sitting beside the wordmark
 // instead of above it — quick to flip while we decide which reads better.
@@ -41,6 +42,7 @@ const fadeUp = {
 export default function HeroVideo() {
   const { lang } = useLanguage();
   const t = translations[lang].hero;
+  const festive = useChristmasSeason();
 
   return (
     <section
@@ -115,6 +117,19 @@ export default function HeroVideo() {
             </span>
           </h1>
         </motion.div>
+
+        {/* Seasonal line (Christmas 2026 only, see lib/seasonal.ts). Gold, not
+            olive-green: it sits on the dark green video overlay. */}
+        {festive && (
+          <motion.p
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.6, ease: "easeOut" }}
+            className="mt-4 font-heading text-sm italic tracking-wide text-secondary-200 sm:mt-5 sm:text-base"
+          >
+            {translations[lang].seasonal.heroLine}
+          </motion.p>
+        )}
 
         <motion.div
           variants={fadeUp}
