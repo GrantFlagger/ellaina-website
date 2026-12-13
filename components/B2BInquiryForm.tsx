@@ -97,7 +97,7 @@ export default function B2BInquiryForm() {
       <Honeypot />
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div>
-          <label htmlFor="b2b-businessName" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/50 dark:text-cream/40">
+          <label htmlFor="b2b-businessName" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/70 dark:text-cream/60">
             {t.businessName}
           </label>
           <input id="b2b-businessName"
@@ -109,7 +109,7 @@ export default function B2BInquiryForm() {
           />
         </div>
         <div>
-          <label htmlFor="b2b-contactName" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/50 dark:text-cream/40">
+          <label htmlFor="b2b-contactName" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/70 dark:text-cream/60">
             {t.contactName}
           </label>
           <input id="b2b-contactName"
@@ -121,7 +121,7 @@ export default function B2BInquiryForm() {
           />
         </div>
         <div>
-          <label htmlFor="b2b-email" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/50 dark:text-cream/40">
+          <label htmlFor="b2b-email" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/70 dark:text-cream/60">
             {t.email}
           </label>
           <input id="b2b-email"
@@ -133,7 +133,7 @@ export default function B2BInquiryForm() {
           />
         </div>
         <div>
-          <label htmlFor="b2b-phone" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/50 dark:text-cream/40">
+          <label htmlFor="b2b-phone" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/70 dark:text-cream/60">
             {t.phone}
           </label>
           <input id="b2b-phone"
@@ -146,7 +146,7 @@ export default function B2BInquiryForm() {
       </div>
 
       <div>
-        <label htmlFor="b2b-message" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/50 dark:text-cream/40">
+        <label htmlFor="b2b-message" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/70 dark:text-cream/60">
           {t.message}
         </label>
         <textarea id="b2b-message"

@@ -30,7 +30,7 @@ export default function B2B() {
                 steps: [
                     {
                         title: "Ένας συνεργάτης για όλη τη διαδικασία",
-                        body: "Άδειες, τυποποίηση, χημικές αναλύσεις, φιάλες, ετικέτες, συσκευασία, μεταφορές — όλη η απαραίτητη διαδικασία μπορεί εύκολα να μετατραπεί σε χρόνο, κόστος και γραφειοκρατία. Εσύ φέρνεις τον πελάτη. Εμείς φροντίζουμε το ελαιόλαδό σου να φτάσει σε αυτόν, σωστά συσκευασμένο και έτοιμο για την αγορά.",
+                        body: "Άδειες, αναλύσεις, συσκευασία, logistics — εσύ φέρνεις τον πελάτη. Εμείς φροντίζουμε να φτάσει σωστά συσκευασμένο και έτοιμο για την αγορά.",
                     },
                     { title: "Χημικές & οργανοληπτικές αναλύσεις", body: "Ελέγχουμε την ποιότητα και τα χαρακτηριστικά του ελαιολάδου σου." },
                     { title: "Τυποποίηση & συσκευασία", body: "Αναλαμβάνουμε την εμφιάλωση και τυποποίηση μέσω συνεργαζόμενων εγκαταστάσεων." },
@@ -69,7 +69,7 @@ export default function B2B() {
                 steps: [
                     {
                         title: "One partner for the whole process",
-                        body: "Licenses, standardization, chemical analyses, bottles, labels, packaging, shipping — it can easily turn into time, cost, and bureaucracy. You bring the customer. We make sure your olive oil reaches them, properly packaged and ready for market.",
+                        body: "Licenses, analyses, packaging, shipping — you bring the customer. We make sure your olive oil arrives properly packaged and market-ready.",
                     },
                     { title: "Chemical & sensory analyses", body: "We check the quality and characteristics of your olive oil." },
                     { title: "Standardization & packaging", body: "We handle bottling and standardization through partner facilities." },
@@ -110,7 +110,7 @@ export default function B2B() {
                     className="object-cover object-center"
                     sizes="100vw"
                 />
-                <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-night/50 via-night/40 to-night/55" />
+                <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-night/60 via-night/55 to-night/70" />
 
                 <motion.div
                     initial="hidden"
