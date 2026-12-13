@@ -410,7 +410,7 @@ export default function Navbar() {
           >
             <nav className="flex flex-col px-5 pt-3 pb-6 gap-0">
               {/* About group — collapsible accordion on mobile */}
-              {CUSTOMER_AUTH_ENABLED && <motion.div
+              <motion.div
                 initial={{ opacity: 0, x: -12 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.2 }}
@@ -454,7 +454,7 @@ export default function Navbar() {
                     </motion.div>
                   )}
                 </AnimatePresence>
-              </motion.div>}
+              </motion.div>
 
               {/* Shop + Benefits */}
               {NAV_LINKS.map((link, i) => {
@@ -547,7 +547,8 @@ export default function Navbar() {
                 </Link>
               </motion.div>
 
-              {/* Profile — straight link, mobile */}
+              {/* Profile — straight link, mobile (only when accounts are enabled) */}
+              {CUSTOMER_AUTH_ENABLED && (
               <motion.div
                 initial={{ opacity: 0, x: -12 }}
                 animate={{ opacity: 1, x: 0 }}
@@ -571,6 +572,7 @@ export default function Navbar() {
                     : (lang === "el" ? "Σύνδεση / Εγγραφή" : "Sign in / Register")}
                 </Link>
               </motion.div>
+              )}
 
               <motion.div
                 initial={{ opacity: 0, x: -12 }}
