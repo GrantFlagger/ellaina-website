@@ -21,12 +21,12 @@ const inter = Inter({
 });
 
 const DEFAULT_DESCRIPTION =
-  "Εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης από το οικογενειακό μας κτήμα στην Πρέβεζα. Ψυχρή έκθλιψη, οξύτητα 0,24%, πιστοποιημένο από διαπιστευμένο εργαστήριο.";
+  "Εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης, ψυχρής έκθλιψης, οξύτητα 0,24%, πιστοποιημένο από διαπιστευμένο εργαστήριο. Διαθέσιμο σε 500 ml, 750 ml, 5 L.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Ellaina — Εξαιρετικό Παρθένο Ελαιόλαδο από την Πρέβεζα",
+    default: "Ellaina — Ελληνικό Εξαιρετικό Παρθένο Ελαιόλαδο",
     template: `%s | ${SITE_NAME}`,
   },
   description: DEFAULT_DESCRIPTION,
@@ -42,13 +42,13 @@ export const metadata: Metadata = {
     type: "website",
     locale: "el_GR",
     siteName: SITE_NAME,
-    title: "Ellaina — Εξαιρετικό Παρθένο Ελαιόλαδο από την Πρέβεζα",
+    title: "Ellaina — Ελληνικό Εξαιρετικό Παρθένο Ελαιόλαδο",
     description: DEFAULT_DESCRIPTION,
     images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: SITE_NAME }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ellaina — Εξαιρετικό Παρθένο Ελαιόλαδο από την Πρέβεζα",
+    title: "Ellaina — Ελληνικό Εξαιρετικό Παρθένο Ελαιόλαδο",
     description: DEFAULT_DESCRIPTION,
     images: [DEFAULT_OG_IMAGE],
   },
@@ -73,7 +73,7 @@ const organizationJsonLd = {
         "@type": "PostalAddress",
         streetAddress: "Φρύνης 21",
         addressLocality: "Αθήνα",
-        addressRegion: "Παγκράτι",
+        addressRegion: "Αττική",
         addressCountry: "GR",
       },
       sameAs: ["https://www.instagram.com/ellaina_olive.oil/"],

@@ -5,6 +5,8 @@ import { motion } from "framer-motion";
 import { Clock } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { RECIPES } from "@/lib/recipes";
+import { translations } from "@/lib/translations";
+import { useChristmasSeason } from "@/lib/useChristmasSeason";
 import Image from "next/image";
 
 const headerContainer = {
@@ -40,6 +42,8 @@ export default function Cookbook({ headingLevel = "h1" }: { headingLevel?: "h1" 
   const Heading = headingLevel === "h1" ? motion.h1 : motion.h2;
 
   const { lang } = useLanguage();
+  const festive = useChristmasSeason();
+  const seasonal = translations[lang].seasonal;
 
   const copy =
     lang === "el"
@@ -84,6 +88,31 @@ export default function Cookbook({ headingLevel = "h1" }: { headingLevel?: "h1" 
             {copy.sub}
           </motion.p>
         </motion.div>
+
+        {/* Seasonal ribbon above the grid (Christmas 2026 only, see lib/seasonal.ts).
+            Rendered as a plain <p>, not a heading, so the page outline stays
+            H1 > recipe H3s exactly as before. */}
+        {festive && (
+          <motion.div
+            className="mb-10 flex flex-col items-center text-center lg:mb-12"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+          >
+            <div className="flex w-full max-w-md items-center gap-3 sm:gap-4">
+              <span aria-hidden className="h-px flex-1 bg-secondary/50" />
+              <span aria-hidden className="h-1.5 w-1.5 rotate-45 bg-[#8b1a1a]/80" />
+              <p className="font-heading text-lg italic text-[#2d5016] dark:text-secondary-200 sm:text-xl">
+                {seasonal.cookbookHeading}
+              </p>
+              <span aria-hidden className="h-1.5 w-1.5 rotate-45 bg-[#8b1a1a]/80" />
+              <span aria-hidden className="h-px flex-1 bg-secondary/50" />
+            </div>
+            <p className="mt-3 max-w-sm font-body text-xs leading-relaxed text-bark/55 dark:text-cream/50">
+              {seasonal.cookbookNote}
+            </p>
+          </motion.div>
+        )}
 
         <motion.div
           className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8"

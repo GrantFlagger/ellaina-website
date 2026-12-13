@@ -10,6 +10,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { useCart } from "@/context/CartContext";
 import { translations } from "@/lib/translations";
 import { PRODUCT_PURCHASES_ENABLED } from "@/lib/availability";
+import { useChristmasSeason } from "@/lib/useChristmasSeason";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
@@ -20,6 +21,7 @@ const stagger = { hidden: {}, visible: { transition: { staggerChildren: 0.1 } } 
 export default function ShopProduct() {
   const { lang } = useLanguage();
   const t = translations[lang].shop;
+  const festive = useChristmasSeason();
 
   return (
     <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
@@ -32,7 +34,21 @@ export default function ShopProduct() {
         <motion.p variants={fadeUp} className="mb-3 font-body text-xs font-semibold uppercase tracking-[0.26em] text-secondary">
           {t.collection}
         </motion.p>
+        <motion.h1 variants={fadeUp} className="font-heading text-3xl font-bold tracking-tight text-bark dark:text-cream sm:text-4xl">
+          {t.pageHeading}
+        </motion.h1>
         <motion.div variants={fadeUp} className="mt-5 h-px w-10 bg-secondary" />
+        {/* Seasonal tagline (Christmas 2026 only, see lib/seasonal.ts). */}
+        {festive && (
+          <motion.p
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.65, delay: 0.3, ease: "easeOut" }}
+            className="mt-5 font-heading text-sm italic tracking-wide text-[#2d5016] dark:text-secondary-200 sm:text-base"
+          >
+            {translations[lang].seasonal.shopTagline}
+          </motion.p>
+        )}
       </motion.div>
 
       <motion.div

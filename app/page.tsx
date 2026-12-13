@@ -32,9 +32,9 @@ import BottleFillAnimation from "@/components/BottleFillAnimation";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Ellaina — Εξαιρετικό Παρθένο Ελαιόλαδο από την Πρέβεζα",
+  title: "Ellaina — Εξαιρετικό Παρθένο Ελαιόλαδο από την Ελλάδα",
   description:
-    "Εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης ποκιλίας. Ψυχρή έκθλιψη, οξύτητα 0,24%, πιστοποιημένο από διαπιστευμένο εργαστήριο.",
+    "Εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης ποικιλίας από την Ελλάδα. Ψυχρή έκθλιψη, οξύτητα 0,24%, πιστοποιημένο από εργαστήριο. Διαθέσιμο σε 500 ml, 750 ml, 5 L.",
   path: "/",
   absoluteTitle: true,
 });

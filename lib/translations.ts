@@ -6,6 +6,7 @@ const en = {
     products:      'Products',
     sustainability:'Sustainability',
     contact:       'Contact',
+    recipes:       'Recipes',
     shopNow:       'Shop Now',
   },
   cart: {
@@ -112,6 +113,7 @@ const en = {
       products:      'Products',
       sustainability:'Sustainability',
       press:         'Press',
+      cookbook:      'Cookbook',
       contact:       'Contact',
     },
     privacy:'Privacy Policy',
@@ -127,6 +129,7 @@ const en = {
     orderNow:      'Order Now',
     chooseSize:    'Choose Your Size',
     collection:    'Standard Collection',
+    pageHeading:   'Ellaina Olive Oil',
     chemLabel:     'Lab Certified',
     chemHeading:   'Chemical Index',
     chemNote:      'Every batch is independently tested by an accredited laboratory. Values below are from the latest distributed batch.',
@@ -138,6 +141,13 @@ const en = {
     addToCart:     'Add to Cart',
     added:         'Added',
     trustBadges: ['Cold Pressed', 'Koroneiki Variety', 'Greece', 'Lab Certified'],
+  },
+  // Christmas 2026 touches — shown only while isChristmasSeason() is true (lib/seasonal.ts).
+  seasonal: {
+    heroLine:        'The festive table with Ellaina',
+    cookbookHeading: 'Christmas recipes',
+    cookbookNote:    'Ideas for the festive table, finished with a drizzle of good oil.',
+    shopTagline:     'A festive gift — coming soon',
   },
   checkoutPage: {
     eyebrow:       "Order",
@@ -177,6 +187,7 @@ const el: typeof en = {
     products:      'Προϊόντα',
     sustainability:'Βιωσιμότητα',
     contact:       'Επικοινωνία',
+    recipes:       'Συνταγές',
     shopNow:       'Αγόρασε Τώρα',
   },
   hero: {
@@ -272,6 +283,7 @@ const el: typeof en = {
       products:      'Προϊόντα',
       sustainability:'Βιωσιμότητα',
       press:         'Τύπος',
+      cookbook:      'Συνταγές',
       contact:       'Επικοινωνία',
     },
     privacy:'Πολιτική Απορρήτου',
@@ -287,6 +299,7 @@ const el: typeof en = {
     orderNow:      'Παράγγειλε Τώρα',
     chooseSize:    'Επέλεξε το Μέγεθός σου',
     collection:    'Τυπική Συλλογή',
+    pageHeading:   'Ελαιόλαδο Ellaina',
     chemLabel:     'Πιστοποιημένο Εργαστήριο',
     chemHeading:   'Χημικός Δείκτης',
     chemNote:      'Κάθε παρτίδα ελέγχεται ανεξάρτητα από διαπιστευμένο εργαστήριο. Οι παρακάτω τιμές αφορούν την τελευταία κυκλοφορούμενη παρτίδα.',
@@ -298,6 +311,12 @@ const el: typeof en = {
     addToCart:     'Προσθήκη στο Καλάθι',
     added:         'Προστέθηκε',
     trustBadges: ['Ψυχρή Έκθλιψη', 'Ποικιλία Κορωνέικη', 'Ελλάδα', 'Πιστοποιημένο Εργαστήριο'],
+  },
+  seasonal: {
+    heroLine:        'Γιορτινό τραπέζι με Ellaina',
+    cookbookHeading: 'Χριστουγεννιάτικες συνταγές',
+    cookbookNote:    'Ιδέες για το γιορτινό τραπέζι, με μια γενναιόδωρη σταγόνα καλό λάδι.',
+    shopTagline:     'Γιορτινό δώρο — σύντομα διαθέσιμο',
   },
   checkoutPage: {
     eyebrow:       "Παραγγελία",

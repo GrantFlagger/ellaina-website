@@ -4,6 +4,7 @@ import { PRODUCT_SIZES } from "@/lib/products";
 import ProductDetail from "@/components/ProductDetail";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL, SITE_NAME, absoluteUrl, pageMetadata } from "@/lib/seo";
+import { PRODUCT_PURCHASES_ENABLED } from "@/lib/availability";
 
 export function generateStaticParams() {
   return PRODUCT_SIZES.map((size) => ({ slug: size.id }));
@@ -44,9 +45,12 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         priceCurrency: "EUR",
         price: size.priceNum.toFixed(2),
         itemCondition: "https://schema.org/NewCondition",
-        // Static catalogue has no stock flag; switch to the DB `in_stock`
-        // value if product pages start reading from InsForge.
-        availability: "https://schema.org/InStock",
+        // Static catalogue has no stock flag; mirror the site-wide purchase
+        // flag. Switch to the DB `in_stock` value if product pages start
+        // reading from InsForge.
+        availability: PRODUCT_PURCHASES_ENABLED
+          ? "https://schema.org/InStock"
+          : "https://schema.org/PreOrder",
         seller: { "@type": "Organization", name: SITE_NAME },
       },
     },
