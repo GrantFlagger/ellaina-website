@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Ελαιόλαδο για Εστιατόρια",
-  description: "Private-label εξαιρετικό παρθένο ελαιόλαδο για το εστιατόριό σας, με το δικό σας όνομα και λογότυπο.",
+  description: "Χονδρική ελαιολάδου για εστιατόρια και HoReCa: private label, επαγγελματική συσκευασία και σταθερή ποιότητα από την Ellaina.",
   path: "/b2b/restaurants",
 });
 

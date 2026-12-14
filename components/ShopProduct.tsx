@@ -76,7 +76,7 @@ function SizeCard({ size }: { size: ProductSize }) {
   const shopT = t.shop;
   const itemT = (t.products.items as Record<string, { name: string; descriptor: string }>)[size.id];
   const name = size.name[lang];
-  const descriptor = itemT?.descriptor || size.descriptor;
+  const descriptor = itemT?.descriptor || size.descriptor[lang];
 
   const handleAdd = () => {
     addItem(size, qty);

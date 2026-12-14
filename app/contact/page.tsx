@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Επικοινωνία",
   description:
-    "Επικοινώνησε με την Ellaina Olive Oil για παραγγελίες, χονδρική, ή ερωτήσεις σχετικά με το κτήμα μας στην Πρέβεζα.",
+    "Επικοινώνησε με την Ellaina Olive Oil για παραγγελίες, χονδρική και συνεργασίες B2B — ελληνικό εξαιρετικό παρθένο ελαιόλαδο και δική μας Λιανολιά Πρέβεζας.",
   path: "/contact",
 });
 

@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Συνταγές με Ελαιόλαδο",
   description:
-    "Συνταγές με Ellaina Extra Virgin Olive Oil — από λαδόπιτα Πρέβεζας και μπριάμ μέχρι χωριάτικη και ντάκο.",
+    "Μεσογειακές συνταγές με ελαιόλαδο: λαδόπιτα, μπριάμ, χωριάτικη, ντάκος, χούμους και άλλα. Μαγειρέψτε με Ellaina — νιώστε την Ελλάδα.",
   path: "/cookbook",
 });
 

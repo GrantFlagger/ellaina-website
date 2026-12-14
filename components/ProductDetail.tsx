@@ -58,7 +58,7 @@ export default function ProductDetail({ size }: { size: ProductSize }) {
   const pt = translations[lang].products;
   const itemT = (pt.items as Record<string, { name: string; descriptor: string }>)[size.id];
   const name       = size.name[lang];
-  const descriptor = itemT?.descriptor || size.descriptor;
+  const descriptor = itemT?.descriptor || size.descriptor[lang];
 
   const handleAdd = () => {
     addItem(size, qty);

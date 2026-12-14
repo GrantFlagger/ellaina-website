@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Αποστολή & Επιστροφές",
-  description: "Πώς αποστέλλουμε τις παραγγελίες Ellaina Olive Oil και πώς λειτουργούν οι επιστροφές.",
+  description: "Πώς αποστέλλουμε τις παραγγελίες Ellaina Olive Oil, ποιοι είναι οι χρόνοι και τα έξοδα αποστολής και πώς λειτουργούν οι επιστροφές.",
   path: "/shipping",
 });
 

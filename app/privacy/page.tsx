@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Πολιτική Απορρήτου",
-  description: "Πώς η Ellaina Olive Oil συλλέγει, χρησιμοποιεί και προστατεύει τα προσωπικά σου δεδομένα.",
+  description: "Πώς η Ellaina Olive Oil συλλέγει, χρησιμοποιεί και προστατεύει τα προσωπικά σου δεδομένα, και ποια δικαιώματα έχεις πάνω σε αυτά.",
   path: "/privacy",
 });
 
