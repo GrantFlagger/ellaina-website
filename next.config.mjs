@@ -62,10 +62,14 @@ const nextConfig = {
       ...WIX_REDIRECTS.flatMap(([from, to]) => [
         { source: from, destination: to, permanent: true },
         { source: `/el${from}`, destination: to, permanent: true },
+        { source: `/sv${from}`, destination: to, permanent: true },
       ]),
-      // Remaining Wix Greek-prefixed pages (/el, /el/about, /el/shop, /el/contact).
+      // Remaining Wix language-prefixed pages (/el/..., and /sv/... which
+      // Google still crawls from the old site's Swedish language version).
       { source: "/el", destination: "/", permanent: true },
       { source: "/el/:path*", destination: "/:path*", permanent: true },
+      { source: "/sv", destination: "/", permanent: true },
+      { source: "/sv/:path*", destination: "/:path*", permanent: true },
     ];
   },
 
