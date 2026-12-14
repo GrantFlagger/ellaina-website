@@ -94,11 +94,11 @@ export const GUIDES: Guide[] = [
         paragraphs: {
           el: [
             "Το ελαιόλαδο Λιανολιάς περιγράφεται συνήθως ως πρασινοχρυσό, με φρουτώδες άρωμα, νότες φρεσκοκομμένου χόρτου και ένα ήπιο, πιπεράτο τελείωμα στον λαιμό.",
-            "Όπως σε κάθε ποικιλία, ο χαρακτήρας του εξαρτάται πολύ από το πότε μαζεύεται ο καρπός: νωρίς στη σεζόν δίνει πιο πράσινο και πικάντικο λάδι, αργότερα πιο ώριμο και στρογγυλό. Η ποιότητα κάθε παρτίδας κρίνεται τελικά από την εργαστηριακή ανάλυση και τη γευσιγνωσία — όχι μόνο από το όνομα της ποικιλίας. Για το τι κάνει ένα ελαιόλαδο «εξαιρετικό παρθένο» δες και τα [οφέλη του ελαιολάδου](/benefits).",
+            "Όπως σε κάθε ποικιλία, ο χαρακτήρας του εξαρτάται πολύ από το πότε μαζεύεται ο καρπός: νωρίς στη σεζόν δίνει πιο πράσινο και πικάντικο λάδι, αργότερα πιο ώριμο και στρογγυλό. Η ποιότητα κάθε παρτίδας κρίνεται τελικά από την εργαστηριακή ανάλυση και τη γευσιγνωσία — όχι μόνο από το όνομα της ποικιλίας. Για περισσότερα, δες και τα [οφέλη του ελαιολάδου](/benefits).",
           ],
           en: [
             "Lianolia oil is usually described as green-gold, with a fruity aroma, notes of freshly cut grass and a gentle peppery finish at the back of the throat.",
-            "As with any variety, its character depends a great deal on when the olives are picked: early in the season it gives a greener, more pungent oil; later, a riper and rounder one. In the end the quality of each batch is judged by lab analysis and tasting — not by the variety’s name alone. For what makes an oil “extra virgin”, see also the [benefits of olive oil](/benefits).",
+            "As with any variety, its character depends a great deal on when the olives are picked: early in the season it gives a greener, more pungent oil; later, a riper and rounder one. In the end the quality of each batch is judged by lab analysis and tasting — not by the variety’s name alone. For more, see the [benefits of olive oil](/benefits).",
           ],
         },
       },
@@ -128,11 +128,11 @@ export const GUIDES: Guide[] = [
         heading: { el: "Η Λιανολιά και η Ellaina", en: "Lianolia and Ellaina" },
         paragraphs: {
           el: [
-            "Η Πρέβεζα είναι ο τόπος μας. Εκεί η Ellaina έχει τη δική της παραγωγή ελαιολάδου από Λιανολιά — την ειδικότητά μας. Παράλληλα συνεργαζόμαστε με παραγωγούς από όλη την Ελλάδα για το ελαιόλαδο που θα βρεις σήμερα στο [κατάστημα](/shop).",
+            "Η Πρέβεζα είναι ο τόπος καταγωγής μας. Εκεί η Ellaina έχει τη δική της παραγωγή ελαιολάδου από Λιανολιά — την ειδικότητά μας. Παράλληλα συνεργαζόμαστε με παραγωγούς από όλη την Ελλάδα για το ελαιόλαδο που θα βρεις σήμερα στο [κατάστημα](/shop).",
             "Το λάδι Λιανολιάς της δικής μας παραγωγής δεν διατίθεται ακόμα online. Αν σε ενδιαφέρει — για το σπίτι, για εστιατόριο ή για το ράφι σου — [γράψε μας](/contact) ή δες τις [συνεργασίες B2B](/b2b).",
           ],
           en: [
-            "Preveza is our home. That is where Ellaina has its own production of Lianolia olive oil — our specialty. Alongside it, we work with producers from all over Greece for the olive oil you will find in our [shop](/shop) today.",
+            "Preveza is where our family comes from. That is where Ellaina has its own production of Lianolia olive oil — our specialty. Alongside it, we work with producers from all over Greece for the olive oil you will find in our [shop](/shop) today.",
             "Our own Lianolia oil is not available online yet. If you are interested — for your home, your restaurant or your shelf — [write to us](/contact) or see our [B2B partnerships](/b2b).",
           ],
         },
