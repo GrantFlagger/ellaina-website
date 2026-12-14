@@ -23,7 +23,9 @@ const enPath = (path: string) => (path === "/" ? "/en" : `/en${path}`);
 
 /** hreflang alternates for a language-neutral path: Greek at the root, English under /en. */
 export function languageAlternates(path: string) {
-  return { el: path, en: enPath(path), "x-default": path };
+  // x-default = English: visitors whose language is neither Greek nor English
+  // (e.g. a German importer) are better served by the English page.
+  return { el: path, en: enPath(path), "x-default": enPath(path) };
 }
 
 /*
