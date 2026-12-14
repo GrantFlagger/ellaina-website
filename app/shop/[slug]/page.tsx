@@ -35,7 +35,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
       "@context": "https://schema.org",
       "@type": "Product",
       name: `Ellaina Extra Virgin Olive Oil ${size.volume}`,
-      description: size.descriptor,
+      description: size.descriptor.el,
       sku: size.id,
       image: [absoluteUrl(size.image ?? `/og/products/${size.id}.jpg`)],
       brand: { "@type": "Brand", name: "Ellaina" },

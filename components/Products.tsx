@@ -116,7 +116,7 @@ function ProductCard({ size }: { size: ProductSize }) {
   const shopT = translations[lang].shop;
   const itemT = (t.items as Record<string, { name: string; descriptor: string }>)[size.id];
   const name       = size.name[lang];
-  const descriptor = itemT?.descriptor || size.descriptor;
+  const descriptor = itemT?.descriptor || size.descriptor[lang];
 
   const handleAdd = (e: React.MouseEvent) => {
     e.preventDefault();

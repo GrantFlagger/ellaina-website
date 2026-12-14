@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Όροι Χρήσης",
-  description: "Οι όροι χρήσης του ellainaoliveoil.com και οι όροι αγορών από το ηλεκτρονικό μας κατάστημα.",
+  description: "Οι όροι χρήσης του ellainaoliveoil.com και οι όροι αγορών από το ηλεκτρονικό κατάστημα της Ellaina Olive Oil, με όλα όσα πρέπει να γνωρίζεις.",
   path: "/terms",
 });
 

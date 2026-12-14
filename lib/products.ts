@@ -4,7 +4,7 @@ export type ProductSize = {
   volume:      string;
   price:       string;
   priceNum:    number;
-  descriptor:  string;
+  descriptor:  { el: string; en: string };
   image:       string | null; // null = use styled placeholder (no photo yet)
 };
 
@@ -31,7 +31,8 @@ export function dbProductToSize(p: DbProduct): ProductSize {
     volume:     p.volume,
     price:      `€${p.price.toFixed(2)}`,
     priceNum:   p.price,
-    descriptor: p.descriptor ?? "",
+    // DB stores a single string: reuse it for both languages until it gets el/en columns.
+    descriptor: { el: p.descriptor ?? "", en: p.descriptor ?? "" },
     image:      p.image,
   };
 }
@@ -43,7 +44,10 @@ export const PRODUCT_SIZES: ProductSize[] = [
     volume:     "500 ml",
     price:      "€13.00",
     priceNum:   13,
-    descriptor: "Balanced flavour with a rich olive aroma. Perfect for everyday use at the table.",
+    descriptor: {
+      el: "Ισορροπημένη γεύση με πλούσιο άρωμα ελιάς. Ιδανικό για καθημερινή χρήση στο τραπέζι.",
+      en: "Balanced flavour with a rich olive aroma. Perfect for everyday use at the table.",
+    },
     image:      "/images/bottle-warm.png",
   },
   {
@@ -52,7 +56,10 @@ export const PRODUCT_SIZES: ProductSize[] = [
     volume:     "750 ml",
     price:      "€17.00",
     priceNum:   17,
-    descriptor: "Full of character with a smooth texture and fruity aftertaste. The ideal size for families.",
+    descriptor: {
+      el: "Πλούσιος χαρακτήρας, απαλή υφή και φρουτώδης επίγευση. Το ιδανικό μέγεθος για οικογένειες.",
+      en: "Full of character with a smooth texture and fruity aftertaste. The ideal size for families.",
+    },
     image:      "/images/bottle-classic.png",
   },
   {
@@ -61,7 +68,10 @@ export const PRODUCT_SIZES: ProductSize[] = [
     volume:     "5 L",
     price:      "€50.00",
     priceNum:   50,
-    descriptor: "Professional-grade extra virgin olive oil in a large-format tin, built for demanding kitchens and generous cooking. The choice of chefs who never stop.",
+    descriptor: {
+      el: "Επαγγελματικού επιπέδου έξτρα παρθένο ελαιόλαδο σε δοχείο μεγάλης χωρητικότητας, φτιαγμένο για απαιτητικές κουζίνες και γενναιόδωρο μαγείρεμα. Η επιλογή των σεφ που δε σταματούν ποτέ.",
+      en: "Professional-grade extra virgin olive oil in a large-format tin, built for demanding kitchens and generous cooking. The choice of chefs who never stop.",
+    },
     image:      "/images/ellaina_can.png",
   },
 ];
