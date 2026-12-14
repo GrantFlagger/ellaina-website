@@ -14,8 +14,9 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const recipe = getRecipeById(params.slug);
   if (!recipe) return {};
   return pageMetadata({
-    title: `${recipe.title.el} — Συνταγή`,
-    description: recipe.lede.el,
+    title: recipe.seoTitle?.el ?? `${recipe.title.el} — Συνταγή`,
+    absoluteTitle: Boolean(recipe.seoTitle),
+    description: recipe.metaDescription?.el ?? recipe.lede.el,
     path: `/cookbook/${recipe.id}`,
     image: `/og/recipes/${recipe.id}.jpg`,
     imageAlt: recipe.title.el,
@@ -39,7 +40,7 @@ export default function RecipePage({ params }: { params: { slug: string } }) {
       "@context": "https://schema.org",
       "@type": "Recipe",
       name: recipe.title.el,
-      description: recipe.lede.el,
+      description: recipe.metaDescription?.el ?? recipe.lede.el,
       image: [absoluteUrl(recipe.image), absoluteUrl(`/og/recipes/${recipe.id}.jpg`)],
       author: { "@type": "Organization", name: SITE_NAME },
       inLanguage: "el",

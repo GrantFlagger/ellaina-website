@@ -19,8 +19,12 @@ const STATIC_ROUTES = [
   "/terms",
 ];
 
+// Date of the last real content change. Bump it when page content changes, so
+// Google keeps trusting lastmod (a build-time `new Date()` changes on every deploy).
+const CONTENT_UPDATED = new Date("2026-12-14");
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
+  const lastModified = CONTENT_UPDATED;
   return [
     ...STATIC_ROUTES.map((path) => ({ url: `${SITE_URL}${path}`, lastModified })),
     ...PRODUCT_SIZES.map((p) => ({ url: `${SITE_URL}/shop/${p.id}`, lastModified })),

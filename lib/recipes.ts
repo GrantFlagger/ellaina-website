@@ -5,6 +5,10 @@ export type Recipe = {
   tag: { el: string; en: string };
   title: { el: string; en: string };
   lede: { el: string; en: string };
+  /** Full <title> (≤60 chars, keyword first), used verbatim. Falls back to "<title> — Συνταγή". */
+  seoTitle?: { el: string; en: string };
+  /** Meta + Recipe schema description, 120–160 chars. Falls back to `lede`. */
+  metaDescription?: { el: string; en: string };
   ingredients: { el: string; en: string; q: { el: string; en: string } }[];
   steps: { el: string; en: string }[];
   tip: { el: string; en: string };
@@ -31,6 +35,11 @@ export const RECIPES: Recipe[] = [
     lede: {
       el: "Οικογενειακή συνταγή που περνά από χέρι σε χέρι στην Πρέβεζα. Φτιάξτε την μία φορά και θα τη θυμάστε.",
       en: "A family recipe passed down in Preveza. Make it once, and you'll remember it.",
+    },
+    seoTitle: { el: "Λαδόπιτα Πρεβέζης: Συνταγή με Ελαιόλαδο | Ellaina", en: "Preveza Olive Oil Cake (Ladopita) Recipe | Ellaina" },
+    metaDescription: {
+      el: "Λαδόπιτα Πρεβέζης: παραδοσιακό γλυκό με ελαιόλαδο, σιμιγδάλι, ξύσμα λεμονιού, αμύγδαλα και σουσάμι. Οικογενειακή συνταγή βήμα βήμα, σε περίπου μία ώρα.",
+      en: "Preveza olive oil cake: a traditional sweet with olive oil, semolina, lemon zest, almonds and sesame. A family recipe, step by step, in about an hour.",
     },
     ingredients: [
       { el: "Ellaina", en: "Ellaina", q: { el: "500ml", en: "500ml" } },
@@ -98,6 +107,11 @@ export const RECIPES: Recipe[] = [
       el: "Τα «λαδερά» λέγονται έτσι επειδή το λάδι δεν είναι γαρνιτούρα — είναι το ίδιο το μαγείρεμα.",
       en: "\"Oil-based\" dishes are named that way because the oil isn't a garnish — it's the cooking itself.",
     },
+    seoTitle: { el: "Μπριάμ στον Φούρνο με Ελαιόλαδο: Συνταγή | Ellaina", en: "Greek Briam (Baked Vegetables) Recipe | Ellaina" },
+    metaDescription: {
+      el: "Μπριάμ στον φούρνο: πατάτες, κολοκυθάκια, μελιτζάνες και ντομάτα, ψημένα αργά με άφθονο ελαιόλαδο και ρίγανη. Το κλασικό ελληνικό λαδερό, βήμα βήμα.",
+      en: "Greek briam: potatoes, courgettes, aubergines and tomato, slow-baked with plenty of olive oil and oregano. The classic Greek oil-based dish, step by step.",
+    },
     ingredients: [
       { el: "Πατάτες", en: "Potatoes", q: { el: "3", en: "3" } },
       { el: "Κολοκυθάκια", en: "Zucchini", q: { el: "3", en: "3" } },
@@ -147,6 +161,11 @@ export const RECIPES: Recipe[] = [
       el: "Το λάδι δεν είναι συνοδευτικό εδώ — είναι το βασικό συστατικό.",
       en: "The oil isn't a side note here — it's the main ingredient.",
     },
+    seoTitle: { el: "Χωριάτικη Σαλάτα: Η Συνταγή με Ελαιόλαδο | Ellaina", en: "Greek Village Salad (Horiatiki) Recipe | Ellaina" },
+    metaDescription: {
+      el: "Χωριάτικη σαλάτα όπως πρέπει: ώριμη ντομάτα, αγγούρι, κόκκινο κρεμμύδι, φέτα και ελιές Καλαμών με εξαιρετικό παρθένο ελαιόλαδο. Έτοιμη σε 10 λεπτά.",
+      en: "Greek village salad done right: ripe tomato, cucumber, red onion, feta and Kalamata olives with extra virgin olive oil. Ready in 10 minutes, no lettuce.",
+    },
     ingredients: [
       { el: "Ντομάτα ώριμη", en: "Ripe tomato", q: { el: "3", en: "3" } },
       { el: "Αγγούρι", en: "Cucumber", q: { el: "1", en: "1" } },
@@ -177,6 +196,11 @@ export const RECIPES: Recipe[] = [
     lede: {
       el: "Το παξιμάδι μαλακώνει μόνο με το λάδι — χωρίς αυτό, δεν τρώγεται.",
       en: "The rusk only softens with the oil — without it, it's inedible.",
+    },
+    seoTitle: { el: "Ντάκος Κρητικός: Συνταγή με Ελαιόλαδο | Ellaina", en: "Cretan Dakos Recipe with Olive Oil | Ellaina" },
+    metaDescription: {
+      el: "Ντάκος Κρητικός: κριθαρένιο παξιμάδι με τριμμένη ντομάτα, μυζήθρα ή φέτα, ρίγανη και άφθονο ελαιόλαδο. Η κλασική κρητική συνταγή σε λιγότερο από 10 λεπτά.",
+      en: "Cretan dakos: barley rusk topped with grated tomato, mizithra or feta, oregano and plenty of olive oil. The classic Cretan recipe in under 10 minutes.",
     },
     ingredients: [
       { el: "Παξιμάδι κριθαρένιο", en: "Barley rusk", q: { el: "1", en: "1" } },
@@ -215,6 +239,11 @@ export const RECIPES: Recipe[] = [
       el: "Η θερμότητα θα το θόλωνε — το λαδολέμονο μπαίνει πάντα στο τέλος.",
       en: "Heat would dull it — ladolemono always goes on at the end.",
     },
+    seoTitle: { el: "Ψάρι με Λαδολέμονο: Συνταγή σε 15 Λεπτά | Ellaina", en: "Fish with Ladolemono (Lemon-Oil Sauce) | Ellaina" },
+    metaDescription: {
+      el: "Ψάρι με λαδολέμονο: τσιπούρα ή λαβράκι με σάλτσα από ελαιόλαδο, λεμόνι και ρίγανη. Το μυστικό για λαδολέμονο που δεν θολώνει, σε μόλις 15 λεπτά.",
+      en: "Fish with ladolemono: sea bream or sea bass with a sauce of olive oil, lemon and oregano. The secret to a bright lemon-oil sauce, ready in just 15 minutes.",
+    },
     ingredients: [
       { el: "Τσιπούρα ή λαβράκι", en: "Sea bream or bass", q: { el: "1", en: "1" } },
       { el: "Ellaina", en: "Ellaina", q: { el: "4 κ.σ.", en: "4 tbsp" } },
@@ -249,6 +278,11 @@ export const RECIPES: Recipe[] = [
     lede: {
       el: "Το λάδι δεν πέφτει πάνω στο χούμους στο τέλος — ανακατεύεται μέσα του από την αρχή.",
       en: "The oil doesn't just sit on top of the hummus — it's whipped into it from the start.",
+    },
+    seoTitle: { el: "Χούμους με Ελαιόλαδο: Σπιτική Συνταγή | Ellaina", en: "Homemade Hummus with Olive Oil Recipe | Ellaina" },
+    metaDescription: {
+      el: "Σπιτικό χούμους με ρεβίθια, ταχίνι, λεμόνι, σκόρδο και ελαιόλαδο που χτυπιέται μέσα του από την αρχή. Βελούδινη υφή με καπνιστή πάπρικα, σε 12 λεπτά.",
+      en: "Homemade hummus with chickpeas, tahini, lemon, garlic and olive oil whipped in from the start. Silky texture with a touch of smoked paprika, in 12 minutes.",
     },
     ingredients: [
       { el: "Ρεβίθια βρασμένα", en: "Cooked chickpeas", q: { el: "400γρ", en: "400g" } },
