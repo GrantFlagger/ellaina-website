@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { User, Package, LogOut } from "lucide-react";
 import { useAuth } from "@/context/AuthContext";
 import { useLanguage } from "@/context/LanguageContext";
+import { localePath } from "@/lib/i18n";
 import { getOrderStatusLabel, type Order } from "@/lib/orders";
 import { getMyOrders } from "@/app/actions/orders";
 
@@ -41,7 +42,7 @@ export default function Profile() {
 
   useEffect(() => {
     if (!isLoading && !isAuthenticated) {
-      router.push("/login");
+      router.push(localePath("/login", lang));
     }
   }, [isLoading, isAuthenticated, router]);
 
@@ -134,7 +135,7 @@ export default function Profile() {
               <button
                 onClick={async () => {
                   await logout();
-                  router.push("/");
+                  router.push(localePath("/", lang));
                 }}
                 className="mt-4 flex w-full items-center gap-3 rounded-lg px-4 py-3 font-body text-sm text-bark/40 transition-colors hover:text-secondary dark:text-cream/40"
               >

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { motion } from "framer-motion";
 import { Clock } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";

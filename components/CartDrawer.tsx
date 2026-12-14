@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { AnimatePresence, motion } from "framer-motion";
 import { X, ShoppingCart, Trash2 } from "lucide-react";
 import { useCart } from "@/context/CartContext";

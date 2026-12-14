@@ -3,39 +3,41 @@ import { notFound } from "next/navigation";
 import GuideArticle from "@/components/GuideArticle";
 import JsonLd from "@/components/JsonLd";
 import { GUIDES, getGuideById } from "@/lib/guides";
+import type { Lang } from "@/lib/translations";
+import { localePath } from "@/lib/i18n";
 import { SITE_URL, SITE_NAME, absoluteUrl, pageMetadata } from "@/lib/seo";
 
-export function generateStaticParams() {
-  return GUIDES.map((g) => ({ slug: g.id }));
-}
+// Shared by app/(el)/guide/[slug] and app/(en)/en/guide/[slug].
+export const guideStaticParams = () => GUIDES.map((g) => ({ slug: g.id }));
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const guide = getGuideById(params.slug);
+export function guideMetadata(slug: string, lang: Lang): Metadata {
+  const guide = getGuideById(slug);
   if (!guide) return {};
   return pageMetadata({
-    title: guide.metaTitle.el,
+    lang,
+    title: guide.metaTitle[lang],
     absoluteTitle: true,
-    description: guide.metaDescription.el,
+    description: guide.metaDescription[lang],
     path: `/guide/${guide.id}`,
-    imageAlt: guide.title.el,
+    imageAlt: guide.title[lang],
     type: "article",
   });
 }
 
 const stripLinks = (t: string) => t.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1");
 
-export default function GuidePage({ params }: { params: { slug: string } }) {
-  const guide = getGuideById(params.slug);
+export default function GuidePage({ slug, lang }: { slug: string; lang: Lang }) {
+  const guide = getGuideById(slug);
   if (!guide) notFound();
 
-  const url = absoluteUrl(`/guide/${guide.id}`);
+  const url = absoluteUrl(localePath(`/guide/${guide.id}`, lang));
   const jsonLd = [
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      headline: guide.title.el,
-      description: guide.metaDescription.el,
-      inLanguage: "el",
+      headline: guide.title[lang],
+      description: guide.metaDescription[lang],
+      inLanguage: lang,
       datePublished: guide.published,
       dateModified: guide.updated,
       mainEntityOfPage: url,
@@ -48,17 +50,17 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
       "@type": "FAQPage",
       mainEntity: guide.faq.map((f) => ({
         "@type": "Question",
-        name: f.q.el,
-        acceptedAnswer: { "@type": "Answer", text: stripLinks(f.a.el) },
+        name: f.q[lang],
+        acceptedAnswer: { "@type": "Answer", text: stripLinks(f.a[lang]) },
       })),
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Αρχική", item: SITE_URL },
-        { "@type": "ListItem", position: 2, name: "Οδηγοί", item: absoluteUrl("/guide") },
-        { "@type": "ListItem", position: 3, name: guide.title.el, item: url },
+        { "@type": "ListItem", position: 1, name: lang === "el" ? "Αρχική" : "Home", item: absoluteUrl(localePath("/", lang)) },
+        { "@type": "ListItem", position: 2, name: lang === "el" ? "Οδηγοί" : "Guides", item: absoluteUrl(localePath("/guide", lang)) },
+        { "@type": "ListItem", position: 3, name: guide.title[lang], item: url },
       ],
     },
   ];

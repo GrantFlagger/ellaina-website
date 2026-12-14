@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { Loader2, ArrowRight, ArrowLeft, CheckCircle2 } from "lucide-react";

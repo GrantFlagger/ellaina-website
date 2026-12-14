@@ -15,7 +15,16 @@ type PageMetaInput = {
   /** Set true to use `title` verbatim instead of the "%s | Ellaina Olive Oil" template. */
   absoluteTitle?: boolean;
   type?: "website" | "article";
+  /** Language of this page. `path` stays language-neutral ("/shop"); English is served under /en. */
+  lang?: "el" | "en";
 };
+
+const enPath = (path: string) => (path === "/" ? "/en" : `/en${path}`);
+
+/** hreflang alternates for a language-neutral path: Greek at the root, English under /en. */
+export function languageAlternates(path: string) {
+  return { el: path, en: enPath(path), "x-default": path };
+}
 
 /*
  * Builds a complete per-page Metadata object.
@@ -32,18 +41,21 @@ export function pageMetadata({
   imageAlt = SITE_NAME,
   absoluteTitle = false,
   type = "website",
+  lang = "el",
 }: PageMetaInput): Metadata {
+  const url = lang === "en" ? enPath(path) : path;
   const fullTitle = absoluteTitle ? title : `${title} | ${SITE_NAME}`;
   const images = [{ url: image, width: 1200, height: 630, alt: imageAlt }];
 
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    alternates: { canonical: path },
+    alternates: { canonical: url, languages: languageAlternates(path) },
     openGraph: {
       type,
-      locale: "el_GR",
-      url: path,
+      locale: lang === "en" ? "en_US" : "el_GR",
+      alternateLocale: lang === "en" ? "el_GR" : "en_US",
+      url,
       siteName: SITE_NAME,
       title: fullTitle,
       description,

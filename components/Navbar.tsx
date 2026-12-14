@@ -1,9 +1,10 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { stripLocale } from "@/lib/i18n";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ShoppingBag, User, ChevronDown } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
@@ -58,7 +59,8 @@ export default function Navbar() {
   const { count, openCart } = useCart();
   const { user, isAuthenticated } = useAuth();
   const t = translations[lang].nav;
-  const pathname = usePathname();
+  // Language-neutral path, so active states work on /en/... too.
+  const pathname = stripLocale(usePathname() ?? "/");
   const festive = useChristmasSeason();
 
   const ABOUT_GROUP = [

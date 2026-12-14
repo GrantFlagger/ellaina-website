@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { Fragment, type ReactNode } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import type { Guide } from "@/lib/guides";
