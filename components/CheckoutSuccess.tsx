@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { motion } from "framer-motion";
 import { CheckCircle2 } from "lucide-react";
 import { useCart } from "@/context/CartContext";

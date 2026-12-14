@@ -1,7 +1,8 @@
 "use client";
 
-import { createContext, useContext, useState, useEffect, type ReactNode } from "react";
+import { createContext, useContext, type ReactNode } from "react";
 import { type Lang } from "@/lib/translations";
+import { localePath } from "@/lib/i18n";
 
 type LanguageContextType = {
   lang: Lang;
@@ -13,20 +14,19 @@ const LanguageContext = createContext<LanguageContextType>({
   setLang: () => {},
 });
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("el");
-
-  useEffect(() => {
-    const stored = localStorage.getItem("lang") as Lang | null;
-    if (stored === "en" || stored === "el") setLangState(stored);
-  }, []);
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-    localStorage.setItem("lang", lang);
-  }, [lang]);
-
-  const setLang = (l: Lang) => setLangState(l);
+/*
+ * The language comes from the URL (/en/... = English, everything else Greek),
+ * passed in by the root layout of each language, so the server renders the
+ * right language and Google indexes both. Switching language navigates to the
+ * same page in the other language (a full load: each language has its own
+ * root layout with its own <html lang>).
+ */
+export function LanguageProvider({ lang, children }: { lang: Lang; children: ReactNode }) {
+  const setLang = (next: Lang) => {
+    if (next === lang) return;
+    const { pathname, search, hash } = window.location;
+    window.location.assign(localePath(pathname, next) + search + hash);
+  };
 
   return (
     <LanguageContext.Provider value={{ lang, setLang }}>
@@ -37,4 +37,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
 export function useLanguage() {
   return useContext(LanguageContext);
+}
+
+/** Prefixes internal paths for the current language, e.g. for router.push. */
+export function useLocalePath() {
+  const { lang } = useLanguage();
+  return (href: string) => localePath(href, lang);
 }

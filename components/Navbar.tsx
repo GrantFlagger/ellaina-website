@@ -1,9 +1,10 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { localePath, stripLocale } from "@/lib/i18n";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ShoppingBag, User, ChevronDown } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
@@ -54,11 +55,12 @@ export default function Navbar() {
   const [mobileB2bOpen, setMobileB2bOpen] = useState(false);
   const aboutRef = useRef<HTMLDivElement>(null);
   const b2bRef = useRef<HTMLDivElement>(null);
-  const { lang, setLang } = useLanguage();
+  const { lang } = useLanguage();
   const { count, openCart } = useCart();
   const { user, isAuthenticated } = useAuth();
   const t = translations[lang].nav;
-  const pathname = usePathname();
+  // Language-neutral path, so active states work on /en/... too.
+  const pathname = stripLocale(usePathname() ?? "/");
   const festive = useChristmasSeason();
 
   const ABOUT_GROUP = [
@@ -287,21 +289,27 @@ export default function Navbar() {
             </Link>
 
             <div className="flex items-center gap-0.5 font-body text-[0.8125rem] font-semibold">
-              <button
-                onClick={() => setLang("el")}
+              <a
+                href={localePath(pathname, "el")}
+                hrefLang="el"
+                lang="el"
+                aria-current={lang === "el" ? "true" : undefined}
                 className={`px-1.5 py-0.5 rounded transition-colors duration-150 ${lang === "el" ? "text-secondary" : `${controlColor}`}`}
                 aria-label="Ελληνικά"
               >
                 EL
-              </button>
+              </a>
               <span className={`${scrolled ? "text-bark/25 dark:text-cream/20" : "text-white/30"}`}>|</span>
-              <button
-                onClick={() => setLang("en")}
+              <a
+                href={localePath(pathname, "en")}
+                hrefLang="en"
+                lang="en"
+                aria-current={lang === "en" ? "true" : undefined}
                 className={`px-1.5 py-0.5 rounded transition-colors duration-150 ${lang === "en" ? "text-secondary" : `${controlColor}`}`}
                 aria-label="English"
               >
                 EN
-              </button>
+              </a>
             </div>
 
             {/* Profile — goes straight to /profile when signed in (the
@@ -584,19 +592,25 @@ export default function Navbar() {
                   Language
                 </span>
                 <div className="flex items-center gap-0.5 font-body text-sm font-semibold">
-                  <button
-                    onClick={() => setLang("el")}
+                  <a
+                    href={localePath(pathname, "el")}
+                    hrefLang="el"
+                    lang="el"
+                    aria-current={lang === "el" ? "true" : undefined}
                     className={`px-2 py-1 rounded transition-colors ${lang === "el" ? "text-secondary" : "text-bark/50 dark:text-cream/50 hover:text-bark dark:hover:text-cream"}`}
                   >
                     EL
-                  </button>
+                  </a>
                   <span className="text-bark/20 dark:text-cream/20">|</span>
-                  <button
-                    onClick={() => setLang("en")}
+                  <a
+                    href={localePath(pathname, "en")}
+                    hrefLang="en"
+                    lang="en"
+                    aria-current={lang === "en" ? "true" : undefined}
                     className={`px-2 py-1 rounded transition-colors ${lang === "en" ? "text-secondary" : "text-bark/50 dark:text-cream/50 hover:text-bark dark:hover:text-cream"}`}
                   >
                     EN
-                  </button>
+                  </a>
                 </div>
               </motion.div>
 

@@ -1,12 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import Image from "next/image";
 import { useRouter, useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import { Eye, EyeOff, Loader2, ArrowRight, CheckCircle2 } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { localePath } from "@/lib/i18n";
 import { resetPasswordWithToken } from "@/app/actions/auth";
 
 const fadeUp = {
@@ -172,7 +173,7 @@ export default function ResetPasswordForm() {
               </p>
 
               <button
-                onClick={() => router.push("/login")}
+                onClick={() => router.push(localePath("/login", lang))}
                 className="mt-8 flex items-center justify-center gap-2 rounded-full bg-secondary px-7 py-3.5 font-body text-sm font-semibold tracking-wide text-bark transition-all duration-200 hover:bg-secondary-600 hover:text-white active:scale-[0.98]"
               >
                 {t.goToLogin}

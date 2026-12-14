@@ -1,12 +1,13 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Eye, EyeOff, Loader2, ArrowRight, ChevronDown, Check } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { localePath } from "@/lib/i18n";
 import { useAuth, type AuthUser } from "@/context/AuthContext";
 import { resendVerification, signIn, signUp, verifyEmail } from "@/app/actions/auth";
 
@@ -146,7 +147,7 @@ export default function AuthForm({ mode }: { mode: Mode }) {
   const finish = async (user: AuthUser, gender?: string) => {
     login(user);
     if (gender) await updateUser({ gender });
-    router.push("/profile");
+    router.push(localePath("/profile", lang));
   };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {

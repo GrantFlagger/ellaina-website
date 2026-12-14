@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { motion } from "framer-motion";
 import { ShoppingCart, Check, ChevronRight } from "lucide-react";
 import { PRODUCT_SIZES, dbProductToSize, type ProductSize, type DbProduct } from "@/lib/products";
