@@ -176,9 +176,9 @@ export default function Benefits() {
                   {card.eyebrow}
                 </p>
 
-                <h3 className="relative z-10 mt-1.5 font-heading text-lg font-bold leading-snug text-bark dark:text-cream lg:text-xl">
+                <h2 className="relative z-10 mt-1.5 font-heading text-lg font-bold leading-snug text-bark dark:text-cream lg:text-xl">
                   {card.title}
-                </h3>
+                </h2>
 
                 <motion.div variants={underline} className="relative z-10 mt-3.5 h-px bg-secondary/45" />
 

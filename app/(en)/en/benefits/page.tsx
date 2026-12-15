@@ -7,6 +7,6 @@ export { default } from "@/app/(el)/benefits/page";
 export const metadata: Metadata = pageMetadata({
   lang: "en",
   title: "Benefits of Olive Oil",
-  description: "Extra virgin olive oil in the Mediterranean diet and Greek tradition — with recipes to enjoy it every day in your own kitchen.",
+  description: "Extra virgin olive oil in the Mediterranean diet and tradition: monounsaturated fats, vitamin E and simple everyday habits, from Ellaina in Greece.",
   path: "/benefits",
 });
