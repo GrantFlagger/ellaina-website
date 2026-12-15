@@ -67,10 +67,10 @@ export default function Benefits() {
               body: "Για γενιές, το ελαιόλαδο έχει θέση και στην παραδοσιακή περιποίηση του δέρματος και των μαλλιών στη Μεσόγειο. Το Ellaina είναι τρόφιμο — όχι καλλυντικό προϊόν.",
             },
             ritual: {
-              eyebrow: "Τελετουργία",
+              eyebrow: "Ρουτίνα",
               watermark: "ΞΗΜΕΡΩΜΑ",
-              title: "Το πρωινό σου τελετουργικό",
-              body: "Μια κουταλιά Ellaina με λίγο χυμό λεμονιού — ένα απλό μεσογειακό τελετουργικό πριν τον καφέ σου.",
+              title: "Η πρωινή σου ρουτίνα",
+              body: "Μια κουταλιά Ellaina με λίγο χυμό λεμονιού — μια απλή μεσογειακή συνήθεια πριν τον καφέ σου.",
             },
           },
         }
@@ -92,10 +92,10 @@ export default function Benefits() {
               body: "For generations, olive oil has also had a place in traditional Mediterranean skin and hair care. Ellaina is a food — not a cosmetic product.",
             },
             ritual: {
-              eyebrow: "Ritual",
+              eyebrow: "Routine",
               watermark: "DAWN",
-              title: "Your morning ritual",
-              body: "A spoonful of Ellaina with a little lemon juice — a simple Mediterranean ritual before your coffee.",
+              title: "Your morning routine",
+              body: "A spoonful of Ellaina with a little lemon juice — a simple Mediterranean habit before your coffee.",
             },
           },
         };
