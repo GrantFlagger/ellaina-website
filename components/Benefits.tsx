@@ -37,10 +37,11 @@ const underline = {
   visible: { width: "2.25rem", transition: { duration: 0.7, ease: "easeOut" as const, delay: 0.25 } },
 };
 
+// Pre-sized at 3x and served as is (no next/image resizing needed for icons this small).
 const CARD_META = [
-  { key: "health", icon: "/images/heart.png", delay: 0,   size: 56 },
-  { key: "beauty", icon: "/images/woman.png", delay: 0.4, size: 56 },
-  { key: "ritual", icon: "/images/shot.png",  delay: 0.8, size: 68 },
+  { key: "health", icon: "/images/heart.webp", delay: 0,   size: 56 },
+  { key: "beauty", icon: "/images/woman.webp", delay: 0.4, size: 56 },
+  { key: "ritual", icon: "/images/shot.webp",  delay: 0.8, size: 68 },
 ] as const;
 
 export default function Benefits() {
@@ -163,6 +164,7 @@ export default function Benefits() {
                 >
                   <Image
                     src={icon}
+                    unoptimized
                     alt=""
                     width={size}
                     height={size}
