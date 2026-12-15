@@ -25,6 +25,12 @@ const STATIC_ROUTES = [
 // Google keeps trusting lastmod (a build-time `new Date()` changes on every deploy).
 const CONTENT_UPDATED = new Date("2026-12-14");
 
+// Static pages changed after CONTENT_UPDATED.
+const ROUTE_UPDATED: Record<string, string> = {
+  "/benefits": "2026-12-15",
+  "/cookbook": "2026-12-15",
+};
+
 type Entry = { path: string; lastModified: Date };
 
 // Each page is listed in both languages (Greek at the root, English under /en),
@@ -39,7 +45,10 @@ const withLanguages = ({ path, lastModified }: Entry): MetadataRoute.Sitemap => 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = CONTENT_UPDATED;
   const entries: Entry[] = [
-    ...STATIC_ROUTES.map((path) => ({ path, lastModified })),
+    ...STATIC_ROUTES.map((path) => ({
+      path,
+      lastModified: ROUTE_UPDATED[path] ? new Date(ROUTE_UPDATED[path]) : lastModified,
+    })),
     ...PRODUCT_SIZES.map((p) => ({ path: `/shop/${p.id}`, lastModified })),
     ...RECIPES.map((r) => ({ path: `/cookbook/${r.id}`, lastModified: r.updated ? new Date(r.updated) : lastModified })),
     ...GUIDES.map((g) => ({ path: `/guide/${g.id}`, lastModified: new Date(g.updated) })),
