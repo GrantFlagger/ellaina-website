@@ -18,6 +18,8 @@ export type Recipe = {
   /** ISO date of the last content change (sitemap lastmod), when newer than the site-wide date. */
   updated?: string;
   image: string;
+  /** Required for third-party photos: shown under the recipe (CC BY needs author, source, license). */
+  imageCredit?: { author: string; sourceUrl: string; license: string; licenseUrl: string };
   // CSS object-position value for the card thumbnail (e.g. "center top",
   // "50% 20%"). Defaults to "center" when omitted. Use this for shots
   // where a bottle is being poured, so the top of the bottle stays visible
@@ -116,7 +118,13 @@ export const RECIPES: Recipe[] = [
       el: "Κρύο σιρόπι και ζεστά μελομακάρονα: αυτή η αντίθεση θερμοκρασίας τα κάνει να τραβήξουν σιρόπι χωρίς να λιώσουν",
       en: "Cold syrup and hot cookies: that temperature contrast lets them soak up the syrup without falling apart",
     },
-    image: "/images/recipes/melomakarona.png",
+    image: "/images/recipes/melomakarona.jpg",
+    imageCredit: {
+      author: "Alexander Baxevanis",
+      sourceUrl: "https://www.flickr.com/photos/futureshape/3126391954/",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    },
     imagePosition: "center",
   },
   {

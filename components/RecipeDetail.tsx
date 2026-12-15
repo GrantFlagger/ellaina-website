@@ -163,6 +163,20 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
             </ol>
           </motion.div>
         </div>
+
+        {recipe.imageCredit && (
+          <p className="mt-12 font-body text-xs text-bark/70 dark:text-cream/60">
+            {l === "el" ? "Φωτογραφία: " : "Photo: "}
+            <a href={recipe.imageCredit.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-secondary">
+              {recipe.imageCredit.author}
+            </a>
+            {", "}
+            <a href={recipe.imageCredit.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline underline-offset-2 hover:text-secondary">
+              {recipe.imageCredit.license}
+            </a>
+            {l === "el" ? " (προσαρμοσμένο μέγεθος και κάδρο)" : " (resized and cropped)"}
+          </p>
+        )}
       </div>
     </article>
   );
