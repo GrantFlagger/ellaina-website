@@ -37,10 +37,11 @@ const underline = {
   visible: { width: "2.25rem", transition: { duration: 0.7, ease: "easeOut" as const, delay: 0.25 } },
 };
 
+// Pre-sized at 3x and served as is (no next/image resizing needed for icons this small).
 const CARD_META = [
-  { key: "health", icon: "/images/heart.png", delay: 0,   size: 56 },
-  { key: "beauty", icon: "/images/woman.png", delay: 0.4, size: 56 },
-  { key: "ritual", icon: "/images/shot.png",  delay: 0.8, size: 68 },
+  { key: "health", icon: "/images/heart.webp", delay: 0,   size: 56 },
+  { key: "beauty", icon: "/images/woman.webp", delay: 0.4, size: 56 },
+  { key: "ritual", icon: "/images/shot.webp",  delay: 0.8, size: 68 },
 ] as const;
 
 export default function Benefits() {
@@ -67,10 +68,10 @@ export default function Benefits() {
               body: "Για γενιές, το ελαιόλαδο έχει θέση και στην παραδοσιακή περιποίηση του δέρματος και των μαλλιών στη Μεσόγειο. Το Ellaina είναι τρόφιμο — όχι καλλυντικό προϊόν.",
             },
             ritual: {
-              eyebrow: "Τελετουργία",
+              eyebrow: "Ρουτίνα",
               watermark: "ΞΗΜΕΡΩΜΑ",
-              title: "Το πρωινό σου τελετουργικό",
-              body: "Μια κουταλιά Ellaina με λίγο χυμό λεμονιού — ένα απλό μεσογειακό τελετουργικό πριν τον καφέ σου.",
+              title: "Η πρωινή σου ρουτίνα",
+              body: "Μια κουταλιά Ellaina με λίγο χυμό λεμονιού — μια απλή μεσογειακή συνήθεια πριν τον καφέ σου.",
             },
           },
         }
@@ -92,10 +93,10 @@ export default function Benefits() {
               body: "For generations, olive oil has also had a place in traditional Mediterranean skin and hair care. Ellaina is a food — not a cosmetic product.",
             },
             ritual: {
-              eyebrow: "Ritual",
+              eyebrow: "Routine",
               watermark: "DAWN",
-              title: "Your morning ritual",
-              body: "A spoonful of Ellaina with a little lemon juice — a simple Mediterranean ritual before your coffee.",
+              title: "Your morning routine",
+              body: "A spoonful of Ellaina with a little lemon juice — a simple Mediterranean habit before your coffee.",
             },
           },
         };
@@ -163,6 +164,7 @@ export default function Benefits() {
                 >
                   <Image
                     src={icon}
+                    unoptimized
                     alt=""
                     width={size}
                     height={size}
@@ -176,9 +178,9 @@ export default function Benefits() {
                   {card.eyebrow}
                 </p>
 
-                <h3 className="relative z-10 mt-1.5 font-heading text-lg font-bold leading-snug text-bark dark:text-cream lg:text-xl">
+                <h2 className="relative z-10 mt-1.5 font-heading text-lg font-bold leading-snug text-bark dark:text-cream lg:text-xl">
                   {card.title}
-                </h3>
+                </h2>
 
                 <motion.div variants={underline} className="relative z-10 mt-3.5 h-px bg-secondary/45" />
 
