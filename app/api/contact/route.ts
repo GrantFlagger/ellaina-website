@@ -7,8 +7,30 @@ const submissions = new Map<string, { count: number; expiresAt: number }>();
 
 type Fields = Record<string, unknown>;
 
+// Single-line text: control characters and line breaks become one space.
 function text(fields: Fields, key: string, maxLength = 200) {
-  return typeof fields[key] === "string" ? fields[key].trim().slice(0, maxLength) : "";
+  const value = fields[key];
+  return typeof value === "string"
+    ? value.replace(/[\u0000-\u001F\u007F-\u009F\u2028\u2029]+/g, " ").trim().slice(0, maxLength)
+    : "";
+}
+
+// Free text: keeps line breaks (as \n), tabs become spaces, other control characters are removed.
+function multilineText(fields: Fields, key: string, maxLength = 5000) {
+  const value = fields[key];
+  return typeof value === "string"
+    ? value
+        .replace(/\r\n|\r|\u2028|\u2029/g, "\n")
+        .replace(/\t/g, " ")
+        .replace(/[\u0000-\u0009\u000B-\u001F\u007F-\u009F]/g, "")
+        .trim()
+        .slice(0, maxLength)
+    : "";
+}
+
+function language(fields: Fields) {
+  const value = text(fields, "language", 10).toLowerCase();
+  return value === "el" || value === "en" ? value : "Not provided";
 }
 
 function validEmail(email: string) {
@@ -114,7 +136,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ ok: false, error: "Invalid request" }, { status: 400 });
   }
 
-  if (text(fields, "company_website", 500)) {
+  if (typeof fields.company_website === "string" && fields.company_website.slice(0, 500).trim()) {
     return NextResponse.json({ ok: true });
   }
   if (isRateLimited(request)) {
@@ -134,7 +156,7 @@ export async function POST(request: NextRequest) {
     const firstName = text(fields, "firstName", 100);
     const lastName = text(fields, "lastName", 100);
     const reason = text(fields, "reason", 200);
-    const message = text(fields, "message", 5000);
+    const message = multilineText(fields, "message", 5000);
     if (!firstName || !lastName || !reason || !message) {
       return NextResponse.json({ ok: false, error: "Complete the required fields" }, { status: 400 });
     }
@@ -151,7 +173,7 @@ export async function POST(request: NextRequest) {
   } else if (type === "b2b") {
     const businessName = text(fields, "businessName", 200);
     const contactName = text(fields, "contactName", 200);
-    const message = text(fields, "message", 5000);
+    const message = multilineText(fields, "message", 5000);
     if (!businessName || !contactName || !message) {
       return NextResponse.json({ ok: false, error: "Complete the required fields" }, { status: 400 });
     }
@@ -162,14 +184,14 @@ export async function POST(request: NextRequest) {
       `Contact: ${contactName}`,
       `Email: ${email}`,
       `Phone: ${text(fields, "phone", 40) || "Not provided"}`,
-      `Language: ${text(fields, "language", 2)}`,
+      `Language: ${language(fields)}`,
       "",
       message,
     ].join("\n");
   } else if (type === "restaurant") {
     const restaurantName = text(fields, "restaurantName", 200);
     const contactName = text(fields, "contactName", 200);
-    const message = text(fields, "message", 5000);
+    const message = multilineText(fields, "message", 5000);
     if (!restaurantName || !contactName || !message) {
       return NextResponse.json({ ok: false, error: "Complete the required fields" }, { status: 400 });
     }
@@ -181,7 +203,7 @@ export async function POST(request: NextRequest) {
       `Email: ${email}`,
       `Phone: ${text(fields, "phone", 40) || "Not provided"}`,
       `City: ${text(fields, "city", 100) || "Not provided"}`,
-      `Language: ${text(fields, "language", 2)}`,
+      `Language: ${language(fields)}`,
       "",
       message,
     ].join("\n");
