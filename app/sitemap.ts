@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: Entry[] = [
     ...STATIC_ROUTES.map((path) => ({ path, lastModified })),
     ...PRODUCT_SIZES.map((p) => ({ path: `/shop/${p.id}`, lastModified })),
-    ...RECIPES.map((r) => ({ path: `/cookbook/${r.id}`, lastModified })),
+    ...RECIPES.map((r) => ({ path: `/cookbook/${r.id}`, lastModified: r.updated ? new Date(r.updated) : lastModified })),
     ...GUIDES.map((g) => ({ path: `/guide/${g.id}`, lastModified: new Date(g.updated) })),
   ];
   return entries.flatMap(withLanguages);
