@@ -1,6 +1,10 @@
 export type Recipe = {
   id: string;
+  /** Shown under the "Christmas recipes" ribbon while the season is on (lib/seasonal.ts). */
+  christmas?: boolean;
   time: string;
+  /** Full time including resting, for the Recipe schema. Falls back to `time`. */
+  totalMinutes?: number;
   servings: { el: string; en: string };
   tag: { el: string; en: string };
   title: { el: string; en: string };
@@ -15,7 +19,11 @@ export type Recipe = {
   /** Search terms for the Recipe schema. */
   keywords: { el: string[]; en: string[] };
   tip: { el: string; en: string };
+  /** ISO date of the last content change (sitemap lastmod), when newer than the site-wide date. */
+  updated?: string;
   image: string;
+  /** Required for third-party photos: shown under the recipe (CC BY needs author, source, license). */
+  imageCredit?: { author: string; sourceUrl: string; license: string; licenseUrl: string };
   // CSS object-position value for the card thumbnail (e.g. "center top",
   // "50% 20%"). Defaults to "center" when omitted. Use this for shots
   // where a bottle is being poured, so the top of the bottle stays visible
@@ -29,6 +37,102 @@ export type Recipe = {
 /* ------------------------------------------------------------------ */
 
 export const RECIPES: Recipe[] = [
+  {
+    id: "melomakarona",
+    christmas: true,
+    time: "90' + 2h",
+    totalMinutes: 210,
+    servings: { el: "28–30 κομμάτια", en: "28–30 cookies" },
+    tag: { el: "Χριστουγεννιάτικο γλυκό", en: "Christmas treat" },
+    title: { el: "Μελομακάρονα με ελαιόλαδο", en: "Melomakarona with olive oil" },
+    lede: {
+      el: "Με καλό ελαιόλαδο, τα μελομακάρονα βγαίνουν μαλακά και μυρωδάτα. Πορτοκάλι, κανέλα, γαρίφαλο και σιρόπι με μέλι: τα Χριστούγεννα σε ένα κουλουράκι.",
+      en: "With good olive oil, melomakarona come out soft and fragrant. Orange, cinnamon, clove and a honey syrup: Christmas in a single cookie.",
+    },
+    seoTitle: { el: "Μελομακάρονα με Ελαιόλαδο: Συνταγή | Ellaina", en: "Melomakarona with Olive Oil: Christmas Recipe | Ellaina" },
+    metaDescription: {
+      el: "Μελομακάρονα με ελαιόλαδο, χωρίς βούτυρο: μαλακά, μυρωδάτα, με σιρόπι μελιού και καρύδια. Η συνταγή βήμα βήμα για το γιορτινό τραπέζι.",
+      en: "Melomakarona with olive oil and no butter: soft, spiced, dipped in honey syrup and topped with walnuts. A step-by-step recipe for the holiday table.",
+    },
+    updated: "2026-12-15",
+    ingredients: [
+      { el: "Ellaina", en: "Ellaina", q: { el: "200ml", en: "200ml" } },
+      { el: "Ζάχαρη άχνη", en: "Icing sugar", q: { el: "80γρ", en: "80g" } },
+      { el: "Φρέσκος χυμός πορτοκαλιού", en: "Fresh orange juice", q: { el: "150ml", en: "150ml" } },
+      { el: "Ξύσμα πορτοκαλιού", en: "Orange zest", q: { el: "1 πορτοκάλι", en: "1 orange" } },
+      { el: "Κονιάκ ή μπράντι", en: "Cognac or brandy", q: { el: "2 κ.σ.", en: "2 tbsp" } },
+      { el: "Σόδα μαγειρικής", en: "Baking soda", q: { el: "1/2 κ.γ.", en: "1/2 tsp" } },
+      { el: "Baking powder", en: "Baking powder", q: { el: "1 κ.γ.", en: "1 tsp" } },
+      { el: "Κανέλα αλεσμένη", en: "Ground cinnamon", q: { el: "1 κ.γ. + λίγη για το τέλος", en: "1 tsp + a little to finish" } },
+      { el: "Γαρίφαλο αλεσμένο", en: "Ground clove", q: { el: "1/4 κ.γ.", en: "1/4 tsp" } },
+      { el: "Αλεύρι γ.ο.χ.", en: "All-purpose flour", q: { el: "480γρ", en: "480g" } },
+      { el: "Σιμιγδάλι ψιλό", en: "Fine semolina", q: { el: "60γρ", en: "60g" } },
+      { el: "Μέλι (για το σιρόπι)", en: "Honey (for the syrup)", q: { el: "250γρ", en: "250g" } },
+      { el: "Ζάχαρη (για το σιρόπι)", en: "Sugar (for the syrup)", q: { el: "200γρ", en: "200g" } },
+      { el: "Νερό (για το σιρόπι)", en: "Water (for the syrup)", q: { el: "200ml", en: "200ml" } },
+      { el: "Ξυλάκι κανέλας και γαρίφαλα (για το σιρόπι)", en: "Cinnamon stick and cloves (for the syrup)", q: { el: "1 και 3–4", en: "1 and 3–4" } },
+      { el: "Καρύδια ψιλοκομμένα (για το πασπάλισμα)", en: "Finely chopped walnuts (to finish)", q: { el: "100γρ", en: "100g" } },
+    ],
+    keywords: {
+      el: ["μελομακάρονα", "μελομακάρονα με ελαιόλαδο", "χριστουγεννιάτικα γλυκά", "συνταγή με ελαιόλαδο"],
+      en: ["melomakarona", "Greek Christmas cookies", "honey walnut cookies", "olive oil cookies"],
+    },
+    steps: [
+      {
+        name: { el: "Σιρόπι", en: "Make the syrup" },
+        el: "Ξεκινάμε με το σιρόπι, για να προλάβει να κρυώσει. Σε κατσαρόλα βάζουμε το νερό, τη ζάχαρη, το μέλι, το ξυλάκι κανέλας και τα γαρίφαλα. Βράζουμε 5 λεπτά, ξαφρίζουμε αν χρειαστεί και το αφήνουμε να κρυώσει εντελώς.",
+        en: "Start with the syrup so it has time to cool. In a saucepan combine the water, sugar, honey, cinnamon stick and cloves. Boil for 5 minutes, skim if needed, and let it cool completely.",
+      },
+      { name: { el: "Προθέρμανση φούρνου", en: "Preheat the oven" }, el: "Προθερμαίνουμε τον φούρνο στους 180°C με αέρα.", en: "Preheat the oven to 180°C fan." },
+      {
+        name: { el: "Λάδι, πορτοκάλι και κονιάκ", en: "Oil, orange and brandy" },
+        el: "Σε μεγάλο μπολ ανακατεύουμε το Ellaina με την άχνη ζάχαρη. Σε ξεχωριστό δοχείο διαλύουμε τη σόδα στον χυμό πορτοκαλιού (θα αφρίσει) και τον προσθέτουμε μαζί με το ξύσμα και το κονιάκ.",
+        en: "In a large bowl mix the Ellaina with the icing sugar. In a separate cup dissolve the baking soda in the orange juice (it will foam), then add it along with the zest and brandy.",
+      },
+      {
+        name: { el: "Ζύμη", en: "Make the dough" },
+        el: "Ρίχνουμε σταδιακά το αλεύρι, το σιμιγδάλι, το baking powder, την κανέλα και το γαρίφαλο. Ζυμώνουμε απαλά, μόνο μέχρι να ενωθούν. Η ζύμη πρέπει να είναι μαλακή και να μην κολλάει στα χέρια. Αν κολλάει, προσθέτουμε λίγο αλεύρι.",
+        en: "Gradually add the flour, semolina, baking powder, cinnamon and clove. Knead gently, only until it comes together. The dough should be soft and not stick to your hands. If it does, add a little more flour.",
+      },
+      {
+        name: { el: "Πλάσιμο", en: "Shape the cookies" },
+        el: "Πλάθουμε οβάλ κουλουράκια των 35γρ περίπου και τα ακουμπάμε σε ταψί με αντικολλητικό χαρτί. Πατάμε ελαφρά την επιφάνεια με πιρούνι για να σχηματιστούν ραβδώσεις.",
+        en: "Shape the dough into ovals of about 35g each and place them on a lined baking tray. Press the top lightly with a fork to make ridges.",
+      },
+      {
+        name: { el: "Ψήσιμο", en: "Bake" },
+        el: "Ψήνουμε 20–25 λεπτά, μέχρι να πάρουν χρυσαφένιο χρώμα, χωρίς να σκουρύνουν.",
+        en: "Bake for 20–25 minutes, until golden but not dark.",
+      },
+      {
+        name: { el: "Σιρόπιασμα", en: "Dip in the syrup" },
+        el: "Βγάζουμε τα μελομακάρονα και τα βυθίζουμε αμέσως, ζεστά, στο κρύο σιρόπι για 20–30 δευτερόλεπτα το καθένα. Τα ανεβάζουμε με τρυπητή κουτάλα και τα αφήνουμε σε σχάρα να στραγγίξουν.",
+        en: "Take the cookies out and dip them straight away, still hot, in the cold syrup for 20–30 seconds each. Lift them with a slotted spoon and leave them on a rack to drain.",
+      },
+      {
+        name: { el: "Καρύδια και κανέλα", en: "Walnuts and cinnamon" },
+        el: "Πριν στεγνώσουν, πασπαλίζουμε με τα καρύδια και λίγη κανέλα.",
+        en: "Before they dry, sprinkle with the walnuts and a little cinnamon.",
+      },
+      {
+        name: { el: "Αναμονή", en: "Let them rest" },
+        el: "Τα αφήνουμε να σταθούν τουλάχιστον 2 ώρες πριν σερβίρουμε, για να τραβήξουν το σιρόπι.",
+        en: "Let them rest for at least 2 hours before serving, so they soak up the syrup.",
+      },
+    ],
+    tip: {
+      el: "Κρύο σιρόπι και ζεστά μελομακάρονα: αυτή η αντίθεση θερμοκρασίας τα κάνει να τραβήξουν σιρόπι χωρίς να λιώσουν",
+      en: "Cold syrup and hot cookies: that temperature contrast lets them soak up the syrup without falling apart",
+    },
+    image: "/images/recipes/melomakarona.jpg",
+    imageCredit: {
+      author: "Alexander Baxevanis",
+      sourceUrl: "https://www.flickr.com/photos/futureshape/3126391954/",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    },
+    imagePosition: "center",
+  },
   {
     id: "ladopita",
     time: "60'",

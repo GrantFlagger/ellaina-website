@@ -49,7 +49,7 @@ export default function RecipePage({ slug, lang }: { slug: string; lang: Lang })
       recipeCategory: recipe.tag[lang],
       recipeCuisine: lang === "el" ? "Ελληνική" : "Greek",
       recipeYield: recipe.servings[lang],
-      totalTime: toIsoDuration(recipe.time),
+      totalTime: recipe.totalMinutes ? `PT${recipe.totalMinutes}M` : toIsoDuration(recipe.time),
       recipeIngredient: recipe.ingredients.map((i) => `${i.q[lang]} ${i[lang]}`),
       recipeInstructions: recipe.steps.map((step, i) => ({
         "@type": "HowToStep",
