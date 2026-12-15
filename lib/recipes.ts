@@ -1,6 +1,10 @@
 export type Recipe = {
   id: string;
+  /** Shown under the "Christmas recipes" ribbon while the season is on (lib/seasonal.ts). */
+  christmas?: boolean;
   time: string;
+  /** Full time including resting, for the Recipe schema. Falls back to `time`. */
+  totalMinutes?: number;
   servings: { el: string; en: string };
   tag: { el: string; en: string };
   title: { el: string; en: string };
@@ -35,13 +39,15 @@ export type Recipe = {
 export const RECIPES: Recipe[] = [
   {
     id: "melomakarona",
-    time: "90'",
+    christmas: true,
+    time: "90' + 2h",
+    totalMinutes: 210,
     servings: { el: "28–30 κομμάτια", en: "28–30 cookies" },
     tag: { el: "Χριστουγεννιάτικο γλυκό", en: "Christmas treat" },
     title: { el: "Μελομακάρονα με ελαιόλαδο", en: "Melomakarona with olive oil" },
     lede: {
-      el: "Με ελαιόλαδο αντί για βούτυρο, τα μελομακάρονα βγαίνουν μαλακά και μυρωδάτα. Πορτοκάλι, κανέλα, γαρίφαλο και σιρόπι με μέλι: τα Χριστούγεννα σε ένα κουλουράκι.",
-      en: "With olive oil instead of butter, melomakarona come out soft and fragrant. Orange, cinnamon, clove and a honey syrup: Christmas in a single cookie.",
+      el: "Με καλό ελαιόλαδο, τα μελομακάρονα βγαίνουν μαλακά και μυρωδάτα. Πορτοκάλι, κανέλα, γαρίφαλο και σιρόπι με μέλι: τα Χριστούγεννα σε ένα κουλουράκι.",
+      en: "With good olive oil, melomakarona come out soft and fragrant. Orange, cinnamon, clove and a honey syrup: Christmas in a single cookie.",
     },
     seoTitle: { el: "Μελομακάρονα με Ελαιόλαδο: Συνταγή | Ellaina", en: "Melomakarona with Olive Oil: Christmas Recipe | Ellaina" },
     metaDescription: {
@@ -54,10 +60,10 @@ export const RECIPES: Recipe[] = [
       { el: "Ζάχαρη άχνη", en: "Icing sugar", q: { el: "80γρ", en: "80g" } },
       { el: "Φρέσκος χυμός πορτοκαλιού", en: "Fresh orange juice", q: { el: "150ml", en: "150ml" } },
       { el: "Ξύσμα πορτοκαλιού", en: "Orange zest", q: { el: "1 πορτοκάλι", en: "1 orange" } },
-      { el: "Κονιάκ ή μπράντι", en: "Brandy", q: { el: "2 κ.σ.", en: "2 tbsp" } },
+      { el: "Κονιάκ ή μπράντι", en: "Cognac or brandy", q: { el: "2 κ.σ.", en: "2 tbsp" } },
       { el: "Σόδα μαγειρικής", en: "Baking soda", q: { el: "1/2 κ.γ.", en: "1/2 tsp" } },
       { el: "Baking powder", en: "Baking powder", q: { el: "1 κ.γ.", en: "1 tsp" } },
-      { el: "Κανέλα αλεσμένη", en: "Ground cinnamon", q: { el: "1 κ.γ.", en: "1 tsp" } },
+      { el: "Κανέλα αλεσμένη", en: "Ground cinnamon", q: { el: "1 κ.γ. + λίγη για το τέλος", en: "1 tsp + a little to finish" } },
       { el: "Γαρίφαλο αλεσμένο", en: "Ground clove", q: { el: "1/4 κ.γ.", en: "1/4 tsp" } },
       { el: "Αλεύρι γ.ο.χ.", en: "All-purpose flour", q: { el: "480γρ", en: "480g" } },
       { el: "Σιμιγδάλι ψιλό", en: "Fine semolina", q: { el: "60γρ", en: "60g" } },
