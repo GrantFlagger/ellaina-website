@@ -2,16 +2,13 @@
  * Legal identity of the business, shown in the Terms, Privacy Policy and
  * Shipping & Returns pages. Greek/EU law requires these to be accurate and
  * easy to find for anyone buying online.
- *
- * TODO before launch: replace every "[…]" placeholder with the real values
- * from the GEMI registration (legal name, legal form, VAT number / ΑΦΜ,
- * tax office / ΔΟΥ).
+ * Keep them identical to the GEMI and tax registration.
  */
 export const COMPANY = {
   tradeName: "Ellaina Olive Oil",
-  legalName: { el: "KALAITZIS ALEXANDROS", en: "ΚΑΛΑΪΤΖΗΣ ΑΛΕΞΑΝΔΡΟΣ" },
-  vatNumber: "[031649589]",
-  taxOffice: { el: "[ΔΟΥ:Καλλιθέας]", en: "[Tax office: Kallithea]" },
+  legalName: { el: "ΚΑΛΑΪΤΖΗΣ ΑΛΕΞΑΝΔΡΟΣ", en: "KALAITZIS ALEXANDROS" },
+  vatNumber: "031649589",
+  taxOffice: { el: "ΔΟΥ Καλλιθέας", en: "Tax office: Kallithea" },
   gemi: "195010503000",
   address: {
     el: "Φρύνης 21, Παγκράτι, Αθήνα, Ελλάδα",
