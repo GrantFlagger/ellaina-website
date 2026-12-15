@@ -10,7 +10,10 @@ export type Recipe = {
   /** Meta + Recipe schema description, 120–160 chars. Falls back to `lede`. */
   metaDescription?: { el: string; en: string };
   ingredients: { el: string; en: string; q: { el: string; en: string } }[];
-  steps: { el: string; en: string }[];
+  /** `name` is a short summary of the step, used in the Recipe schema (HowToStep). */
+  steps: { name: { el: string; en: string }; el: string; en: string }[];
+  /** Search terms for the Recipe schema. */
+  keywords: { el: string[]; en: string[] };
   tip: { el: string; en: string };
   image: string;
   // CSS object-position value for the card thumbnail (e.g. "center top",
@@ -51,41 +54,54 @@ export const RECIPES: Recipe[] = [
       { el: "Ξύσμα λεμονιού", en: "Lemon zest", q: { el: "1 λεμόνι", en: "1 lemon" } },
       { el: "Αμύγδαλα & σουσάμι", en: "Almonds & sesame", q: { el: "για γαρνίρισμα", en: "for garnish" } },
     ],
+    keywords: {
+      el: ["λαδόπιτα", "λαδόπιτα Πρεβέζης", "συνταγή με ελαιόλαδο", "σιμιγδάλι", "νηστίσιμο γλυκό"],
+      en: ["ladopita", "Preveza olive oil cake", "olive oil dessert", "semolina", "vegan Greek dessert"],
+    },
     steps: [
-      { el: "Προθερμαίνουμε τον φούρνο στους 180°C.", en: "Preheat the oven to 180°C." },
+      { name: { el: "Προθέρμανση φούρνου", en: "Preheat the oven" }, el: "Προθερμαίνουμε τον φούρνο στους 180°C.", en: "Preheat the oven to 180°C." },
       {
+        name: { el: "Βράσιμο λαδιού, νερού και ζάχαρης", en: "Boil the oil, water and sugar" },
         el: "Σε μεγάλη κατσαρόλα βάζουμε το ελαιόλαδο, το νερό και τη ζάχαρη. Ζεσταίνουμε σε μέτρια φωτιά, ανακατεύοντας μέχρι να λιώσει η ζάχαρη και να πάρει βράση.",
         en: "In a large pot, combine the olive oil, water, and sugar. Heat over medium heat, stirring until the sugar dissolves and it comes to a boil.",
       },
       {
+        name: { el: "Πορτοκάλι και λεμόνι", en: "Add orange and lemon" },
         el: "Προσθέτουμε τον χυμό πορτοκαλιού και το ξύσμα λεμονιού.",
         en: "Add the orange juice and lemon zest.",
       },
       {
+        name: { el: "Προσθήκη σιμιγδαλιού", en: "Add the semolina" },
         el: "Μόλις ξαναπάρουν βράση τα υλικά, ρίχνουμε το σιμιγδάλι και ανακατεύουμε καλά.",
         en: "Once it returns to a boil, add the semolina and stir well.",
       },
       {
+        name: { el: "Προσθήκη αλευριού", en: "Add the flour" },
         el: "Προσθέτουμε το αλεύρι και ανακατεύουμε συνεχώς σε μέτρια φωτιά για 5–6 λεπτά, μέχρι να δημιουργηθεί μια κολλώδης μάζα.",
         en: "Add the flour and stir continuously over medium heat for 5–6 minutes, until it forms a sticky mass.",
       },
       {
+        name: { el: "Στρώσιμο στο ταψί", en: "Fill the tray" },
         el: "Αδειάζουμε το μείγμα σε βαθύ ταψί 30–32εκ. και ισιώνουμε καλά με κουτάλι.",
         en: "Pour the mixture into a deep 30–32cm baking tray and level it well with a spoon.",
       },
       {
+        name: { el: "Χάραγμα κομματιών", en: "Score the pieces" },
         el: "Χαράζουμε το μείγμα με χοντρό μαχαίρι σε τετράγωνα ή ρόμβους.",
         en: "Score the mixture with a thick knife into squares or diamonds.",
       },
       {
+        name: { el: "Αμύγδαλα και σουσάμι", en: "Almonds and sesame" },
         el: "Καρφώνουμε σε κάθε κομμάτι από ένα αμύγδαλο και πασπαλίζουμε με σουσάμι.",
         en: "Press one almond into each piece and sprinkle with sesame seeds.",
       },
       {
+        name: { el: "Ψήσιμο", en: "Bake" },
         el: "Ψήνουμε στο φούρνο για 50–60 λεπτά, μέχρι να ροδίσει καλά.",
         en: "Bake for 50–60 minutes, until nicely golden.",
       },
       {
+        name: { el: "Κρύωμα και σερβίρισμα", en: "Cool and serve" },
         el: "Αφήνουμε τη λαδόπιτα να κρυώσει ελαφρά και σερβίρουμε.",
         en: "Let the cake cool slightly, then serve.",
       },
@@ -121,25 +137,34 @@ export const RECIPES: Recipe[] = [
       { el: "Ellaina", en: "Ellaina", q: { el: "1/2 φλ.", en: "1/2 cup" } },
       { el: "Ρίγανη, αλάτι, πιπέρι", en: "Oregano, salt, pepper", q: { el: "—", en: "—" } },
     ],
+    keywords: {
+      el: ["μπριάμ", "μπριάμ στον φούρνο", "λαδερά", "λαχανικά στον φούρνο", "συνταγή με ελαιόλαδο"],
+      en: ["briam", "Greek roasted vegetables", "lathera", "baked vegetables", "olive oil recipe"],
+    },
     steps: [
-      { el: "Προθερμαίνουμε τον φούρνο στους 200°C.", en: "Preheat the oven to 200°C." },
+      { name: { el: "Προθέρμανση φούρνου", en: "Preheat the oven" }, el: "Προθερμαίνουμε τον φούρνο στους 200°C.", en: "Preheat the oven to 200°C." },
       {
+        name: { el: "Κόψιμο λαχανικών", en: "Cut the vegetables" },
         el: "Κόβουμε όλα τα λαχανικά σε χοντρές φέτες ή κομμάτια.",
         en: "Cut all the vegetables into thick slices or chunks.",
       },
       {
+        name: { el: "Στρώσιμο στο ταψί", en: "Arrange in the tray" },
         el: "Στρώνουμε τα λαχανικά σε ταψί μαζί με τις τριμμένες ντομάτες και το κρεμμύδι.",
         en: "Arrange the vegetables in a baking tray along with the grated tomatoes and onion.",
       },
       {
+        name: { el: "Λάδι και καρυκεύματα", en: "Oil and seasoning" },
         el: "Περιχύνουμε γενναιόδωρα με Ellaina και προσθέτουμε ρίγανη, αλάτι και πιπέρι. Ανακατεύουμε καλά ώστε όλα τα κομμάτια να καλυφθούν με λάδι.",
         en: "Drizzle generously with Ellaina and add oregano, salt, and pepper. Toss well so every piece is coated in oil.",
       },
       {
+        name: { el: "Ψήσιμο", en: "Bake" },
         el: "Ψήνουμε για 60–70 λεπτά, μέχρι τα λαχανικά να μαλακώσουν καλά και οι άκρες να ροδίσουν.",
         en: "Bake for 60–70 minutes, until the vegetables are very soft and the edges are golden.",
       },
       {
+        name: { el: "Σερβίρισμα", en: "Serve" },
         el: "Σερβίρουμε ζεστό ή σε θερμοκρασία δωματίου.",
         en: "Serve warm or at room temperature.",
       },
@@ -174,11 +199,16 @@ export const RECIPES: Recipe[] = [
       { el: "Ελιές Καλαμών", en: "Kalamata olives", q: { el: "μια χούφτα", en: "a handful" } },
       { el: "Ellaina", en: "Ellaina", q: { el: "4 κ.σ.", en: "4 tbsp" } },
     ],
+    keywords: {
+      el: ["χωριάτικη σαλάτα", "ελληνική σαλάτα", "φέτα", "ελιές Καλαμών", "σαλάτα με ελαιόλαδο"],
+      en: ["horiatiki", "Greek salad", "Greek village salad", "feta", "olive oil salad"],
+    },
     steps: [
-      { el: "Κόβουμε ντομάτα, αγγούρι και κρεμμύδι σε χοντρά κομμάτια.", en: "Cut the tomato, cucumber, and onion into thick pieces." },
-      { el: "Ανακατεύουμε απαλά σε μπολ μαζί με τις ελιές.", en: "Toss gently in a bowl together with the olives." },
-      { el: "Τοποθετούμε ολόκληρη τη φέτα από πάνω.", en: "Place the whole slab of feta on top." },
+      { name: { el: "Κόψιμο λαχανικών", en: "Cut the vegetables" }, el: "Κόβουμε ντομάτα, αγγούρι και κρεμμύδι σε χοντρά κομμάτια.", en: "Cut the tomato, cucumber, and onion into thick pieces." },
+      { name: { el: "Ανακάτεμα με τις ελιές", en: "Toss with the olives" }, el: "Ανακατεύουμε απαλά σε μπολ μαζί με τις ελιές.", en: "Toss gently in a bowl together with the olives." },
+      { name: { el: "Προσθήκη φέτας", en: "Add the feta" }, el: "Τοποθετούμε ολόκληρη τη φέτα από πάνω.", en: "Place the whole slab of feta on top." },
       {
+        name: { el: "Ρίγανη και ελαιόλαδο", en: "Oregano and olive oil" },
         el: "Πασπαλίζουμε με ρίγανη και περιχύνουμε γενναιόδωρα με Ellaina.",
         en: "Sprinkle with oregano and drizzle generously with Ellaina.",
       },
@@ -209,18 +239,25 @@ export const RECIPES: Recipe[] = [
       { el: "Ellaina", en: "Ellaina", q: { el: "γενναιόδωρα", en: "generously" } },
       { el: "Ρίγανη", en: "Oregano", q: { el: "—", en: "—" } },
     ],
+    keywords: {
+      el: ["ντάκος", "κρητικός ντάκος", "κριθαρένιο παξιμάδι", "μυζήθρα", "κρητική συνταγή"],
+      en: ["dakos", "Cretan dakos", "barley rusk", "mizithra", "Cretan recipe"],
+    },
     steps: [
       {
+        name: { el: "Μούσκεμα παξιμαδιού", en: "Moisten the rusk" },
         el: "Βρέχουμε ελαφρά το παξιμάδι με λίγο νερό, ώστε να μαλακώσει χωρίς να λιώσει.",
         en: "Lightly moisten the rusk with a little water, so it softens without falling apart.",
       },
-      { el: "Τρίβουμε την ντομάτα και την απλώνουμε από πάνω.", en: "Grate the tomato and spread it on top." },
-      { el: "Προσθέτουμε την τριμμένη μυζήθρα ή φέτα.", en: "Add the grated myzithra or feta." },
+      { name: { el: "Ντομάτα", en: "Add the tomato" }, el: "Τρίβουμε την ντομάτα και την απλώνουμε από πάνω.", en: "Grate the tomato and spread it on top." },
+      { name: { el: "Τυρί", en: "Add the cheese" }, el: "Προσθέτουμε την τριμμένη μυζήθρα ή φέτα.", en: "Add the grated myzithra or feta." },
       {
+        name: { el: "Ελαιόλαδο και ρίγανη", en: "Olive oil and oregano" },
         el: "Περιχύνουμε γενναιόδωρα με Ellaina και πασπαλίζουμε με ρίγανη.",
         en: "Drizzle generously with Ellaina and sprinkle with oregano.",
       },
       {
+        name: { el: "Αναμονή πριν το σερβίρισμα", en: "Rest before serving" },
         el: "Αφήνουμε 2–3 λεπτά να μουσκέψει το λάδι το παξιμάδι πριν σερβίρουμε.",
         en: "Let the oil soak into the rusk for 2–3 minutes before serving.",
       },
@@ -250,20 +287,27 @@ export const RECIPES: Recipe[] = [
       { el: "Χυμός λεμονιού", en: "Lemon juice", q: { el: "1 λεμόνι", en: "1 lemon" } },
       { el: "Ρίγανη ξερή", en: "Dried oregano", q: { el: "—", en: "—" } },
     ],
+    keywords: {
+      el: ["ψάρι με λαδολέμονο", "λαδολέμονο", "τσιπούρα", "λαβράκι", "ψητό ψάρι"],
+      en: ["ladolemono", "fish with lemon and olive oil", "sea bream", "sea bass", "Greek fish recipe"],
+    },
     steps: [
       {
+        name: { el: "Ψήσιμο ψαριού", en: "Cook the fish" },
         el: "Ψήνουμε το ψάρι σκέτο στη σχάρα ή στο φούρνο, μέχρι να ροδίσει καλά το δέρμα.",
         en: "Grill or bake the fish plain, until the skin is nicely golden.",
       },
       {
+        name: { el: "Ετοιμασία λαδολέμονου", en: "Make the ladolemono" },
         el: "Σε ένα μπολ ανακατεύουμε το Ellaina με τον χυμό λεμονιού και τη ρίγανη.",
         en: "In a bowl, whisk together the Ellaina, lemon juice, and oregano.",
       },
       {
+        name: { el: "Πινέλισμα", en: "Brush the fish" },
         el: "Μόλις το ψάρι βγει από τη φωτιά, το πινελίζουμε γενναιόδωρα με το λαδολέμονο.",
         en: "As soon as the fish comes off the heat, brush it generously with the ladolemono.",
       },
-      { el: "Σερβίρουμε αμέσως, όσο είναι ακόμα ζεστό.", en: "Serve immediately, while still warm." },
+      { name: { el: "Σερβίρισμα", en: "Serve" }, el: "Σερβίρουμε αμέσως, όσο είναι ακόμα ζεστό.", en: "Serve immediately, while still warm." },
     ],
     tip: { el: "Πινέλισε το λαδολέμονο εκτός φωτιάς", en: "Brush the ladolemono off the heat" },
     image: "/images/recipes/fish-ladolemono.png",
@@ -293,20 +337,28 @@ export const RECIPES: Recipe[] = [
       { el: "Πάπρικα καπνιστή", en: "Smoked paprika", q: { el: "μια πρέζα", en: "a pinch" } },
       { el: "Αλάτι", en: "Salt", q: { el: "—", en: "—" } },
     ],
+    keywords: {
+      el: ["χούμους", "σπιτικό χούμους", "ρεβίθια", "ταχίνι", "χούμους με ελαιόλαδο"],
+      en: ["hummus", "homemade hummus", "chickpeas", "tahini", "olive oil hummus"],
+    },
     steps: [
       {
+        name: { el: "Χτύπημα υλικών", en: "Blend the ingredients" },
         el: "Χτυπάμε στο μπλέντερ τα ρεβίθια, το ταχίνι, τον χυμό λεμονιού, το σκόρδο και το αλάτι.",
         en: "Blend the chickpeas, tahini, lemon juice, garlic, and salt together.",
       },
       {
+        name: { el: "Προσθήκη ελαιολάδου", en: "Stream in the olive oil" },
         el: "Με τον μπλέντερ ακόμα σε λειτουργία, προσθέτουμε το Ellaina σε λεπτή ροή, μέχρι το μείγμα να γίνει αφράτο και βελούδινο.",
         en: "With the blender still running, stream in the Ellaina slowly, until the mixture turns light and velvety.",
       },
       {
+        name: { el: "Δοκιμή", en: "Taste and adjust" },
         el: "Δοκιμάζουμε και διορθώνουμε αλάτι ή λεμόνι αν χρειάζεται.",
         en: "Taste and adjust salt or lemon if needed.",
       },
       {
+        name: { el: "Σερβίρισμα", en: "Serve" },
         el: "Σερβίρουμε σε πιάτο, ανοίγουμε μια λακκούβα στο κέντρο και περιχύνουμε με ακόμα λίγο Ellaina και πάπρικα.",
         en: "Serve on a plate, make a small well in the center, and finish with a little more Ellaina and paprika.",
       },

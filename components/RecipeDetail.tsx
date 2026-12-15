@@ -151,7 +151,7 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
             </h2>
             <ol className="mt-5 flex flex-col gap-6">
               {recipe.steps.map((step, i) => (
-                <li key={i} className="flex gap-4">
+                <li key={i} id={`step-${i + 1}`} className="flex scroll-mt-28 gap-4">
                   <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-secondary/12 font-heading text-sm font-bold text-secondary ring-1 ring-secondary/25">
                     {i + 1}
                   </span>
