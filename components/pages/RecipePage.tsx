@@ -51,7 +51,14 @@ export default function RecipePage({ slug, lang }: { slug: string; lang: Lang })
       recipeYield: recipe.servings[lang],
       totalTime: toIsoDuration(recipe.time),
       recipeIngredient: recipe.ingredients.map((i) => `${i.q[lang]} ${i[lang]}`),
-      recipeInstructions: recipe.steps.map((step) => ({ "@type": "HowToStep", text: step[lang] })),
+      recipeInstructions: recipe.steps.map((step, i) => ({
+        "@type": "HowToStep",
+        name: step.name[lang],
+        text: step[lang],
+        // Anchor rendered by RecipeDetail.
+        url: `${url}#step-${i + 1}`,
+      })),
+      keywords: recipe.keywords[lang].join(", "),
     },
     {
       "@context": "https://schema.org",
