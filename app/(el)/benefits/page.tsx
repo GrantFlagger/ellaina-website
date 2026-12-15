@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Benefits from "@/components/Benefits";
+import BenefitsGuide from "@/components/BenefitsGuide";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Τα Οφέλη του Ελαιολάδου",
+  title: "Οφέλη Ελαιολάδου: Χρήση, Φύλαξη & Διατροφή | Ellaina",
+  absoluteTitle: true,
   description:
-    "Το εξαιρετικό παρθένο ελαιόλαδο στη μεσογειακή διατροφή και παράδοση: μονοακόρεστα λιπαρά, βιταμίνη Ε και απλές καθημερινές συνήθειες.",
+    "Τα οφέλη του ελαιολάδου με απλά λόγια: τι σημαίνει εξαιρετικό παρθένο, ωμό ή στο μαγείρεμα, πώς φυλάσσεται και απαντήσεις σε συχνές ερωτήσεις.",
   path: "/benefits",
 });
 
@@ -13,6 +15,7 @@ export default function BenefitsPage() {
   return (
     <main>
       <Benefits />
+      <BenefitsGuide />
     </main>
   );
 }

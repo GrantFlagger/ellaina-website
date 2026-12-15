@@ -6,7 +6,9 @@ export { default } from "@/app/(el)/benefits/page";
 
 export const metadata: Metadata = pageMetadata({
   lang: "en",
-  title: "Benefits of Olive Oil",
-  description: "Extra virgin olive oil in the Mediterranean diet and tradition: monounsaturated fats, vitamin E and simple everyday habits, from Ellaina in Greece.",
+  title: "Olive Oil Benefits: Uses, Storage & Diet | Ellaina",
+  absoluteTitle: true,
+  description:
+    "Olive oil benefits in plain words: what extra virgin means, whether to use it raw or for cooking, how to store it, and answers to common questions.",
   path: "/benefits",
 });
