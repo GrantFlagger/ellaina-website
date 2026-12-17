@@ -171,6 +171,181 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    "id": "koroneiki",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "eyebrow": {
+      "el": "Οδηγός ποικιλίας",
+      "en": "Variety guide"
+    },
+    "title": {
+      "el": "Κορωνέικη: η πιο διαδεδομένη ελιά για λάδι στην Ελλάδα",
+      "en": "Koroneiki: Greece's most widespread olive for oil"
+    },
+    "metaTitle": {
+      "el": "Κορωνέικη: Η Πιο Διαδεδομένη Ελιά της Ελλάδας | Ellaina",
+      "en": "Koroneiki Olives: Greece's Main Oil Variety | Ellaina"
+    },
+    "metaDescription": {
+      "el": "Τι είναι η Κορωνέικη, πού καλλιεργείται, πώς είναι το λάδι της και τι αλλάζει όταν μαζεύεται νωρίς. Ένας απλός οδηγός για την πιο κοινή ελληνική ποικιλία.",
+      "en": "What Koroneiki is, where it grows, what its oil tastes like and what changes when it is picked early. A plain guide to Greece's most common olive variety."
+    },
+    "lede": {
+      "el": "Μικρός καρπός, πολύ λάδι και μια γεύση που ξεχωρίζει. Η Κορωνέικη είναι η ελιά που συναντάς στους περισσότερους ελαιώνες της Ελλάδας για λάδι — και πολύ πιθανόν στο μπουκάλι της κουζίνας σου.",
+      "en": "Small fruit, plenty of oil and a taste that stands out. Koroneiki is the olive you find in most of Greece's groves grown for oil — and very likely in the bottle in your kitchen."
+    },
+    "sections": [
+      {
+        "heading": {
+          "el": "Τι είναι η Κορωνέικη",
+          "en": "What Koroneiki is"
+        },
+        "paragraphs": {
+          "el": [
+            "Η Κορωνέικη είναι ελληνική ποικιλία ελιάς που καλλιεργείται σχεδόν αποκλειστικά για λάδι. Το όνομά της πιθανότατα προέρχεται από την Κορώνη της Μεσσηνίας. Είναι η πιο διαδεδομένη ποικιλία για λάδι στη χώρα, και γι' αυτό πολλοί Έλληνες τη γνωρίζουν χωρίς να ξέρουν το όνομά της.",
+            "Σε ορισμένα μέρη της Πελοποννήσου και της Κρήτης τη λένε και «λιανολιά» ή «ψιλολιά», λόγω του μικρού καρπού της. Αυτό συχνά μπερδεύει, γιατί υπάρχει και η [Λιανολιά Κερκύρας](/guide/lianolia), μια εντελώς διαφορετική ποικιλία του Ιονίου."
+          ],
+          "en": [
+            "Koroneiki is a Greek olive variety grown almost entirely for oil. Its name most likely comes from Koroni, a town in Messinia in the Peloponnese. It is the most widespread oil variety in the country, which is why many Greeks know it without knowing its name.",
+            "In parts of the Peloponnese and Crete it is also called “lianolia” or “psilolia” because of its small fruit. That often causes confusion, since there is also [Lianolia Kerkyras](/guide/lianolia), an entirely different variety from the Ionian islands."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Πού καλλιεργείται",
+          "en": "Where it grows"
+        },
+        "paragraphs": {
+          "el": [
+            "Η καρδιά της Κορωνέικης είναι η Πελοπόννησος και η Κρήτη, με τους ζεστούς, ξηρούς χειμώνες τους. Το δέντρο αντέχει πολύ καλά την ξηρασία και τον αέρα, αλλά όχι το έντονο κρύο. Γι' αυτό ευδοκιμεί στον νότο και λιγότερο σε ψυχρότερες, ορεινές περιοχές.",
+            "Η Κορωνέικη έχει ταξιδέψει και έξω από την Ελλάδα. Καλλιεργείται σήμερα, μεταξύ άλλων, στην Αυστραλία, στις Ηνωμένες Πολιτείες, στη Χιλή, στην Ισπανία, στην Ιταλία και στην Τυνησία, συχνά σε πυκνούς σύγχρονους ελαιώνες."
+          ],
+          "en": [
+            "The heartland of Koroneiki is the Peloponnese and Crete, with their warm, dry climate. The tree copes very well with drought and wind, but not with hard frost. That is why it thrives in the south and less so in colder, mountain areas.",
+            "Koroneiki has also travelled beyond Greece. Today it is grown in Australia, the United States, Chile, Spain, Italy and Tunisia, among other countries, often in dense modern groves."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Το δέντρο και ο καρπός",
+          "en": "The tree and the fruit"
+        },
+        "paragraphs": {
+          "el": [
+            "Ο καρπός της Κορωνέικης είναι από τους μικρότερους ανάμεσα στις ελληνικές ποικιλίες. Η απόδοσή της σε λάδι όμως είναι υψηλή, και αυτός είναι ένας από τους λόγους που οι παραγωγοί τη διαλέγουν. Σε ορισμένες περιοχές φυτεύεται σήμερα και στη θέση παλιότερων τοπικών ποικιλιών, ακριβώς γιατί δίνει περισσότερο και πιο σταθερά."
+          ],
+          "en": [
+            "Koroneiki fruit is among the smallest of the Greek varieties. Its oil yield, however, is high, and that is one of the reasons growers choose it. In some areas it is now planted in place of older local varieties, precisely because it gives more, and more steadily."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Πώς είναι το λάδι της",
+          "en": "What the oil is like"
+        },
+        "paragraphs": {
+          "el": [
+            "Το λάδι της Κορωνέικης είναι συνήθως φρουτώδες, με πράσινες νότες, ευχάριστη πικράδα και πιπεράτο τελείωμα στον λαιμό. Η ένταση εξαρτάται πολύ από το πότε μαζεύτηκε ο καρπός και από το πώς δουλεύτηκε στο ελαιοτριβείο.",
+            "Οι αναλύσεις δείχνουν ότι το λάδι της έχει υψηλό ελαϊκό οξύ, συνήθως πάνω από 70%. Αυτό το βοηθά να κρατά καλά τον χαρακτήρα του στον χρόνο, αν φυλαχτεί σωστά. Για το τι ορίζει ένα λάδι ως «εξαιρετικό παρθένο», δες τα [οφέλη του ελαιολάδου](/benefits)."
+          ],
+          "en": [
+            "Koroneiki oil is usually fruity, with green notes, a pleasant bitterness and a peppery finish at the back of the throat. How intense it is depends a great deal on when the olives were picked and how they were handled at the mill.",
+            "Analyses show that its oil is high in oleic acid, usually above 70%. That helps it keep its character well over time, if it is stored properly. For what makes an oil “extra virgin”, see the [benefits of olive oil](/benefits)."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Νωρίς ή αργά: το αγουρέλαιο",
+          "en": "Early or late: agourelaio"
+        },
+        "paragraphs": {
+          "el": [
+            "Όταν οι ελιές μαζεύονται νωρίς στη σεζόν, όσο είναι ακόμα πράσινες, δίνουν λιγότερο λάδι αλλά πιο έντονο: πιο πικρό, πιο πικάντικο και πιο πλούσιο σε φαινολικά συστατικά. Στην Ελλάδα αυτό το λάδι το λέμε αγουρέλαιο, και η Κορωνέικη είναι από τις πιο αγαπημένες ποικιλίες γι' αυτό.",
+            "Όσο ο καρπός ωριμάζει, το λάδι γίνεται πιο στρογγυλό και γλυκό. Κανένα από τα δύο δεν είναι «καλύτερο»: είναι θέμα γούστου και χρήσης."
+          ],
+          "en": [
+            "When the olives are picked early in the season, while still green, they give less oil but a more intense one: more bitter, more pungent and richer in phenolic compounds. In Greece this oil is called agourelaio, and Koroneiki is one of the favourite varieties for it.",
+            "As the fruit ripens, the oil becomes rounder and sweeter. Neither one is “better”: it is a matter of taste and use."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Στην κουζίνα",
+          "en": "In the kitchen"
+        },
+        "paragraphs": {
+          "el": [
+            "Ένα λάδι με χαρακτήρα σαν της Κορωνέικης ταιριάζει ωμό: σε μια [χωριάτικη σαλάτα](/cookbook/horiatiki), σε έναν [κρητικό ντάκο](/cookbook/dakos), πάνω σε όσπρια ή ψητό ψάρι. Αντέχει και στο μαγείρεμα, οπότε μπορείς να το χρησιμοποιείς για όλα. Θα βρεις περισσότερες ιδέες στο [βιβλίο συνταγών](/cookbook)."
+          ],
+          "en": [
+            "An oil with Koroneiki's character shines raw: in a [Greek village salad](/cookbook/horiatiki), on [Cretan dakos](/cookbook/dakos), over pulses or grilled fish. It also holds up in cooking, so you can use it for everything. You will find more ideas in [our cookbook](/cookbook)."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Η Κορωνέικη και η Ellaina",
+          "en": "Koroneiki and Ellaina"
+        },
+        "paragraphs": {
+          "el": [
+            "Το ελαιόλαδο που διαθέτουμε σήμερα είναι εξαιρετικό παρθένο από Κορωνέικη, ψυχρής έκθλιψης, με οξύτητα 0,24% και εργαστηριακή ανάλυση. Το βρίσκουμε μέσα από επιλεγμένους παραγωγούς. Δες το στη [φιάλη των 500 ml](/shop/500ml) ή, αν το θέλεις για την επιχείρησή σου, στη [χονδρική](/b2b/wholesale)."
+          ],
+          "en": [
+            "The olive oil we offer today is Koroneiki extra virgin, cold pressed, with an acidity of 0.24% and a lab analysis. We source it from selected producers. See it in the [500 ml bottle](/shop/500ml) or, for your business, on our [wholesale page](/b2b/wholesale)."
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "el": "Η Κορωνέικη είναι το ίδιο με τη Λιανολιά;",
+          "en": "Is Koroneiki the same as Lianolia?"
+        },
+        "a": {
+          "el": "Όχι. Σε κάποιες περιοχές την Κορωνέικη τη λένε τοπικά «λιανολιά», αλλά η Λιανολιά Κερκύρας είναι άλλη ποικιλία, με ψηλότερα δέντρα και μεταγενέστερη συγκομιδή.",
+          "en": "No. In some areas Koroneiki is locally called “lianolia”, but Lianolia Kerkyras is a different variety, with taller trees and a later harvest."
+        }
+      },
+      {
+        "q": {
+          "el": "Πού καλλιεργείται η Κορωνέικη;",
+          "en": "Where is Koroneiki grown?"
+        },
+        "a": {
+          "el": "Κυρίως στην Πελοπόννησο και στην Κρήτη. Καλλιεργείται επίσης σε πολλές χώρες, όπως η Αυστραλία, οι ΗΠΑ και η Χιλή.",
+          "en": "Mainly in the Peloponnese and Crete. It is also grown in many other countries, such as Australia, the United States and Chile."
+        }
+      },
+      {
+        "q": {
+          "el": "Γιατί το λάδι της «καίει» λίγο στον λαιμό;",
+          "en": "Why does its oil sting a little in the throat?"
+        },
+        "a": {
+          "el": "Είναι η πικάντικη νότα του φρέσκου λαδιού, πιο έντονη όταν ο καρπός μαζεύεται νωρίς. Δεν είναι ελάττωμα.",
+          "en": "It is the pungent note of fresh oil, stronger when the fruit is picked early. It is not a fault."
+        }
+      },
+      {
+        "q": {
+          "el": "Τι είναι το αγουρέλαιο Κορωνέικης;",
+          "en": "What is Koroneiki agourelaio?"
+        },
+        "a": {
+          "el": "Λάδι από ελιές που μαζεύτηκαν νωρίς, όσο ήταν ακόμα πράσινες. Βγαίνει λιγότερο, αλλά πιο έντονο, πικρό και πικάντικο.",
+          "en": "Oil from olives picked early, while still green. There is less of it, but it is more intense, bitter and pungent."
+        }
+      }
+    ]
+  },
 ];
 
 export function getGuideById(id: string): Guide | undefined {
