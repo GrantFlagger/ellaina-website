@@ -72,8 +72,8 @@ export default function GuideArticle({ guide }: { guide: Guide }) {
         <p className="mt-2 font-body text-sm leading-relaxed text-bark/65 dark:text-cream/55">
           {withLinks(
             l === "el"
-              ? "Δες το ελαιόλαδο που διαθέτουμε στο [κατάστημα](/shop), τις [συνεργασίες B2B](/b2b) ή [γράψε μας](/contact)."
-              : "See the olive oil in our [shop](/shop), our [B2B partnerships](/b2b), or [write to us](/contact).",
+              ? "Δες το ελαιόλαδο που διαθέτουμε στο [κατάστημα](/shop), τη [χονδρική](/b2b/wholesale) ή [γράψε μας](/contact)."
+              : "See the olive oil in our [shop](/shop), our [wholesale page](/b2b/wholesale), or [write to us](/contact).",
           )}
         </p>
       </div>

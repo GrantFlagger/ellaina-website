@@ -52,7 +52,7 @@ export default function ShopProduct() {
       </motion.div>
 
       <motion.div
-        className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3"
+        className={PRODUCT_SIZES.length === 1 ? "mx-auto grid max-w-sm grid-cols-1" : "grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3"}
         variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.12 } } }}
         initial="hidden"
         animate="visible"
@@ -99,7 +99,7 @@ function SizeCard({ size }: { size: ProductSize }) {
             alt={`Ellaina ${size.volume}`}
             fill
             className="object-contain p-8 transition-transform duration-500 group-hover:scale-[1.04]"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            sizes={PRODUCT_SIZES.length === 1 ? "(max-width: 640px) 100vw, 384px" : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"}
           />
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-primary/8">

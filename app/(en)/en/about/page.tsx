@@ -7,6 +7,6 @@ export { default } from "@/app/(el)/about/page";
 export const metadata: Metadata = pageMetadata({
   lang: "en",
   title: "Our Story & Values",
-  description: "Olive oil from all over Greece — and our own Lianolia production in Preveza. Meet the family behind Ellaina and the values we work by.",
+  description: "Olive oil from all over Greece — and our own Lianolia production in Preveza. Discover the story of Ellaina and the values we work by.",
   path: "/about",
 });

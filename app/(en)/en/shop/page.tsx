@@ -9,6 +9,6 @@ export const metadata: Metadata = pageMetadata({
   title: "Greek Koroneiki Extra Virgin Olive Oil | Ellaina",
   absoluteTitle: true,
   description:
-    "Discover Ellaina in 500 ml, 750 ml and 5 L. Koroneiki variety, cold pressed, with a full chemical analysis and nutrition information for every size.",
+    "Discover Ellaina in a 500 ml glass bottle. Koroneiki variety, cold pressed, with a full chemical analysis and nutrition information.",
   path: "/shop",
 });

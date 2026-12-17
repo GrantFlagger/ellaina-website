@@ -56,10 +56,10 @@ const ADVANTAGES = [
   {
     key: "people",
     icon: "/images/people.png",
-    titleEl: "Οικογενειακή Φροντίδα",
-    titleEn: "Family Care",
-    bodyEl: "Κάθε δέντρο φροντίζεται από τα ίδια χέρια εδώ και γενιές — καμία διαδικασία δεν είναι αυτοματοποιημένη.",
-    bodyEn: "Every tree is tended by the same hands for generations — nothing here is automated.",
+    titleEl: "Επιλεγμένοι Παραγωγοί",
+    titleEn: "Selected Producers",
+    bodyEl: "Συνεργαζόμαστε με επιλεγμένους παραγωγούς, που φροντίζουν τα δέντρα τους και μαζεύουν τον καρπό με το χέρι.",
+    bodyEn: "We work with selected producers who tend their trees and pick the fruit by hand.",
   },
   {
     key: "water",

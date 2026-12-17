@@ -22,7 +22,8 @@ const EMPTY: FormState = {
   message: "",
 };
 
-export default function B2BInquiryForm() {
+/** `audience`: producers (default) or buyers on the wholesale page. Only the wording differs. */
+export default function B2BInquiryForm({ audience = "producers" }: { audience?: "producers" | "buyers" } = {}) {
   const { lang } = useLanguage();
   const l = lang as "el" | "en";
 
@@ -52,6 +53,25 @@ export default function B2BInquiryForm() {
           error: "Something went wrong. Please try again or email us directly.",
         };
 
+  const label =
+    audience === "producers"
+      ? { businessName: t.businessName, message: t.message, submit: t.submit, sent: t.sent, error: t.error }
+      : l === "el"
+        ? {
+            businessName: "Επιχείρηση",
+            message: "Τι χρειάζεστε; Μεγέθη, ποσότητα και χώρα",
+            submit: "Στείλτε το αίτημα",
+            sent: "Ευχαριστούμε! Θα επικοινωνήσουμε μαζί σας σύντομα.",
+            error: "Κάτι πήγε στραβά. Δοκιμάστε ξανά ή γράψτε μας απευθείας.",
+          }
+        : {
+            businessName: "Business",
+            message: "What do you need? Sizes, quantity and country",
+            submit: "Send request",
+            sent: t.sent,
+            error: t.error,
+          };
+
   const update = (field: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
     setForm((f) => ({ ...f, [field]: e.target.value }));
 
@@ -69,7 +89,7 @@ export default function B2BInquiryForm() {
       response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ type: "b2b", ...form, language: lang }),
+        body: JSON.stringify({ type: "b2b", audience, ...form, language: lang }),
       });
     } catch {
       setStatus("error");
@@ -87,7 +107,7 @@ export default function B2BInquiryForm() {
   if (status === "sent") {
     return (
       <p className="rounded-xl bg-secondary/12 px-5 py-4 text-center font-body text-sm font-medium text-bark dark:text-cream">
-        {t.sent}
+        {label.sent}
       </p>
     );
   }
@@ -98,7 +118,7 @@ export default function B2BInquiryForm() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor="b2b-businessName" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/70 dark:text-cream/60">
-            {t.businessName}
+            {label.businessName}
           </label>
           <input id="b2b-businessName"
             type="text"
@@ -147,7 +167,7 @@ export default function B2BInquiryForm() {
 
       <div>
         <label htmlFor="b2b-message" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/70 dark:text-cream/60">
-          {t.message}
+          {label.message}
         </label>
         <textarea id="b2b-message"
           required
@@ -160,7 +180,9 @@ export default function B2BInquiryForm() {
 
       <p className="font-body text-xs leading-relaxed text-bark/60 dark:text-cream/55">
         {lang === "el"
-          ? "Χρησιμοποιούμε αυτά τα στοιχεία μόνο για να απαντήσουμε στο αίτημά σου. Δες την "
+          ? audience === "buyers"
+            ? "Χρησιμοποιούμε αυτά τα στοιχεία μόνο για να απαντήσουμε στο αίτημά σας. Δείτε την "
+            : "Χρησιμοποιούμε αυτά τα στοιχεία μόνο για να απαντήσουμε στο αίτημά σου. Δες την "
           : "We only use these details to respond to your request. See our "}
         <Link href="/privacy" className="underline underline-offset-2 hover:text-secondary">
           {lang === "el" ? "Πολιτική Απορρήτου" : "Privacy Policy"}
@@ -169,7 +191,7 @@ export default function B2BInquiryForm() {
       </p>
 
       {status === "error" && (
-        <p role="alert" className="font-body text-xs font-medium text-red-500">{t.error}</p>
+        <p role="alert" className="font-body text-xs font-medium text-red-500">{label.error}</p>
       )}
 
       <button
@@ -178,7 +200,7 @@ export default function B2BInquiryForm() {
         className="mt-2 flex items-center justify-center gap-2 rounded-full bg-secondary py-3.5 font-body text-sm font-semibold tracking-wide text-bark transition-all duration-200 hover:bg-secondary-600 hover:text-white active:scale-[0.98] disabled:opacity-60"
       >
         {status === "loading" ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" strokeWidth={2} />}
-        {t.submit}
+        {label.submit}
       </button>
     </form>
   );

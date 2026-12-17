@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "@/components/LocaleLink";
 import { motion } from "framer-motion";
 import { ShoppingCart, Check, ChevronRight } from "lucide-react";
-import { PRODUCT_SIZES, dbProductToSize, type ProductSize, type DbProduct } from "@/lib/products";
+import { PRODUCT_SIZES, VISIBLE_PRODUCT_IDS, dbProductToSize, type ProductSize, type DbProduct } from "@/lib/products";
 import { useLanguage } from "@/context/LanguageContext";
 import { useCart } from "@/context/CartContext";
 import { translations } from "@/lib/translations";
@@ -47,7 +47,8 @@ export default function Products() {
       .order("sort_order", { ascending: true })
       .then(({ data, error }) => {
         if (cancelled || error || !data || data.length === 0) return;
-        setSizes((data as DbProduct[]).map(dbProductToSize));
+        const visible = (data as DbProduct[]).map(dbProductToSize).filter((p) => VISIBLE_PRODUCT_IDS.includes(p.id));
+        if (visible.length > 0) setSizes(visible);
       });
 
     return () => {
@@ -92,7 +93,7 @@ export default function Products() {
         </motion.div>
 
         <motion.div
-          className="grid grid-cols-1 gap-6 sm:grid-cols-3 lg:gap-8"
+          className={sizes.length === 1 ? "mx-auto grid max-w-sm grid-cols-1" : "grid grid-cols-1 gap-6 sm:grid-cols-3 lg:gap-8"}
           variants={gridContainer}
           initial="hidden"
           whileInView="visible"
@@ -140,7 +141,7 @@ function ProductCard({ size }: { size: ProductSize }) {
               alt={`Ellaina Extra Virgin Olive Oil ${size.volume}`}
               fill
               className="object-contain p-6 transition-transform duration-500 group-hover:scale-[1.05]"
-              sizes="(max-width: 640px) 100vw, 33vw"
+              sizes={PRODUCT_SIZES.length === 1 ? "(max-width: 640px) 100vw, 384px" : "(max-width: 640px) 100vw, 33vw"}
             />
           ) : (
             <div className="flex h-full flex-col items-center justify-center gap-3">

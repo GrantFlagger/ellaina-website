@@ -32,13 +32,13 @@ const DEFAULTS = {
   el: {
     title: "Ellaina — Ελληνικό Εξαιρετικό Παρθένο Ελαιόλαδο",
     description:
-      "Εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης, ψυχρής έκθλιψης, οξύτητα 0,24%, πιστοποιημένο από διαπιστευμένο εργαστήριο. Διαθέσιμο σε 500 ml, 750 ml, 5 L.",
+      "Εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης, ψυχρής έκθλιψης, οξύτητα 0,24%, πιστοποιημένο από διαπιστευμένο εργαστήριο. Σε γυάλινη φιάλη 500 ml.",
     locale: "el_GR",
   },
   en: {
     title: "Ellaina — Greek Extra Virgin Olive Oil",
     description:
-      "Koroneiki extra virgin olive oil, cold pressed, acidity 0.24%, certified by an accredited laboratory. Available in 500 ml, 750 ml and 5 L bottles.",
+      "Koroneiki extra virgin olive oil, cold pressed, acidity 0.24%, certified by an accredited laboratory. In a 500 ml glass bottle.",
     locale: "en_US",
   },
 } as const;

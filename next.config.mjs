@@ -64,6 +64,11 @@ const nextConfig = {
         { source: `/el${from}`, destination: to, permanent: true },
         { source: `/sv${from}`, destination: to, permanent: true },
       ]),
+      // Sizes not shown at the moment (see VISIBLE_PRODUCT_IDS in lib/products.ts). Temporary on purpose.
+      ...["750ml", "5L"].flatMap((id) => [
+        { source: `/shop/${id}`, destination: "/shop", permanent: false },
+        { source: `/en/shop/${id}`, destination: "/en/shop", permanent: false },
+      ]),
       // Remaining Wix language-prefixed pages (/el/..., and /sv/... which
       // Google still crawls from the old site's Swedish language version).
       { source: "/el", destination: "/", permanent: true },

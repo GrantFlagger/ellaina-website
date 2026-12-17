@@ -52,7 +52,7 @@ const en = {
   },
   products: {
     label:          'Standard Collection',
-    heading:        'From Our Grove to Your Table',
+    heading:        'From the Grove to Your Table',
     description:    'Koroneiki variety, cold-pressed in Greece. Authentic taste in every drop.',
     orderNow:       'Order Now',
     photoComingSoon:'Photo coming soon',
@@ -222,7 +222,7 @@ const el: typeof en = {
   },
   products: {
     label:          'Τυπική Συλλογή',
-    heading:        'Από το Ελαιώνα στο Τραπέζι σου',
+    heading:        'Από τον Ελαιώνα στο Τραπέζι σου',
     description:    'Ποικιλία Κορωνέικη, ψυχρή έκθλιψη στην Ελλάδα. Αυθεντική γεύση σε κάθε σταγόνα.',
     orderNow:       'Παράγγειλε Τώρα',
     photoComingSoon:'Φωτογραφία σύντομα',

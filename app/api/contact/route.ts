@@ -177,9 +177,11 @@ export async function POST(request: NextRequest) {
     if (!businessName || !contactName || !message) {
       return NextResponse.json({ ok: false, error: "Complete the required fields" }, { status: 400 });
     }
-    subject = `[Website B2B inquiry] ${businessName}`;
+    // The wholesale page and the producers page share this form type.
+    const kind = text(fields, "audience", 20) === "buyers" ? "wholesale" : "B2B";
+    subject = `[Website ${kind} inquiry] ${businessName}`;
     content = [
-      "New B2B inquiry",
+      `New ${kind} inquiry`,
       `Business: ${businessName}`,
       `Contact: ${contactName}`,
       `Email: ${email}`,

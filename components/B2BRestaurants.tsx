@@ -4,7 +4,10 @@ import Link from "@/components/LocaleLink";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/context/LanguageContext";
 import RestaurantInquiryForm from "@/components/RestaurantInquiryForm";
+import Faq, { faqJsonLd } from "@/components/Faq";
+import JsonLd from "@/components/JsonLd";
 import Image from "next/image";
+import { RESTAURANT_FAQ } from "@/lib/wholesale";
 
 const fadeUp = {
   hidden:  { opacity: 0, y: 24 },
@@ -58,8 +61,11 @@ export default function B2BRestaurants() {
           formHeading: "Request a proposal for your restaurant",
         };
 
+  const faq = RESTAURANT_FAQ[l];
+
   return (
     <div>
+      <JsonLd data={faqJsonLd(faq.items, l)} />
             {/* Hero — restaurant-table image with dark overlay */}
       <section className="relative flex min-h-[55vh] items-center overflow-hidden">
         <Image
@@ -150,6 +156,12 @@ export default function B2BRestaurants() {
             {copy.brandLine2}
           </p>
         </motion.div>
+      </section>
+
+      <section className="pt-20 lg:pt-28">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <Faq heading={faq.heading} items={faq.items} />
+        </div>
       </section>
 
       {/* Dedicated restaurant inquiry form */}
