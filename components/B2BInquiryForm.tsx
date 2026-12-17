@@ -55,19 +55,21 @@ export default function B2BInquiryForm({ audience = "producers" }: { audience?: 
 
   const label =
     audience === "producers"
-      ? { businessName: t.businessName, message: t.message, submit: t.submit, sent: t.sent }
+      ? { businessName: t.businessName, message: t.message, submit: t.submit, sent: t.sent, error: t.error }
       : l === "el"
         ? {
             businessName: "Επιχείρηση",
             message: "Τι χρειάζεστε; Μεγέθη, ποσότητα και χώρα",
             submit: "Στείλτε το αίτημα",
             sent: "Ευχαριστούμε! Θα επικοινωνήσουμε μαζί σας σύντομα.",
+            error: "Κάτι πήγε στραβά. Δοκιμάστε ξανά ή γράψτε μας απευθείας.",
           }
         : {
             businessName: "Business",
             message: "What do you need? Sizes, quantity and country",
             submit: "Send request",
             sent: t.sent,
+            error: t.error,
           };
 
   const update = (field: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
@@ -87,7 +89,7 @@ export default function B2BInquiryForm({ audience = "producers" }: { audience?: 
       response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ type: "b2b", ...form, language: lang }),
+        body: JSON.stringify({ type: "b2b", audience, ...form, language: lang }),
       });
     } catch {
       setStatus("error");
@@ -178,7 +180,9 @@ export default function B2BInquiryForm({ audience = "producers" }: { audience?: 
 
       <p className="font-body text-xs leading-relaxed text-bark/60 dark:text-cream/55">
         {lang === "el"
-          ? "Χρησιμοποιούμε αυτά τα στοιχεία μόνο για να απαντήσουμε στο αίτημά σου. Δες την "
+          ? audience === "buyers"
+            ? "Χρησιμοποιούμε αυτά τα στοιχεία μόνο για να απαντήσουμε στο αίτημά σας. Δείτε την "
+            : "Χρησιμοποιούμε αυτά τα στοιχεία μόνο για να απαντήσουμε στο αίτημά σου. Δες την "
           : "We only use these details to respond to your request. See our "}
         <Link href="/privacy" className="underline underline-offset-2 hover:text-secondary">
           {lang === "el" ? "Πολιτική Απορρήτου" : "Privacy Policy"}
@@ -187,7 +191,7 @@ export default function B2BInquiryForm({ audience = "producers" }: { audience?: 
       </p>
 
       {status === "error" && (
-        <p role="alert" className="font-body text-xs font-medium text-red-500">{t.error}</p>
+        <p role="alert" className="font-body text-xs font-medium text-red-500">{label.error}</p>
       )}
 
       <button

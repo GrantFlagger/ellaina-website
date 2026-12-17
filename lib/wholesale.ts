@@ -41,7 +41,7 @@ export const WHOLESALE: Record<
     restaurants: "Έχετε εστιατόριο και θέλετε φιάλες με το όνομά σας; Δείτε την [πρόταση για εστιατόρια](/b2b/restaurants).",
     oilHeading: "Τι λάδι προσφέρουμε",
     oil: [
-      "Το ελαιόλαδό μας είναι εξαιρετικό παρθένο ελαιόλαδο ποικιλίας Κορωνέικης, ψυχρής έκθλιψης, με οξύτητα 0,24%. Τη βλέπετε σήμερα σε [γυάλινη φιάλη 500 ml](/shop/500ml), με τη χημική ανάλυση και τα διατροφικά στοιχεία. Για άλλο μέγεθος ή συσκευασία, ρωτήστε μας.",
+      "Το ελαιόλαδο που διαθέτουμε σήμερα είναι εξαιρετικό παρθένο ελαιόλαδο ποικιλίας Κορωνέικης, ψυχρής έκθλιψης, με οξύτητα 0,24%. Δείτε το σε [γυάλινη φιάλη 500 ml](/shop/500ml), με τη χημική ανάλυση και τα διατροφικά στοιχεία. Για άλλο μέγεθος ή συσκευασία, ρωτήστε μας.",
       "Συνεργαζόμαστε με επιλεγμένους παραγωγούς από όλη την Ελλάδα. Αν ψάχνετε κάτι διαφορετικό, γράψτε μας και θα σας πούμε τι μπορούμε να βρούμε.",
     ],
     stepsHeading: "Πώς γίνεται η συνεργασία",
@@ -79,7 +79,7 @@ export const WHOLESALE: Record<
       },
       {
         q: "Είμαι παραγωγός. Μπορώ να πουλήσω μέσω της Ellaina;",
-        a: "Ναι, γι' αυτό έχουμε ξεχωριστή [υπηρεσία για παραγωγούς](/b2b): ανάλυση σε συνεργαζόμενο χημείο, εμφιάλωση, ετικέτα, νομική υποστήριξη και μεταφορά.",
+        a: "Ναι, γι' αυτό έχουμε ξεχωριστή [υπηρεσία για παραγωγούς](/b2b): ανάλυση σε ανεξάρτητο χημείο, εμφιάλωση, ετικέτα, νομική υποστήριξη και μεταφορά.",
       },
     ],
     formLabel: "Ας μιλήσουμε",
@@ -92,14 +92,14 @@ export const WHOLESALE: Record<
     cta: "Request a quote",
     audienceHeading: "Who it is for",
     audience: [
-      { lead: "Shops and delis", text: "that want a Greek olive oil with a story on their shelf." },
+      { lead: "Shops and delis", text: "that want a Greek olive oil with character on their shelf." },
       { lead: "Hotels and professional kitchens", text: "that need steady quality all year round." },
       { lead: "Importers and distributors", text: "looking for a partner in Greece." },
     ],
     restaurants: "Do you run a restaurant and want bottles with your name on them? See our [offer for restaurants](/b2b/restaurants).",
     oilHeading: "The oil we offer",
     oil: [
-      "Our olive oil is Koroneiki extra virgin olive oil, cold pressed, with an acidity of 0.24%. You can see it today in a [500 ml glass bottle](/shop/500ml), with the chemical analysis and the nutrition facts. For another size or packaging, ask us.",
+      "The oil we offer today is Koroneiki extra virgin olive oil, cold pressed, with an acidity of 0.24%. See it in a [500 ml glass bottle](/shop/500ml), with the chemical analysis and the nutrition facts. For another size or packaging, ask us.",
       "We work with selected producers from all over Greece. If you are looking for something different, write to us and we will tell you what we can find.",
     ],
     stepsHeading: "How it works",
@@ -137,7 +137,7 @@ export const WHOLESALE: Record<
       },
       {
         q: "I am a producer. Can I sell through Ellaina?",
-        a: "Yes, we have a separate [service for producers](/b2b): analysis at a partner laboratory, bottling, label design, legal support and transport.",
+        a: "Yes, we have a separate [service for producers](/b2b): analysis at an independent laboratory, bottling, label design, legal support and transport.",
       },
     ],
     formLabel: "Let's talk",

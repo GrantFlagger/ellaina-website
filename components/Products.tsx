@@ -141,7 +141,7 @@ function ProductCard({ size }: { size: ProductSize }) {
               alt={`Ellaina Extra Virgin Olive Oil ${size.volume}`}
               fill
               className="object-contain p-6 transition-transform duration-500 group-hover:scale-[1.05]"
-              sizes="(max-width: 640px) 100vw, 33vw"
+              sizes={PRODUCT_SIZES.length === 1 ? "(max-width: 640px) 100vw, 384px" : "(max-width: 640px) 100vw, 33vw"}
             />
           ) : (
             <div className="flex h-full flex-col items-center justify-center gap-3">

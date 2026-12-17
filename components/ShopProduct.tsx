@@ -99,7 +99,7 @@ function SizeCard({ size }: { size: ProductSize }) {
             alt={`Ellaina ${size.volume}`}
             fill
             className="object-contain p-8 transition-transform duration-500 group-hover:scale-[1.04]"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            sizes={PRODUCT_SIZES.length === 1 ? "(max-width: 640px) 100vw, 384px" : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"}
           />
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-primary/8">
