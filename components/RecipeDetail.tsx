@@ -4,7 +4,8 @@ import Link from "@/components/LocaleLink";
 import { motion } from "framer-motion";
 import { ArrowLeft, Clock, Users, Droplets } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
-import type { Recipe } from "@/lib/recipes";
+import { PRODUCT_PURCHASES_ENABLED } from "@/lib/availability";
+import { RECIPES, type Recipe } from "@/lib/recipes";
 import Image from "next/image";
 
 const fadeUp = {
@@ -21,6 +22,22 @@ const container = {
   visible: { transition: { staggerChildren: 0.1, delayChildren: 0.05 } },
 };
 
+function PhotoCredit({ credit, lang, className }: { credit: NonNullable<Recipe["imageCredit"]>; lang: "el" | "en"; className: string }) {
+  return (
+    <p className={`font-body text-xs text-bark/70 dark:text-cream/60 ${className}`}>
+      {lang === "el" ? "Φωτογραφία: " : "Photo: "}
+      <a href={credit.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-secondary">
+        {credit.author}
+      </a>
+      {", "}
+      <a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline underline-offset-2 hover:text-secondary">
+        {credit.license}
+      </a>
+      {lang === "el" ? " (προσαρμοσμένο μέγεθος και κάδρο)" : " (resized and cropped)"}
+    </p>
+  );
+}
+
 export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
   const { lang } = useLanguage();
   const l = lang as "el" | "en";
@@ -28,7 +45,14 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
   const backLabel = lang === "el" ? "Όλες οι συνταγές" : "All recipes";
   const ingredientsLabel = lang === "el" ? "Υλικά" : "Ingredients";
   const methodLabel = lang === "el" ? "Εκτέλεση" : "Method";
-  const shopCta = lang === "el" ? "Αγόρασε Ellaina" : "Shop Ellaina";
+  const shopCta = PRODUCT_PURCHASES_ENABLED
+    ? (lang === "el" ? "Αγόρασε Ellaina" : "Shop Ellaina")
+    : (lang === "el" ? "Δες το ελαιόλαδό μας" : "See our olive oil");
+  const moreLabel = lang === "el" ? "Δες και αυτές τις συνταγές" : "More recipes";
+
+  // The next three in RECIPES, wrapping around, so every recipe gets links from others.
+  const index = RECIPES.findIndex((r) => r.id === recipe.id);
+  const more = [1, 2, 3].map((step) => RECIPES[(index + step) % RECIPES.length]);
 
   return (
     <article>
@@ -164,19 +188,33 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
           </motion.div>
         </div>
 
-        {recipe.imageCredit && (
-          <p className="mt-12 font-body text-xs text-bark/70 dark:text-cream/60">
-            {l === "el" ? "Φωτογραφία: " : "Photo: "}
-            <a href={recipe.imageCredit.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-secondary">
-              {recipe.imageCredit.author}
-            </a>
-            {", "}
-            <a href={recipe.imageCredit.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline underline-offset-2 hover:text-secondary">
-              {recipe.imageCredit.license}
-            </a>
-            {l === "el" ? " (προσαρμοσμένο μέγεθος και κάδρο)" : " (resized and cropped)"}
-          </p>
-        )}
+        {recipe.imageCredit && <PhotoCredit credit={recipe.imageCredit} lang={l} className="mt-12" />}
+
+        <section className="mt-12 border-t border-light pt-10 dark:border-white/10">
+          <h2 className="font-heading text-xl font-bold text-bark dark:text-cream">{moreLabel}</h2>
+          <ul className="mt-6 grid grid-cols-1 gap-8 sm:grid-cols-3 sm:gap-6">
+            {more.map((r) => (
+              // The title link is stretched over the card, so the image is clickable too.
+              <li key={r.id} className="group relative min-w-0">
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl">
+                  <Image
+                    src={r.image}
+                    alt={r.title[l] ?? r.title.el}
+                    fill
+                    className="object-cover object-center"
+                    sizes="(max-width: 640px) 100vw, 280px"
+                  />
+                </div>
+                <h3 className="mt-3 font-heading text-base font-bold text-bark transition-colors group-hover:text-secondary dark:text-cream dark:group-hover:text-secondary">
+                  <Link href={`/cookbook/${r.id}`} className="after:absolute after:inset-0">
+                    {r.title[l] ?? r.title.el}
+                  </Link>
+                </h3>
+                {r.imageCredit && <PhotoCredit credit={r.imageCredit} lang={l} className="relative z-10 mt-1.5" />}
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </article>
   );

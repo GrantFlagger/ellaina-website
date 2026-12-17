@@ -173,9 +173,11 @@ function ProductCard({ size }: { size: ProductSize }) {
           </p>
 
           <div className="mt-auto">
-            <div className="mt-4 flex items-center justify-between border-t border-light/60 dark:border-white/8 pt-4">
-              <span className="font-heading text-lg font-bold text-primary dark:text-secondary">{size.price}</span>
-            </div>
+            {PRODUCT_PURCHASES_ENABLED && (
+              <div className="mt-4 flex items-center justify-between border-t border-light/60 dark:border-white/8 pt-4">
+                <span className="font-heading text-lg font-bold text-primary dark:text-secondary">{size.price}</span>
+              </div>
+            )}
             {PRODUCT_PURCHASES_ENABLED ? (
               <button
                 onClick={handleAdd}

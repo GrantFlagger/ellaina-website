@@ -27,6 +27,7 @@ const CONTENT_UPDATED = new Date("2026-12-14");
 
 // Static pages changed after CONTENT_UPDATED.
 const ROUTE_UPDATED: Record<string, string> = {
+  "/shop": "2026-12-17",
   "/benefits": "2026-12-15",
   "/cookbook": "2026-12-15",
 };
@@ -49,7 +50,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       path,
       lastModified: ROUTE_UPDATED[path] ? new Date(ROUTE_UPDATED[path]) : lastModified,
     })),
-    ...PRODUCT_SIZES.map((p) => ({ path: `/shop/${p.id}`, lastModified })),
+    // Product pages change together with the shop page.
+    ...PRODUCT_SIZES.map((p) => ({ path: `/shop/${p.id}`, lastModified: new Date(ROUTE_UPDATED["/shop"]) })),
     ...RECIPES.map((r) => ({ path: `/cookbook/${r.id}`, lastModified: r.updated ? new Date(r.updated) : lastModified })),
     ...GUIDES.map((g) => ({ path: `/guide/${g.id}`, lastModified: new Date(g.updated) })),
   ];

@@ -271,7 +271,9 @@ export default function ProductDetail({ size }: { size: ProductSize }) {
                   </div>
                   <div className="flex-1">
                     <p className="font-heading text-sm font-bold text-bark dark:text-cream">{otherName} ({other.volume})</p>
-                    <p className="mt-0.5 font-heading text-sm font-bold text-primary dark:text-secondary">{other.price}</p>
+                    {PRODUCT_PURCHASES_ENABLED && (
+                      <p className="mt-0.5 font-heading text-sm font-bold text-primary dark:text-secondary">{other.price}</p>
+                    )}
                   </div>
                   <ChevronRight className="h-4 w-4 shrink-0 text-bark/30 dark:text-cream/30 transition-transform group-hover:translate-x-0.5" strokeWidth={2} />
                 </Link>
