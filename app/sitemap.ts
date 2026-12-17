@@ -50,7 +50,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       path,
       lastModified: ROUTE_UPDATED[path] ? new Date(ROUTE_UPDATED[path]) : lastModified,
     })),
-    ...PRODUCT_SIZES.map((p) => ({ path: `/shop/${p.id}`, lastModified })),
+    // Product pages change together with the shop page.
+    ...PRODUCT_SIZES.map((p) => ({ path: `/shop/${p.id}`, lastModified: new Date(ROUTE_UPDATED["/shop"]) })),
     ...RECIPES.map((r) => ({ path: `/cookbook/${r.id}`, lastModified: r.updated ? new Date(r.updated) : lastModified })),
     ...GUIDES.map((g) => ({ path: `/guide/${g.id}`, lastModified: new Date(g.updated) })),
   ];
