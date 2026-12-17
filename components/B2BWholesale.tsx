@@ -104,7 +104,7 @@ export default function B2BWholesale() {
             <h2 className="mt-3 font-heading text-xl font-bold text-bark dark:text-cream sm:text-2xl">{t.formHeading}</h2>
           </div>
           <div className="mt-8 rounded-2xl border border-light/80 bg-cream/40 p-6 dark:border-white/8 dark:bg-night sm:p-7">
-            <B2BInquiryForm />
+            <B2BInquiryForm audience="buyers" />
           </div>
         </div>
       </section>

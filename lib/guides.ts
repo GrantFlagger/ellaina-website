@@ -129,11 +129,11 @@ export const GUIDES: Guide[] = [
         paragraphs: {
           el: [
             "Η Πρέβεζα είναι ο τόπος καταγωγής μας. Εκεί η Ellaina έχει τη δική της παραγωγή ελαιολάδου από Λιανολιά — την ειδικότητά μας. Παράλληλα συνεργαζόμαστε με παραγωγούς από όλη την Ελλάδα για το ελαιόλαδο που θα βρεις σήμερα στο [κατάστημα](/shop).",
-            "Το λάδι Λιανολιάς της δικής μας παραγωγής δεν διατίθεται ακόμα online. Αν σε ενδιαφέρει — για το σπίτι, για εστιατόριο ή για το ράφι σου — [γράψε μας](/contact) ή δες τις [συνεργασίες B2B](/b2b).",
+            "Το λάδι Λιανολιάς της δικής μας παραγωγής δεν διατίθεται ακόμα online. Αν σε ενδιαφέρει — για το σπίτι, για εστιατόριο ή για το ράφι σου — [γράψε μας](/contact) ή δες τη [χονδρική](/b2b/wholesale).",
           ],
           en: [
             "Preveza is where our family comes from. That is where Ellaina has its own production of Lianolia olive oil — our specialty. Alongside it, we work with producers from all over Greece for the olive oil you will find in our [shop](/shop) today.",
-            "Our own Lianolia oil is not available online yet. If you are interested — for your home, your restaurant or your shelf — [write to us](/contact) or see our [B2B partnerships](/b2b).",
+            "Our own Lianolia oil is not available online yet. If you are interested — for your home, your restaurant or your shelf — [write to us](/contact) or see our [wholesale page](/b2b/wholesale).",
           ],
         },
       },

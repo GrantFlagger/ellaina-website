@@ -22,7 +22,8 @@ const EMPTY: FormState = {
   message: "",
 };
 
-export default function B2BInquiryForm() {
+/** `audience`: producers (default) or buyers on the wholesale page. Only the wording differs. */
+export default function B2BInquiryForm({ audience = "producers" }: { audience?: "producers" | "buyers" } = {}) {
   const { lang } = useLanguage();
   const l = lang as "el" | "en";
 
@@ -51,6 +52,23 @@ export default function B2BInquiryForm() {
           sent: "Thank you! We'll be in touch soon.",
           error: "Something went wrong. Please try again or email us directly.",
         };
+
+  const label =
+    audience === "producers"
+      ? { businessName: t.businessName, message: t.message, submit: t.submit, sent: t.sent }
+      : l === "el"
+        ? {
+            businessName: "Επιχείρηση",
+            message: "Τι χρειάζεστε; Μεγέθη, ποσότητα και χώρα",
+            submit: "Στείλτε το αίτημα",
+            sent: "Ευχαριστούμε! Θα επικοινωνήσουμε μαζί σας σύντομα.",
+          }
+        : {
+            businessName: "Business",
+            message: "What do you need? Sizes, quantity and country",
+            submit: "Send request",
+            sent: t.sent,
+          };
 
   const update = (field: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
     setForm((f) => ({ ...f, [field]: e.target.value }));
@@ -87,7 +105,7 @@ export default function B2BInquiryForm() {
   if (status === "sent") {
     return (
       <p className="rounded-xl bg-secondary/12 px-5 py-4 text-center font-body text-sm font-medium text-bark dark:text-cream">
-        {t.sent}
+        {label.sent}
       </p>
     );
   }
@@ -98,7 +116,7 @@ export default function B2BInquiryForm() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor="b2b-businessName" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/70 dark:text-cream/60">
-            {t.businessName}
+            {label.businessName}
           </label>
           <input id="b2b-businessName"
             type="text"
@@ -147,7 +165,7 @@ export default function B2BInquiryForm() {
 
       <div>
         <label htmlFor="b2b-message" className="mb-2 block font-body text-xs uppercase tracking-wide text-bark/70 dark:text-cream/60">
-          {t.message}
+          {label.message}
         </label>
         <textarea id="b2b-message"
           required
@@ -178,7 +196,7 @@ export default function B2BInquiryForm() {
         className="mt-2 flex items-center justify-center gap-2 rounded-full bg-secondary py-3.5 font-body text-sm font-semibold tracking-wide text-bark transition-all duration-200 hover:bg-secondary-600 hover:text-white active:scale-[0.98] disabled:opacity-60"
       >
         {status === "loading" ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" strokeWidth={2} />}
-        {t.submit}
+        {label.submit}
       </button>
     </form>
   );
