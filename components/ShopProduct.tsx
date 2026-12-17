@@ -90,7 +90,7 @@ function SizeCard({ size }: { size: ProductSize }) {
       className="group relative flex flex-col overflow-hidden rounded-2xl border border-light dark:border-white/8 bg-white dark:bg-night-subtle shadow-sm transition-shadow duration-300 hover:shadow-[0_12px_40px_-8px_rgba(61,43,31,0.14)]"
     >
       {/* Whole-card link — sits under everything; interactive controls below get a higher z-index so they stay clickable */}
-      <Link href={`/shop/${size.id}`} className="absolute inset-0 z-0" aria-label={name} tabIndex={-1} />
+      <Link href={`/shop/${size.id}`} className="absolute inset-0 z-0" aria-hidden tabIndex={-1} />
 
       <div className="relative aspect-square w-full shrink-0 overflow-hidden bg-cream dark:bg-night pointer-events-none">
         {size.image ? (
@@ -118,10 +118,15 @@ function SizeCard({ size }: { size: ProductSize }) {
       {/* Details */}
       <div className="flex flex-1 flex-col gap-4 p-6 pointer-events-none">
         <div>
-          <h3 className="font-heading text-lg font-bold text-bark dark:text-cream transition-colors group-hover:text-primary dark:group-hover:text-secondary">
-            {name}
-            <span className="ml-2 font-body text-sm font-normal text-bark/45 dark:text-cream/40">({size.volume})</span>
-          </h3>
+          <h2 className="font-heading text-lg font-bold text-bark dark:text-cream transition-colors group-hover:text-primary dark:group-hover:text-secondary">
+            <Link
+              href={`/shop/${size.id}`}
+              className="relative z-10 pointer-events-auto rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
+            >
+              {name}{" "}
+              <span className="ml-1 font-body text-sm font-normal text-bark/45 dark:text-cream/40">({size.volume})</span>
+            </Link>
+          </h2>
           <p className="mt-1.5 font-body text-sm leading-relaxed text-bark/60 dark:text-cream/55">{descriptor}</p>
         </div>
 

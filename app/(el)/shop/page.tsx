@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PageTransition from "@/components/PageTransition";
 import ShopProduct   from "@/components/ShopProduct";
+import ShopGuide     from "@/components/ShopGuide";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -15,6 +16,7 @@ export default function ShopPage() {
     <PageTransition>
       <main className="bg-cream dark:bg-night pt-20">
         <ShopProduct />
+        <ShopGuide />
       </main>
     </PageTransition>
   );

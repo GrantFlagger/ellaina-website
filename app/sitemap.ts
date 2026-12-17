@@ -27,6 +27,7 @@ const CONTENT_UPDATED = new Date("2026-12-14");
 
 // Static pages changed after CONTENT_UPDATED.
 const ROUTE_UPDATED: Record<string, string> = {
+  "/shop": "2026-12-17",
   "/benefits": "2026-12-15",
   "/cookbook": "2026-12-15",
 };

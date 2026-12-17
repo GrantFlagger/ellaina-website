@@ -22,8 +22,8 @@ export function productMetadata(slug: string, lang: Lang): Metadata {
         : `${size.volume} Greek Extra Virgin Olive Oil`,
     description:
       lang === "el"
-        ? `${size.name.el} — Ellaina ${size.volume}: εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης, ψυχρής έκθλιψης, από την Ελλάδα. ${size.price}.`
-        : `${size.name.en} — Ellaina ${size.volume}: Koroneiki extra virgin olive oil, cold pressed, from Greece. ${size.price}.`,
+        ? `${size.name.el} — Ellaina ${size.volume}: εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης, ψυχρής έκθλιψης, με οξύτητα 0,24%, από την Ελλάδα. ${size.price}.`
+        : `Ellaina ${size.volume}: Koroneiki extra virgin olive oil from Greece, cold pressed, acidity 0.24%, with full lab analysis and nutrition facts. ${size.price}.`,
     path: `/shop/${size.id}`,
     image: `/og/products/${size.id}.jpg`,
     imageAlt: `Ellaina Extra Virgin Olive Oil ${size.volume}`,
