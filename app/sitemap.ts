@@ -13,6 +13,7 @@ const STATIC_ROUTES = [
   "/cookbook",
   "/sustainability",
   "/b2b",
+  "/b2b/wholesale",
   "/b2b/restaurants",
   "/contact",
   "/guide",
@@ -30,6 +31,9 @@ const ROUTE_UPDATED: Record<string, string> = {
   "/shop": "2026-12-17",
   "/benefits": "2026-12-15",
   "/cookbook": "2026-12-15",
+  "/b2b": "2026-12-17",
+  "/b2b/wholesale": "2026-12-17",
+  "/b2b/restaurants": "2026-12-17",
 };
 
 type Entry = { path: string; lastModified: Date };

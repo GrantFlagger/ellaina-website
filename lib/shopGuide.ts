@@ -46,7 +46,7 @@ export const SHOP_GUIDE: Record<
       },
       {
         q: "Συνεργάζεστε με καταστήματα και εστιατόρια;",
-        a: "Ναι. Δες τις [συνεργασίες B2B](/b2b) ή τις [φιάλες για εστιατόρια](/b2b/restaurants).",
+        a: "Ναι. Δες τη [χονδρική](/b2b/wholesale) ή τις [φιάλες για εστιατόρια](/b2b/restaurants).",
       },
     ],
   },
@@ -78,7 +78,7 @@ export const SHOP_GUIDE: Record<
       },
       {
         q: "Do you work with shops and restaurants?",
-        a: "Yes. See our [B2B partnerships](/b2b) or [bottles for restaurants](/b2b/restaurants).",
+        a: "Yes. See [wholesale](/b2b/wholesale) or [bottles for restaurants](/b2b/restaurants).",
       },
     ],
   },

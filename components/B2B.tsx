@@ -25,6 +25,8 @@ export default function B2B() {
                 heroSub:
                     "Έχεις εξαιρετικό ελαιόλαδο και θέλεις να το διαθέσεις σε επιχειρήσεις, ξενοδοχεία, εστιατόρια ή πελάτες στην Ελλάδα και το εξωτερικό; Δεν χρειάζεται να χτίσεις μόνος σου μια ολόκληρη υποδομή.",
                 heroCta: "Επικοινώνησε μαζί μας",
+                wholesaleQuestion: "Θέλετε να αγοράσετε ελαιόλαδο για την επιχείρησή σας;",
+                wholesaleLink: "Δείτε τη χονδρική.",
 
                 stepsLabel: "Πώς Δουλεύει",
                 steps: [
@@ -64,6 +66,8 @@ export default function B2B() {
                 heroSub:
                     "Do you have excellent olive oil and want to sell it to businesses, hotels, restaurants, or customers in Greece and abroad? You don't need to build a whole infrastructure from scratch.",
                 heroCta: "Get in touch",
+                wholesaleQuestion: "Want to buy olive oil for your business?",
+                wholesaleLink: "See our wholesale page.",
 
                 stepsLabel: "How It Works",
                 steps: [
@@ -139,6 +143,12 @@ export default function B2B() {
                             <ArrowRight className="h-4 w-4" strokeWidth={2} />
                         </a>
                     </motion.div>
+                    <motion.p variants={fadeUp} className="mx-auto mt-5 max-w-xl font-body text-sm leading-relaxed text-white/80">
+                        {copy.wholesaleQuestion}{" "}
+                        <Link href="/b2b/wholesale" className="font-semibold text-secondary underline underline-offset-2 hover:text-white">
+                            {copy.wholesaleLink}
+                        </Link>
+                    </motion.p>
                 </motion.div>
             </section>
 

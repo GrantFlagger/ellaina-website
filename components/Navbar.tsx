@@ -70,6 +70,7 @@ export default function Navbar() {
   ] as const;
 
   const B2B_GROUP = [
+    { label: lang === "el" ? "Χονδρική" : "Wholesale", href: "/b2b/wholesale" },
     { label: lang === "el" ? "Για Παραγωγούς" : "For Producers", href: "/b2b" },
     { label: lang === "el" ? "Για Εστιατόρια" : "For Restaurants", href: "/b2b/restaurants" },
   ] as const;
@@ -238,7 +239,7 @@ export default function Navbar() {
               );
             })}
 
-            {/* "B2B" dropdown: Για Παραγωγούς / Για Εστιατόρια */}
+            {/* "B2B" dropdown: Χονδρική / Για Παραγωγούς / Για Εστιατόρια */}
             <div className="relative" ref={b2bRef}>
               <button
                 onClick={() => setB2bOpen((v) => !v)}

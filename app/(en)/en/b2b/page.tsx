@@ -6,7 +6,8 @@ export { default } from "@/app/(el)/b2b/page";
 
 export const metadata: Metadata = pageMetadata({
   lang: "en",
-  title: "B2B & Wholesale Olive Oil",
-  description: "Wholesale olive oil from Greece: Ellaina works with importers, delis, shops and businesses. Genuine Greek extra virgin olive oil, sourced with care.",
+  title: "Olive Oil Bottling & Packaging for Producers | Ellaina",
+  absoluteTitle: true,
+  description: "Do you produce olive oil? Ellaina handles the analyses, bottling, packaging and transport, so it reaches your customers ready for the market.",
   path: "/b2b",
 });

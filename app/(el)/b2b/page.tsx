@@ -3,8 +3,9 @@ import B2B from "@/components/B2B";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "B2B & Χονδρική Ελαιολάδου",
-  description: "Χονδρική ελαιολάδου από την Ελλάδα: η Ellaina συνεργάζεται με εισαγωγείς, καταστήματα και επιχειρήσεις. Γνήσιο ελληνικό εξαιρετικό παρθένο.",
+  title: "Τυποποίηση & Εμφιάλωση Ελαιολάδου για Παραγωγούς | Ellaina",
+  absoluteTitle: true,
+  description: "Έχετε δικό σας ελαιόλαδο; Η Ellaina αναλαμβάνει αναλύσεις, τυποποίηση, συσκευασία και μεταφορά, για να φτάσει έτοιμο στον πελάτη σας.",
   path: "/b2b",
 });
 
