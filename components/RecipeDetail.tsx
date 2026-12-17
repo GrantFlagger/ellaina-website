@@ -4,6 +4,7 @@ import Link from "@/components/LocaleLink";
 import { motion } from "framer-motion";
 import { ArrowLeft, Clock, Users, Droplets } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { PRODUCT_PURCHASES_ENABLED } from "@/lib/availability";
 import { RECIPES, type Recipe } from "@/lib/recipes";
 import Image from "next/image";
 
@@ -44,7 +45,9 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
   const backLabel = lang === "el" ? "Όλες οι συνταγές" : "All recipes";
   const ingredientsLabel = lang === "el" ? "Υλικά" : "Ingredients";
   const methodLabel = lang === "el" ? "Εκτέλεση" : "Method";
-  const shopCta = lang === "el" ? "Αγόρασε Ellaina" : "Shop Ellaina";
+  const shopCta = PRODUCT_PURCHASES_ENABLED
+    ? (lang === "el" ? "Αγόρασε Ellaina" : "Shop Ellaina")
+    : (lang === "el" ? "Δες το ελαιόλαδό μας" : "See our olive oil");
   const moreLabel = lang === "el" ? "Δες και αυτές τις συνταγές" : "More recipes";
 
   // The next three in RECIPES, wrapping around, so every recipe gets links from others.

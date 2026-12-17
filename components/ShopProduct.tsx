@@ -131,7 +131,9 @@ function SizeCard({ size }: { size: ProductSize }) {
         </div>
 
         <div className="mt-auto flex flex-col items-start gap-4">
-          <span className="font-heading text-2xl font-bold text-primary dark:text-secondary">{size.price}</span>
+          {PRODUCT_PURCHASES_ENABLED && (
+            <span className="font-heading text-2xl font-bold text-primary dark:text-secondary">{size.price}</span>
+          )}
 
           {PRODUCT_PURCHASES_ENABLED ? (
             <div className="relative z-10 flex w-full items-center justify-between gap-3 pointer-events-auto">

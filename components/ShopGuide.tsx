@@ -33,7 +33,7 @@ function pricePerLitre({ volume, priceNum }: ProductSize) {
 export default function ShopGuide() {
   const { lang } = useLanguage();
   const t = SHOP_GUIDE[lang];
-  const faq = t.faq.filter((f) => !(f.onlyWhilePurchasesClosed && PRODUCT_PURCHASES_ENABLED));
+  const faq = t.faq.filter((f) => !f.onlyWhile || (f.onlyWhile === "open") === PRODUCT_PURCHASES_ENABLED);
 
   return (
     <section className="bg-cream pb-24 dark:bg-night lg:pb-32">
@@ -56,7 +56,8 @@ export default function ShopGuide() {
           <ul className={`mt-4 flex list-disc flex-col gap-2 pl-5 ${bodyClass}`}>
             {PRODUCT_SIZES.map((size) => (
               <li key={size.id}>
-                <strong>{size.volume}</strong> ({size.price}, {pricePerLitre(size)} {t.perLitre}): {t.sizes[size.id]}
+                <strong>{size.volume}</strong>
+                {PRODUCT_PURCHASES_ENABLED && ` (${size.price}, ${pricePerLitre(size)} ${t.perLitre})`}: {t.sizes[size.id]}
               </li>
             ))}
           </ul>
