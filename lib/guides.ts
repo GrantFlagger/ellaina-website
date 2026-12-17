@@ -266,11 +266,11 @@ export const GUIDES: Guide[] = [
         },
         "paragraphs": {
           "el": [
-            "Όταν οι ελιές μαζεύονται νωρίς στη σεζόν, όσο είναι ακόμα πράσινες, δίνουν λιγότερο λάδι αλλά πιο έντονο: πιο πικρό, πιο πικάντικο και πιο πλούσιο σε φαινολικά συστατικά. Στην Ελλάδα αυτό το λάδι το λέμε αγουρέλαιο, και η Κορωνέικη είναι από τις πιο αγαπημένες ποικιλίες γι' αυτό.",
+            "Όταν οι ελιές μαζεύονται νωρίς στη σεζόν, όσο είναι ακόμα πράσινες, δίνουν λιγότερο λάδι αλλά πιο έντονο: πιο πικρό, πιο πικάντικο και πιο πλούσιο σε φαινολικά συστατικά. Στην Ελλάδα αυτό το λάδι το λέμε [αγουρέλαιο](/guide/agourelaio), και η Κορωνέικη είναι από τις πιο αγαπημένες ποικιλίες γι' αυτό.",
             "Όσο ο καρπός ωριμάζει, το λάδι γίνεται πιο στρογγυλό και γλυκό. Κανένα από τα δύο δεν είναι «καλύτερο»: είναι θέμα γούστου και χρήσης."
           ],
           "en": [
-            "When the olives are picked early in the season, while still green, they give less oil but a more intense one: more bitter, more pungent and richer in phenolic compounds. In Greece this oil is called agourelaio, and Koroneiki is one of the favourite varieties for it.",
+            "When the olives are picked early in the season, while still green, they give less oil but a more intense one: more bitter, more pungent and richer in phenolic compounds. In Greece this oil is called [agourelaio](/guide/agourelaio), and Koroneiki is one of the favourite varieties for it.",
             "As the fruit ripens, the oil becomes rounder and sweeter. Neither one is “better”: it is a matter of taste and use."
           ]
         }
@@ -343,6 +343,767 @@ export const GUIDES: Guide[] = [
         "a": {
           "el": "Λάδι από ελιές που μαζεύτηκαν νωρίς, όσο ήταν ακόμα πράσινες. Βγαίνει λιγότερο, αλλά πιο έντονο, πικρό και πικάντικο.",
           "en": "Oil from olives picked early, while still green. There is less of it, but it is more intense, bitter and pungent."
+        }
+      }
+    ]
+  },
+  {
+    "id": "kriti",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "eyebrow": {
+      "el": "Οδηγός περιοχής",
+      "en": "Region guide"
+    },
+    "title": {
+      "el": "Ελαιόλαδο Κρήτης: ποικιλίες, ονομασίες και τι να ξέρεις",
+      "en": "Cretan olive oil: varieties, labels and what to know"
+    },
+    "metaTitle": {
+      "el": "Ελαιόλαδο Κρήτης: Ποικιλίες, ΠΓΕ και ΠΟΠ | Ellaina",
+      "en": "Cretan Olive Oil: Varieties, PGI and PDO | Ellaina"
+    },
+    "metaDescription": {
+      "el": "Ποιες ποικιλίες δίνουν το κρητικό ελαιόλαδο, τι σημαίνουν η ΠΓΕ «Κρήτη» και ΠΟΠ όπως η Σητεία, και τι να κοιτάξεις στην ετικέτα πριν το αγοράσεις.",
+      "en": "Which varieties make Cretan olive oil, what the Kriti PGI and PDOs such as Sitia mean, and what to look for on the label before you buy a bottle."
+    },
+    "lede": {
+      "el": "Η Κρήτη είναι από τις μεγαλύτερες ελαιοπαραγωγικές περιοχές της Ελλάδας, και το λάδι είναι στο κέντρο της κουζίνας της εδώ και αιώνες. Ας δούμε από τι φτιάχνεται το κρητικό ελαιόλαδο και πώς να το αναγνωρίσεις στο ράφι.",
+      "en": "Crete is one of the largest olive oil regions in Greece, and oil has been at the heart of its cooking for centuries. Here is what Cretan olive oil is made from and how to recognise it on the shelf."
+    },
+    "sections": [
+      {
+        "heading": {
+          "el": "Οι ποικιλίες της Κρήτης",
+          "en": "Crete's varieties"
+        },
+        "paragraphs": {
+          "el": [
+            "Το μεγαλύτερο μέρος του κρητικού ελαιολάδου προέρχεται από την [Κορωνέικη](/guide/koroneiki), τη μικρόκαρπη ποικιλία που κυριαρχεί σε όλη τη νότια Ελλάδα. Δίπλα της καλλιεργείται η Τσουνάτη, μια παλιά κρητική ποικιλία, και σε μικρότερες ποσότητες άλλες, όπως η Θρούμπα.",
+            "Το ίδιο το νησί έχει μεγάλες διαφορές: ελαιώνες δίπλα στη θάλασσα και ελαιώνες στα ορεινά χωριά, ξηρό νότο και πιο δροσερό βορρά. Γι' αυτό δύο κρητικά λάδια από την ίδια ποικιλία μπορεί να έχουν αρκετά διαφορετική γεύση."
+          ],
+          "en": [
+            "Most Cretan olive oil comes from [Koroneiki](/guide/koroneiki), the small-fruited variety that dominates southern Greece. Alongside it grows Tsounati, an old Cretan variety, and smaller amounts of others such as Throumba.",
+            "The island itself is very varied: groves by the sea and groves in mountain villages, a dry south and a cooler north. That is why two Cretan oils from the same variety can taste quite different."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Η ΠΓΕ «Κρήτη»",
+          "en": "The Kriti PGI"
+        },
+        "paragraphs": {
+          "el": [
+            "Από το 2025 το ελαιόλαδο του νησιού έχει και Προστατευόμενη Γεωγραφική Ένδειξη (ΠΓΕ) «Κρήτη», για όλους τους νομούς. Για να τη φέρει ένα λάδι, πρέπει να είναι τουλάχιστον 90% από Κορωνέικη ή Τσουνάτη και να περνά αυστηρότερα όρια από ένα απλό εξαιρετικό παρθένο: για παράδειγμα οξύτητα έως 0,6% αντί για 0,8%.",
+            "Επιπλέον, οι γευσιγνώστες πρέπει να βρίσκουν σε αυτό μια ελάχιστη ένταση φρουτώδους, πικρού και πικάντικου. Με άλλα λόγια, η ΠΓΕ δεν ζητά μόνο σωστή προέλευση αλλά και λάδι με χαρακτήρα."
+          ],
+          "en": [
+            "Since 2025 the island's oil also has a Protected Geographical Indication (PGI), “Kriti”, covering all four prefectures. To carry it, an oil must be at least 90% Koroneiki or Tsounati and meet stricter limits than a plain extra virgin: for example an acidity of up to 0.6% instead of 0.8%.",
+            "Tasters must also find a minimum level of fruitiness, bitterness and pungency in it. In other words, the PGI asks not only for the right origin but for an oil with character."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Τοπικές ΠΟΠ",
+          "en": "Local PDOs"
+        },
+        "paragraphs": {
+          "el": [
+            "Πριν από την ΠΓΕ, ορισμένες περιοχές της Κρήτης είχαν ήδη δικές τους Προστατευόμενες Ονομασίες Προέλευσης (ΠΟΠ). Η πιο γνωστή είναι η Σητεία Λασιθίου Κρήτης, που επιτρέπει μόνο Κορωνέικη. Υπάρχουν ΠΟΠ και σε περιοχές των Χανίων και του Ηρακλείου.",
+            "Τι ακριβώς σημαίνουν ΠΟΠ και ΠΓΕ, και πώς τις αναγνωρίζεις, το εξηγούμε στον οδηγό [πώς διαλέγω εξαιρετικό παρθένο](/guide/choose-extra-virgin)."
+          ],
+          "en": [
+            "Before the PGI, some parts of Crete already had their own Protected Designations of Origin (PDO). The best known is Sitia Lasithiou Kritis, which allows only Koroneiki. There are PDOs in parts of Chania and Heraklion too.",
+            "What PDO and PGI mean exactly, and how to spot them, is explained in our guide [how to choose extra virgin olive oil](/guide/choose-extra-virgin)."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Τι να κοιτάξεις στην ετικέτα",
+          "en": "What to check on the label"
+        },
+        "paragraphs": {
+          "el": [
+            "Η λέξη «Κρήτη» σε μια ετικέτα δεν είναι από μόνη της εγγύηση. Αν θέλεις λάδι με πιστοποιημένη κρητική προέλευση, κοίτα για το ευρωπαϊκό σήμα ΠΓΕ ή ΠΟΠ και για την ονομασία γραμμένη ακριβώς. Κοίτα επίσης την κατηγορία («εξαιρετικό παρθένο»), την ημερομηνία ανάλωσης και, αν υπάρχει, τη χρονιά συγκομιδής."
+          ],
+          "en": [
+            "The word “Crete” on a label is not a guarantee on its own. If you want oil of certified Cretan origin, look for the EU PGI or PDO symbol and the exact registered name. Also check the category (“extra virgin”), the best-before date and, if given, the harvest year."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Στην κουζίνα",
+          "en": "In the kitchen"
+        },
+        "paragraphs": {
+          "el": [
+            "Η κρητική κουζίνα χρησιμοποιεί το λάδι γενναιόδωρα, κυρίως ωμό. Δοκίμασέ το σε έναν [κρητικό ντάκο](/cookbook/dakos) ή σε μια [χωριάτικη σαλάτα](/cookbook/horiatiki)."
+          ],
+          "en": [
+            "Cretan cooking uses oil generously, mostly raw. Try it on [Cretan dakos](/cookbook/dakos) or in a [Greek village salad](/cookbook/horiatiki)."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Η Ellaina",
+          "en": "About Ellaina"
+        },
+        "paragraphs": {
+          "el": [
+            "Η Ellaina προμηθεύεται ελαιόλαδο από επιλεγμένους παραγωγούς σε όλη την Ελλάδα. Δες το λάδι που διαθέτουμε σήμερα στη [φιάλη των 500 ml](/shop/500ml) ή, αν το θέλεις για την επιχείρησή σου, στη [χονδρική](/b2b/wholesale)."
+          ],
+          "en": [
+            "Ellaina sources olive oil from selected producers all over Greece. See the oil we offer today in the [500 ml bottle](/shop/500ml) or, for your business, on our [wholesale page](/b2b/wholesale)."
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "el": "Είναι όλο το κρητικό ελαιόλαδο ΠΓΕ;",
+          "en": "Is all Cretan olive oil PGI?"
+        },
+        "a": {
+          "el": "Όχι. Μόνο το λάδι που πληροί τις προδιαγραφές της ΠΓΕ «Κρήτη» και φέρει το σήμα της στην ετικέτα.",
+          "en": "No. Only oil that meets the Kriti PGI specification and carries its symbol on the label."
+        }
+      },
+      {
+        "q": {
+          "el": "Ποια ποικιλία δίνει το περισσότερο κρητικό λάδι;",
+          "en": "Which variety makes most Cretan oil?"
+        },
+        "a": {
+          "el": "Η Κορωνέικη, με δεύτερη την Τσουνάτη.",
+          "en": "Koroneiki, followed by Tsounati."
+        }
+      },
+      {
+        "q": {
+          "el": "Ποια είναι η διαφορά ΠΟΠ και ΠΓΕ;",
+          "en": "What is the difference between PDO and PGI?"
+        },
+        "a": {
+          "el": "Στην ΠΟΠ όλα τα στάδια γίνονται στην περιοχή. Στην ΠΓΕ τουλάχιστον ένα στάδιο, αν και για το ελαιόλαδο συνήθως ζητούνται τοπικές ελιές και τοπικό ελαιοτριβείο.",
+          "en": "With a PDO every stage happens in the area. With a PGI at least one stage does, although for olive oil local olives and a local mill are usually required."
+        }
+      }
+    ]
+  },
+  {
+    "id": "kalamata",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "eyebrow": {
+      "el": "Οδηγός περιοχής",
+      "en": "Region guide"
+    },
+    "title": {
+      "el": "Ελαιόλαδο Καλαμάτας: η ΠΟΠ και η μεγάλη παρεξήγηση",
+      "en": "Kalamata olive oil: the PDO and a common mix-up"
+    },
+    "metaTitle": {
+      "el": "Ελαιόλαδο Καλαμάτας ΠΟΠ: Τι Ισχύει | Ellaina",
+      "en": "Kalamata Olive Oil PDO Explained | Ellaina"
+    },
+    "metaDescription": {
+      "el": "Το ελαιόλαδο Καλαμάτας ΠΟΠ δεν φτιάχνεται από ελιές Καλαμών. Μάθε από ποια ποικιλία βγαίνει, από ποια περιοχή, και πώς το αναγνωρίζεις στο ράφι.",
+      "en": "Kalamata PDO olive oil is not made from Kalamata olives. Learn which variety it comes from, which area it covers and how to recognise it on the shelf."
+    },
+    "lede": {
+      "el": "Η Καλαμάτα είναι ίσως το πιο γνωστό ελληνικό όνομα στον κόσμο της ελιάς. Ακριβώς γι' αυτό, γύρω της υπάρχει και η μεγαλύτερη σύγχυση.",
+      "en": "Kalamata is perhaps the best-known Greek name in the olive world. That is exactly why it also causes the most confusion."
+    },
+    "sections": [
+      {
+        "heading": {
+          "el": "Δύο διαφορετικά προϊόντα",
+          "en": "Two different products"
+        },
+        "paragraphs": {
+          "el": [
+            "Οι γνωστές μαύρες, αμυγδαλωτές ελιές Καλαμάτας είναι επιτραπέζιες ελιές από την ποικιλία Καλαμών, με δική τους ΠΟΠ, την «Ελιά Καλαμάτας».",
+            "Το ελαιόλαδο Καλαμάτας ΠΟΠ είναι άλλο προϊόν. Βγαίνει κυρίως από την [Κορωνέικη](/guide/koroneiki), τη μικρόκαρπη ελιά για λάδι, και όχι από τις ελιές Καλαμών."
+          ],
+          "en": [
+            "The well-known dark, almond-shaped Kalamata olives are table olives of the Kalamon variety, with their own PDO, “Elia Kalamatas”.",
+            "Kalamata PDO olive oil is a different product. It is made mainly from [Koroneiki](/guide/koroneiki), the small olive grown for oil, not from Kalamon olives."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Τι είναι η ΠΟΠ «Καλαμάτα»",
+          "en": "What the Kalamata PDO is"
+        },
+        "paragraphs": {
+          "el": [
+            "Η Προστατευόμενη Ονομασία Προέλευσης «Καλαμάτα» αφορά εξαιρετικό παρθένο ελαιόλαδο από Κορωνέικη, με ένα μικρό ποσοστό, έως 5%, από τη Μαστοειδή. Από το 2015 η περιοχή της ΠΟΠ είναι ολόκληρη η Μεσσηνία, όχι μόνο η πόλη και τα γύρω χωριά.",
+            "Οι προδιαγραφές ζητούν οι ελιές να αλέθονται σε ελαιοτριβεία της Μεσσηνίας μέσα σε 24 ώρες από τη συλλογή, και το λάδι να έχει οξύτητα έως 0,5%, χαμηλότερη από το γενικό όριο του 0,8%."
+          ],
+          "en": [
+            "The Protected Designation of Origin “Kalamata” covers extra virgin olive oil from Koroneiki, with a small share, up to 5%, of Mastoeidis. Since 2015 the PDO area has been the whole of Messinia, not just the town and its surrounding villages.",
+            "The specification requires the olives to be milled in Messinia within 24 hours of picking, and the oil to have an acidity of up to 0.5%, lower than the general limit of 0.8%."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Η Μεσσηνία και η Κορωνέικη",
+          "en": "Messinia and Koroneiki"
+        },
+        "paragraphs": {
+          "el": [
+            "Η Μεσσηνία είναι από τις πιο σημαντικές ελαιοπαραγωγικές περιοχές της χώρας. Εκεί βρίσκεται και η Κορώνη, από την οποία πιθανότατα πήρε το όνομά της η Κορωνέικη. Η γειτονική Λακωνία και η Αργολίδα έχουν δικές τους ΠΟΠ, αλλά είναι διαφορετικές ονομασίες."
+          ],
+          "en": [
+            "Messinia is one of the most important olive oil regions in the country. It is also home to Koroni, the town Koroneiki most likely takes its name from. Neighbouring Laconia and Argolida have PDOs of their own, but those are different names."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Πώς το αναγνωρίζεις",
+          "en": "How to recognise it"
+        },
+        "paragraphs": {
+          "el": [
+            "Μια ετικέτα που γράφει «Kalamata» ή «τύπου Καλαμάτας» δεν σημαίνει απαραίτητα ΠΟΠ. Το σίγουρο σημάδι είναι το ευρωπαϊκό σήμα ΠΟΠ μαζί με την ονομασία «Καλαμάτα». Για τα υπόλοιπα στοιχεία της ετικέτας, δες τον οδηγό [πώς διαλέγω εξαιρετικό παρθένο](/guide/choose-extra-virgin)."
+          ],
+          "en": [
+            "A label saying “Kalamata” or “Kalamata style” does not necessarily mean PDO. The reliable sign is the EU PDO symbol together with the name “Kalamata”. For the rest of the label, see our guide [how to choose extra virgin olive oil](/guide/choose-extra-virgin)."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Η Ellaina",
+          "en": "About Ellaina"
+        },
+        "paragraphs": {
+          "el": [
+            "Η Ellaina προμηθεύεται ελαιόλαδο από επιλεγμένους παραγωγούς σε όλη την Ελλάδα. Δες το λάδι που διαθέτουμε σήμερα στη [φιάλη των 500 ml](/shop/500ml) ή, αν το θέλεις για την επιχείρησή σου, στη [χονδρική](/b2b/wholesale)."
+          ],
+          "en": [
+            "Ellaina sources olive oil from selected producers all over Greece. See the oil we offer today in the [500 ml bottle](/shop/500ml) or, for your business, on our [wholesale page](/b2b/wholesale)."
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "el": "Το ελαιόλαδο Καλαμάτας βγαίνει από ελιές Καλαμών;",
+          "en": "Is Kalamata olive oil made from Kalamata olives?"
+        },
+        "a": {
+          "el": "Όχι. Το ελαιόλαδο Καλαμάτας ΠΟΠ βγαίνει κυρίως από Κορωνέικη. Οι ελιές Καλαμών είναι κυρίως επιτραπέζιες.",
+          "en": "No. Kalamata PDO olive oil is made mainly from Koroneiki. Kalamon olives are mostly table olives."
+        }
+      },
+      {
+        "q": {
+          "el": "Πού παράγεται το ελαιόλαδο Καλαμάτας ΠΟΠ;",
+          "en": "Where is Kalamata PDO olive oil produced?"
+        },
+        "a": {
+          "el": "Σε όλη τη Μεσσηνία, από ελιές που αλέθονται σε ελαιοτριβεία της περιοχής.",
+          "en": "Throughout Messinia, from olives milled in the area."
+        }
+      },
+      {
+        "q": {
+          "el": "Πώς ξέρω ότι ένα λάδι είναι πραγματικά Καλαμάτας ΠΟΠ;",
+          "en": "How do I know an oil is genuine Kalamata PDO?"
+        },
+        "a": {
+          "el": "Από το ευρωπαϊκό σήμα ΠΟΠ και την ονομασία «Καλαμάτα» στην ετικέτα. Το όνομα μόνο του δεν αρκεί.",
+          "en": "From the EU PDO symbol and the name “Kalamata” on the label. The name alone is not enough."
+        }
+      }
+    ]
+  },
+  {
+    "id": "lesvos",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "eyebrow": {
+      "el": "Οδηγός περιοχής",
+      "en": "Region guide"
+    },
+    "title": {
+      "el": "Ελαιόλαδο Λέσβου: Κολοβή, Αδραμυτινή και οι πεζούλες του νησιού",
+      "en": "Lesvos olive oil: Kolovi, Adramytiani and the island's terraces"
+    },
+    "metaTitle": {
+      "el": "Ελαιόλαδο Λέσβου: Κολοβή και Αδραμυτινή | Ellaina",
+      "en": "Lesvos Olive Oil: Kolovi and Adramytiani | Ellaina"
+    },
+    "metaDescription": {
+      "el": "Οι δύο ποικιλίες της Λέσβου, οι πέτρινες πεζούλες της και η ΠΓΕ του νησιού. Ένας απλός οδηγός για το ελαιόλαδο ενός από τα μεγάλα νησιά της ελιάς.",
+      "en": "The two varieties of Lesvos, its stone terraces and the island's PGI. A plain guide to the olive oil of one of Greece's great olive islands."
+    },
+    "lede": {
+      "el": "Στη Λέσβο η ελιά δεν είναι απλώς καλλιέργεια, είναι το τοπίο. Ολόκληρες πλαγιές είναι σκεπασμένες με ελαιόδεντρα πάνω σε πέτρινες πεζούλες.",
+      "en": "On Lesvos the olive is not just a crop, it is the landscape. Whole hillsides are covered with olive trees on stone terraces."
+    },
+    "sections": [
+      {
+        "heading": {
+          "el": "Ένα νησί ελιάς",
+          "en": "An olive island"
+        },
+        "paragraphs": {
+          "el": [
+            "Σύμφωνα με ερευνητές του Πανεπιστημίου Αιγαίου, στη Λέσβο υπάρχουν περίπου 8,5 εκατομμύρια ελαιόδεντρα. Πολλοί ελαιώνες βρίσκονται σε πλαγιές, πάνω σε αναβαθμίδες που στηρίζονται με ξερολιθιές, άλλες σε σκαλοπάτια και άλλες γύρω από ένα μόνο δέντρο.",
+            "Οι πεζούλες κρατούν το χώμα και το νερό, αλλά κάνουν και τη δουλειά πιο δύσκολη, γιατί σε πολλά σημεία δεν μπαίνουν μηχανήματα."
+          ],
+          "en": [
+            "According to researchers at the University of the Aegean, Lesvos has around 8.5 million olive trees. Many groves sit on hillsides, on terraces held up by dry-stone walls, some as steps and some around a single tree.",
+            "The terraces hold the soil and the water, but they also make the work harder, because in many places machines cannot get in."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Κολοβή και Αδραμυτινή",
+          "en": "Kolovi and Adramytiani"
+        },
+        "paragraphs": {
+          "el": [
+            "Οι δύο κύριες ποικιλίες του νησιού είναι η Κολοβή, που λέγεται και Μυτιληνιά, και η Αδραμυτινή. Συχνά καλλιεργούνται στον ίδιο ελαιώνα.",
+            "Οι παραγωγοί συνήθως περιγράφουν το λάδι της Κολοβής ως πιο φρουτώδες και πιπεράτο, και της Αδραμυτινής ως πιο ήπιο και στρογγυλό. Πολλά λάδια του νησιού είναι χαρμάνι των δύο."
+          ],
+          "en": [
+            "The island's two main varieties are Kolovi, also called Mytilinia, and Adramytiani. They are often grown in the same grove.",
+            "Growers usually describe Kolovi oil as fruitier and more peppery, and Adramytiani as milder and rounder. Many of the island's oils are a blend of the two."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Τι λέει η έρευνα",
+          "en": "What research says"
+        },
+        "paragraphs": {
+          "el": [
+            "Μια μελέτη σε 97 δείγματα λαδιού Κολοβής από τη Λέσβο βρήκε πολύ μεγάλες διαφορές στα φαινολικά συστατικά από ελαιώνα σε ελαιώνα, με τάση για περισσότερα σε μεγαλύτερο υψόμετρο. Το συμπέρασμα είναι απλό: ακόμα και στο ίδιο νησί και στην ίδια ποικιλία, ο τόπος και ο τρόπος καλλιέργειας μετράνε."
+          ],
+          "en": [
+            "A study of 97 Kolovi oil samples from Lesvos found very large differences in phenolic compounds from grove to grove, with a tendency for more at higher altitude. The takeaway is simple: even on the same island and from the same variety, place and farming matter."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Η ΠΓΕ της Λέσβου",
+          "en": "The Lesvos PGI"
+        },
+        "paragraphs": {
+          "el": [
+            "Το ελαιόλαδο της Λέσβου έχει Προστατευόμενη Γεωγραφική Ένδειξη (ΠΓΕ). Όπως και με κάθε ονομασία, το σίγουρο σημάδι είναι το ευρωπαϊκό σήμα στην ετικέτα. Τι σημαίνουν ΠΟΠ και ΠΓΕ θα το βρεις στον οδηγό [πώς διαλέγω εξαιρετικό παρθένο](/guide/choose-extra-virgin)."
+          ],
+          "en": [
+            "Lesvos olive oil has a Protected Geographical Indication (PGI). As with any protected name, the reliable sign is the EU symbol on the label. What PDO and PGI mean is explained in our guide [how to choose extra virgin olive oil](/guide/choose-extra-virgin)."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Στην κουζίνα",
+          "en": "In the kitchen"
+        },
+        "paragraphs": {
+          "el": [
+            "Ένα πιο ήπιο λάδι ταιριάζει σε ψάρι και λαχανικά, όπως ένα [ψάρι με λαδολέμονο](/cookbook/fish-ladolemono) ή ένα [μπριάμ](/cookbook/briam). Ένα πιο πιπεράτο λάδι δίνει χαρακτήρα σε σαλάτες και όσπρια."
+          ],
+          "en": [
+            "A milder oil suits fish and vegetables, such as [fish with ladolemono](/cookbook/fish-ladolemono) or [briam](/cookbook/briam). A more peppery oil gives character to salads and pulses."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Η Ellaina",
+          "en": "About Ellaina"
+        },
+        "paragraphs": {
+          "el": [
+            "Η Ellaina προμηθεύεται ελαιόλαδο από επιλεγμένους παραγωγούς σε όλη την Ελλάδα. Δες το λάδι που διαθέτουμε σήμερα στη [φιάλη των 500 ml](/shop/500ml) ή, αν το θέλεις για την επιχείρησή σου, στη [χονδρική](/b2b/wholesale)."
+          ],
+          "en": [
+            "Ellaina sources olive oil from selected producers all over Greece. See the oil we offer today in the [500 ml bottle](/shop/500ml) or, for your business, on our [wholesale page](/b2b/wholesale)."
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "el": "Ποιες ποικιλίες ελιάς έχει η Λέσβος;",
+          "en": "Which olive varieties grow on Lesvos?"
+        },
+        "a": {
+          "el": "Κυρίως την Κολοβή (Μυτιληνιά) και την Αδραμυτινή.",
+          "en": "Mainly Kolovi (Mytilinia) and Adramytiani."
+        }
+      },
+      {
+        "q": {
+          "el": "Έχει το ελαιόλαδο Λέσβου ΠΓΕ;",
+          "en": "Does Lesvos olive oil have a PGI?"
+        },
+        "a": {
+          "el": "Ναι, η Λέσβος έχει Προστατευόμενη Γεωγραφική Ένδειξη για το ελαιόλαδο.",
+          "en": "Yes, Lesvos has a Protected Geographical Indication for olive oil."
+        }
+      },
+      {
+        "q": {
+          "el": "Γιατί οι ελαιώνες της Λέσβου είναι σε πεζούλες;",
+          "en": "Why are Lesvos groves on terraces?"
+        },
+        "a": {
+          "el": "Γιατί πολλοί βρίσκονται σε πλαγιές. Οι πέτρινες πεζούλες κρατούν το χώμα και το νερό.",
+          "en": "Because many are on hillsides. The stone terraces hold the soil and the water."
+        }
+      }
+    ]
+  },
+  {
+    "id": "agourelaio",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "eyebrow": {
+      "el": "Οδηγός",
+      "en": "Guide"
+    },
+    "title": {
+      "el": "Αγουρέλαιο: τι είναι το λάδι πρώιμης συγκομιδής",
+      "en": "Agourelaio: what early-harvest olive oil is"
+    },
+    "metaTitle": {
+      "el": "Αγουρέλαιο: Τι Είναι και Πώς Διαφέρει | Ellaina",
+      "en": "Agourelaio: Early-Harvest Olive Oil Explained | Ellaina"
+    },
+    "metaDescription": {
+      "el": "Τι είναι το αγουρέλαιο, γιατί είναι πιο πικρό και πικάντικο, αν το πράσινο χρώμα σημαίνει κάτι, και τι επιτρέπεται να γράφει η ετικέτα για τα πολυφαινόλια.",
+      "en": "What agourelaio is, why it is more bitter and pungent, whether a green colour means anything, and what a label is allowed to say about polyphenols."
+    },
+    "lede": {
+      "el": "Κάθε φθινόπωρο, πριν ωριμάσουν οι ελιές, βγαίνει στην αγορά το αγουρέλαιο: λιγότερο, πιο έντονο, πιο πικρό. Δες τι ακριβώς είναι και τι όχι.",
+      "en": "Every autumn, before the olives ripen, agourelaio reaches the market: scarcer, more intense, more bitter. Here is what it is, and what it is not."
+    },
+    "sections": [
+      {
+        "heading": {
+          "el": "Τι είναι το αγουρέλαιο",
+          "en": "What agourelaio is"
+        },
+        "paragraphs": {
+          "el": [
+            "Αγουρέλαιο λέμε στην Ελλάδα το λάδι από ελιές που μαζεύονται νωρίς, όσο είναι ακόμα πράσινες ή μόλις αρχίζουν να αλλάζουν χρώμα. Η λέξη βγαίνει από το «άγουρος», δηλαδή ανώριμος.",
+            "Ο όρος δεν έχει νομικό ορισμό στους ευρωπαϊκούς κανόνες. Αυτό που ορίζει ο νόμος είναι η κατηγορία, π.χ. εξαιρετικό παρθένο. Αν η ετικέτα γράφει χρονιά συγκομιδής, όλο το λάδι πρέπει να είναι από αυτή τη συγκομιδή."
+          ],
+          "en": [
+            "In Greece, agourelaio is oil from olives picked early, while still green or just starting to change colour. The word comes from “agouros”, meaning unripe.",
+            "The term has no legal definition in EU rules. What the law defines is the category, such as extra virgin. If a label states a harvest year, all of the oil must come from that harvest."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Τι αλλάζει όταν μαζεύεις νωρίς",
+          "en": "What changes when you pick early"
+        },
+        "paragraphs": {
+          "el": [
+            "Οι πράσινες ελιές δίνουν λιγότερο λάδι, γι' αυτό το αγουρέλαιο βγαίνει σε μικρότερες ποσότητες. Το λάδι τους όμως είναι πιο πλούσιο σε φαινολικά συστατικά, και αυτά του δίνουν την πικράδα, την πικάντικη αίσθηση στον λαιμό και τα έντονα πράσινα αρώματα, όπως φρεσκοκομμένο χορτάρι ή αγκινάρα.",
+            "Όσο ο καρπός ωριμάζει, το λάδι γίνεται πιο γλυκό και στρογγυλό. Αν η συγκομιδή γίνει υπερβολικά νωρίς, το λάδι μπορεί να βγει πολύ σκληρό. Κανένα δεν είναι «σωστό»: είναι θέμα γούστου."
+          ],
+          "en": [
+            "Green olives give less oil, which is why agourelaio comes in smaller quantities. Their oil, however, is richer in phenolic compounds, which give it its bitterness, the peppery feel in the throat and intense green aromas such as cut grass or artichoke.",
+            "As the fruit ripens, the oil becomes sweeter and rounder. If the harvest is too early, the oil can turn out harsh. Neither is “right”: it is a matter of taste."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Το πράσινο χρώμα δεν είναι βαθμός",
+          "en": "Green is not a grade"
+        },
+        "paragraphs": {
+          "el": [
+            "Το αγουρέλαιο συχνά έχει πιο πράσινο χρώμα, αλλά το χρώμα δεν λέει τίποτα για την ποιότητα. Στις επίσημες γευσιγνωσίες το λάδι δοκιμάζεται σε σκούρα ποτήρια, ακριβώς για να μην επηρεάζει το χρώμα την κρίση."
+          ],
+          "en": [
+            "Agourelaio is often greener, but colour says nothing about quality. In official tastings the oil is tasted in dark glasses precisely so that colour does not influence the verdict."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Τι μπορεί να γράφει η ετικέτα",
+          "en": "What the label may say"
+        },
+        "paragraphs": {
+          "el": [
+            "Η ΕΕ επιτρέπει έναν συγκεκριμένο ισχυρισμό υγείας: ότι τα πολυφαινόλια του ελαιολάδου συμβάλλουν στην προστασία των λιπιδίων του αίματος από το οξειδωτικό στρες. Επιτρέπεται μόνο για λάδι με τουλάχιστον 5 mg υδροξυτυροσόλης και παραγώγων της ανά 20 g, και η ετικέτα πρέπει να εξηγεί ότι το όφελος προκύπτει με 20 g λάδι την ημέρα.",
+            "Ένα λάδι πρώιμης συγκομιδής έχει περισσότερες πιθανότητες να φτάνει αυτό το όριο, αλλά δεν είναι αυτόματο. Χωρίς εργαστηριακή ανάλυση, ο ισχυρισμός δεν πρέπει να γράφεται."
+          ],
+          "en": [
+            "The EU allows one specific health claim: that olive oil polyphenols contribute to the protection of blood lipids from oxidative stress. It is allowed only for oil with at least 5 mg of hydroxytyrosol and its derivatives per 20 g, and the label must explain that the benefit comes from 20 g of oil a day.",
+            "An early-harvest oil is more likely to reach that level, but it is not automatic. Without a lab analysis, the claim should not be made."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Πώς το χρησιμοποιείς και το φυλάς",
+          "en": "How to use and store it"
+        },
+        "paragraphs": {
+          "el": [
+            "Το αγουρέλαιο δείχνει τον χαρακτήρα του ωμό: σε ψωμί, σε όσπρια, σε μια [χωριάτικη σαλάτα](/cookbook/horiatiki). Φύλαξέ το σε δροσερό, σκοτεινό μέρος, με το καπάκι κλειστό, και κατανάλωσέ το μέσα σε λίγες εβδομάδες έως δύο μήνες από το άνοιγμα, για να κρατήσει τη φρεσκάδα του.",
+            "Η [Κορωνέικη](/guide/koroneiki) είναι από τις πιο αγαπημένες ποικιλίες για αγουρέλαιο στην Ελλάδα."
+          ],
+          "en": [
+            "Agourelaio shows its character raw: on bread, over pulses, in a [Greek village salad](/cookbook/horiatiki). Keep it somewhere cool and dark, with the cap closed, and use it within a few weeks to two months of opening to keep it fresh.",
+            "[Koroneiki](/guide/koroneiki) is one of the favourite varieties for agourelaio in Greece."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Η Ellaina",
+          "en": "About Ellaina"
+        },
+        "paragraphs": {
+          "el": [
+            "Το λάδι που διαθέτουμε σήμερα είναι εξαιρετικό παρθένο από πρώιμη συγκομιδή, με εργαστηριακή ανάλυση. Δες το στη [φιάλη των 500 ml](/shop/500ml) ή, για την επιχείρησή σου, στη [χονδρική](/b2b/wholesale)."
+          ],
+          "en": [
+            "The oil we offer today is an early-harvest extra virgin with a lab analysis. See it in the [500 ml bottle](/shop/500ml) or, for your business, on our [wholesale page](/b2b/wholesale)."
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "el": "Είναι το αγουρέλαιο καλύτερο από το απλό ελαιόλαδο;",
+          "en": "Is agourelaio better than regular olive oil?"
+        },
+        "a": {
+          "el": "Δεν είναι καλύτερο, είναι διαφορετικό: πιο έντονο και πιο πικρό. Η ποιότητα κρίνεται από την κατηγορία και τη φρεσκάδα.",
+          "en": "It is not better, it is different: more intense and more bitter. Quality is judged by the category and freshness."
+        }
+      },
+      {
+        "q": {
+          "el": "Γιατί το αγουρέλαιο τσούζει στον λαιμό;",
+          "en": "Why does agourelaio sting in the throat?"
+        },
+        "a": {
+          "el": "Λόγω των φαινολικών συστατικών, που είναι περισσότερα στις πράσινες ελιές. Δεν είναι ελάττωμα.",
+          "en": "Because of phenolic compounds, which are higher in green olives. It is not a fault."
+        }
+      },
+      {
+        "q": {
+          "el": "Σημαίνει το πράσινο χρώμα καλύτερο λάδι;",
+          "en": "Does a green colour mean better oil?"
+        },
+        "a": {
+          "el": "Όχι. Το χρώμα δεν είναι δείκτης ποιότητας, γι' αυτό οι γευσιγνώστες χρησιμοποιούν σκούρα ποτήρια.",
+          "en": "No. Colour is not a quality indicator, which is why tasters use dark glasses."
+        }
+      },
+      {
+        "q": {
+          "el": "Υπάρχει νομικός ορισμός για το αγουρέλαιο;",
+          "en": "Is there a legal definition of agourelaio?"
+        },
+        "a": {
+          "el": "Όχι. Ο νόμος ορίζει την κατηγορία του λαδιού και τη χρονιά συγκομιδής, όχι τον όρο «αγουρέλαιο».",
+          "en": "No. The law defines the oil's category and harvest year, not the term “agourelaio”."
+        }
+      }
+    ]
+  },
+  {
+    "id": "choose-extra-virgin",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "eyebrow": {
+      "el": "Οδηγός",
+      "en": "Guide"
+    },
+    "title": {
+      "el": "Πώς διαλέγω εξαιρετικό παρθένο ελαιόλαδο",
+      "en": "How to choose extra virgin olive oil"
+    },
+    "metaTitle": {
+      "el": "Πώς Διαλέγω Εξαιρετικό Παρθένο Ελαιόλαδο | Ellaina",
+      "en": "How to Choose Extra Virgin Olive Oil | Ellaina"
+    },
+    "metaDescription": {
+      "el": "Τι σημαίνει «εξαιρετικό παρθένο», τι πρέπει να γράφει η ετικέτα, τι είναι η οξύτητα, ΠΟΠ και ΠΓΕ, και οι μύθοι για το χρώμα και το «light» ελαιόλαδο.",
+      "en": "What “extra virgin” means, what the label must say, what acidity is, PDO and PGI, and the myths about colour and “light” olive oil. A practical guide."
+    },
+    "lede": {
+      "el": "Στο ράφι όλα τα μπουκάλια μοιάζουν ίδια. Λίγα πράγματα όμως αρκούν για να ξέρεις τι αγοράζεις.",
+      "en": "On the shelf every bottle looks the same. A few things, though, are enough to know what you are buying."
+    },
+    "sections": [
+      {
+        "heading": {
+          "el": "Τι σημαίνει «εξαιρετικό παρθένο»",
+          "en": "What “extra virgin” means"
+        },
+        "paragraphs": {
+          "el": [
+            "Το εξαιρετικό παρθένο είναι η ανώτερη κατηγορία ελαιολάδου. Βγαίνει από ελιές μόνο με μηχανικά μέσα, χωρίς χημική επεξεργασία. Για να έχει αυτό το όνομα, πρέπει να περάσει δύο ελέγχους.",
+            "Ο πρώτος είναι η εργαστηριακή ανάλυση: οξύτητα έως 0,8%, υπεροξείδια έως 20 και όρια σε άλλους δείκτες φρεσκάδας και καθαρότητας. Ο δεύτερος είναι η γευσιγνωσία από εκπαιδευμένη ομάδα: το λάδι πρέπει να έχει φρουτώδη γεύση και κανένα ελάττωμα. Τι προσφέρει το ελαιόλαδο στη διατροφή θα το βρεις στα [οφέλη του ελαιολάδου](/benefits)."
+          ],
+          "en": [
+            "Extra virgin is the top category of olive oil. It is made from olives by mechanical means only, with no chemical processing. To carry the name, it must pass two tests.",
+            "The first is a lab analysis: acidity of up to 0.8%, peroxides of up to 20 and limits on other freshness and purity markers. The second is a tasting by a trained panel: the oil must taste fruity and have no defects at all. For what olive oil brings to your diet, see the [benefits of olive oil](/benefits)."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Τι γράφει η ετικέτα",
+          "en": "What the label tells you"
+        },
+        "paragraphs": {
+          "el": [
+            "Κάθε εξαιρετικό παρθένο πρέπει να γράφει την κατηγορία του και την προέλευσή του, π.χ. «Ελλάδα» ή «χαρμάνι ελαιολάδων της ΕΕ». Η προέλευση σημαίνει πού μαζεύτηκαν οι ελιές και πού είναι το ελαιοτριβείο. Πρέπει επίσης να γράφει να φυλάσσεται μακριά από φως και ζέστη.",
+            "Η χρονιά συγκομιδής είναι προαιρετική, αλλά αν υπάρχει είναι χρήσιμη πληροφορία. Οι φράσεις «ψυχρή εκχύλιση» και «πρώτη ψυχρή πίεση» επιτρέπονται μόνο όταν το λάδι βγήκε κάτω από 27 °C. Αν η ετικέτα γράφει οξύτητα, πρέπει να γράφει και άλλους δείκτες ποιότητας δίπλα της."
+          ],
+          "en": [
+            "Every extra virgin must state its category and its origin, for example “Greece” or “blend of EU olive oils”. Origin means where the olives were harvested and where the mill is. It must also say to keep the oil away from light and heat.",
+            "The harvest year is optional, but useful when it is there. The phrases “cold extraction” and “first cold pressing” are allowed only when the oil was made below 27 °C. If the label gives the acidity, it must give other quality values next to it."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Οξύτητα: αριθμός, όχι γεύση",
+          "en": "Acidity: a number, not a taste"
+        },
+        "paragraphs": {
+          "el": [
+            "Η οξύτητα μετριέται στο εργαστήριο και δείχνει πόσο καλή ήταν η κατάσταση των ελιών. Δεν τη νιώθεις στο στόμα. Το «κάψιμο» στον λαιμό δεν είναι οξύτητα, είναι τα φαινολικά συστατικά του φρέσκου λαδιού. Χαμηλότερη οξύτητα είναι καλό σημάδι, αλλά δεν είναι το μόνο."
+          ],
+          "en": [
+            "Acidity is measured in the lab and shows how sound the olives were. You cannot taste it. The sting in the throat is not acidity, it is the phenolic compounds of fresh oil. Lower acidity is a good sign, but it is not the only one."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "ΠΟΠ και ΠΓΕ",
+          "en": "PDO and PGI"
+        },
+        "paragraphs": {
+          "el": [
+            "Η Προστατευόμενη Ονομασία Προέλευσης (ΠΟΠ) σημαίνει ότι όλα τα στάδια, από τις ελιές μέχρι το λάδι, γίνονται στη συγκεκριμένη περιοχή, με συγκεκριμένους κανόνες. Η Προστατευόμενη Γεωγραφική Ένδειξη (ΠΓΕ) ζητά τουλάχιστον ένα στάδιο στην περιοχή, αν και για το ελαιόλαδο συνήθως ζητούνται τοπικές ελιές και τοπικό ελαιοτριβείο. Δες για παράδειγμα την [Κρήτη](/guide/kriti), την [Καλαμάτα](/guide/kalamata) και τη [Λέσβο](/guide/lesvos)."
+          ],
+          "en": [
+            "A Protected Designation of Origin (PDO) means every stage, from olives to oil, happens in the named area under set rules. A Protected Geographical Indication (PGI) requires at least one stage there, although for olive oil local olives and a local mill are usually required. See for example [Crete](/guide/kriti), [Kalamata](/guide/kalamata) and [Lesvos](/guide/lesvos)."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Δύο μύθοι",
+          "en": "Two myths"
+        },
+        "paragraphs": {
+          "el": [
+            "Το χρώμα δεν δείχνει ποιότητα: ένα πράσινο λάδι δεν είναι απαραίτητα καλύτερο από ένα χρυσαφένιο. Και το «light» ελαιόλαδο δεν έχει λιγότερες θερμίδες. Το «light» αφορά την ήπια γεύση και το ανοιχτό χρώμα, και συνήθως είναι μείγμα ραφιναρισμένου και παρθένου ελαιολάδου, όχι εξαιρετικό παρθένο."
+          ],
+          "en": [
+            "Colour does not show quality: a green oil is not necessarily better than a golden one. And “light” olive oil has no fewer calories. “Light” refers to a mild taste and pale colour, and it is usually a blend of refined and virgin olive oil, not extra virgin."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Πώς το φυλάς",
+          "en": "How to store it"
+        },
+        "paragraphs": {
+          "el": [
+            "Οι εχθροί του λαδιού είναι το φως, η ζέστη και ο αέρας. Φύλαξέ το σε σκούρο μπουκάλι ή τενεκέ, σε ντουλάπι μακριά από την κουζίνα, με το καπάκι κλειστό. Από τη στιγμή που ανοίγει, καλό είναι να τελειώνει μέσα σε λίγες εβδομάδες έως δύο μήνες. Για το πιο έντονο λάδι της χρονιάς, δες το [αγουρέλαιο](/guide/agourelaio)."
+          ],
+          "en": [
+            "Oil's enemies are light, heat and air. Keep it in a dark bottle or tin, in a cupboard away from the stove, with the cap closed. Once opened, it is best finished within a few weeks to two months. For the most intense oil of the year, see [agourelaio](/guide/agourelaio)."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "el": "Η Ellaina",
+          "en": "About Ellaina"
+        },
+        "paragraphs": {
+          "el": [
+            "Το λάδι που διαθέτουμε σήμερα είναι εξαιρετικό παρθένο από Κορωνέικη, ψυχρής έκθλιψης, με οξύτητα 0,24% και εργαστηριακή ανάλυση. Δες το στη [φιάλη των 500 ml](/shop/500ml) ή, για την επιχείρησή σου, στη [χονδρική](/b2b/wholesale)."
+          ],
+          "en": [
+            "The oil we offer today is Koroneiki extra virgin, cold pressed, with an acidity of 0.24% and a lab analysis. See it in the [500 ml bottle](/shop/500ml) or, for your business, on our [wholesale page](/b2b/wholesale)."
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "el": "Ποια οξύτητα πρέπει να έχει το εξαιρετικό παρθένο;",
+          "en": "What acidity should extra virgin have?"
+        },
+        "a": {
+          "el": "Έως 0,8%. Πολλά καλά λάδια έχουν πολύ χαμηλότερη.",
+          "en": "Up to 0.8%. Many good oils are well below that."
+        }
+      },
+      {
+        "q": {
+          "el": "Μπορώ να καταλάβω την οξύτητα από τη γεύση;",
+          "en": "Can I taste acidity?"
+        },
+        "a": {
+          "el": "Όχι. Η οξύτητα μετριέται μόνο στο εργαστήριο. Το πικάντικο που νιώθεις είναι τα φαινολικά συστατικά.",
+          "en": "No. Acidity is measured only in the lab. The pepperiness you feel comes from phenolic compounds."
+        }
+      },
+      {
+        "q": {
+          "el": "Έχει το light ελαιόλαδο λιγότερες θερμίδες;",
+          "en": "Does light olive oil have fewer calories?"
+        },
+        "a": {
+          "el": "Όχι. Έχει τις ίδιες θερμίδες, απλώς πιο ήπια γεύση.",
+          "en": "No. It has the same calories, just a milder taste."
+        }
+      },
+      {
+        "q": {
+          "el": "Πόσο κρατάει το ελαιόλαδο αφού ανοίξει;",
+          "en": "How long does olive oil keep once opened?"
+        },
+        "a": {
+          "el": "Καλύτερα να καταναλώνεται μέσα σε λίγες εβδομάδες έως δύο μήνες, κλειστό, σε δροσερό και σκοτεινό μέρος.",
+          "en": "Best used within a few weeks to two months, closed, somewhere cool and dark."
         }
       }
     ]
