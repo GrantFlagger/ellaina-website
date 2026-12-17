@@ -31,7 +31,7 @@ export const GUIDES: Guide[] = [
   {
     id: "lianolia",
     published: "2026-12-14",
-    updated: "2026-12-14",
+    updated: "2026-12-17",
     eyebrow: { el: "Οδηγός ποικιλίας", en: "Variety guide" },
     title: {
       el: "Τι είναι η Λιανολιά; Η ελιά του Ιονίου και της Πρέβεζας",
@@ -128,11 +128,13 @@ export const GUIDES: Guide[] = [
         heading: { el: "Η Λιανολιά και η Ellaina", en: "Lianolia and Ellaina" },
         paragraphs: {
           el: [
-            "Η Πρέβεζα είναι ο τόπος καταγωγής μας. Εκεί η Ellaina έχει τη δική της παραγωγή ελαιολάδου από Λιανολιά — την ειδικότητά μας. Παράλληλα συνεργαζόμαστε με παραγωγούς από όλη την Ελλάδα για το ελαιόλαδο που θα βρεις σήμερα στο [κατάστημα](/shop).",
+            "Η Πρέβεζα είναι ο τόπος καταγωγής μας. Ο ελαιώνας μας εκεί υπάρχει από το 1895, και τα περισσότερα δέντρα του φυτεύτηκαν το 1930. Ανάμεσά τους είναι περίπου εκατό ρίζες Λιανολιάς, που σήμερα τις φροντίζουν δύο οικογένειες.",
+            "Από αυτές τις ελιές βγαίνει το δικό μας λάδι Λιανολιάς, η ειδικότητά μας. Παράλληλα συνεργαζόμαστε με επιλεγμένους παραγωγούς από όλη την Ελλάδα για το ελαιόλαδο που θα βρεις σήμερα στο [κατάστημα](/shop).",
             "Το λάδι Λιανολιάς της δικής μας παραγωγής δεν διατίθεται ακόμα online. Αν σε ενδιαφέρει — για το σπίτι, για εστιατόριο ή για το ράφι σου — [γράψε μας](/contact) ή δες τη [χονδρική](/b2b/wholesale).",
           ],
           en: [
-            "Preveza is where our family comes from. That is where Ellaina has its own production of Lianolia olive oil — our specialty. Alongside it, we work with producers from all over Greece for the olive oil you will find in our [shop](/shop) today.",
+            "Preveza is where we come from. Our olive grove there dates from 1895, and most of its trees were planted in 1930. Among them are about a hundred Lianolia trees, which two families look after today.",
+            "Those olives give us our own Lianolia oil, our specialty. Alongside it, we work with selected producers from all over Greece for the olive oil you will find in our [shop](/shop) today.",
             "Our own Lianolia oil is not available online yet. If you are interested — for your home, your restaurant or your shelf — [write to us](/contact) or see our [wholesale page](/b2b/wholesale).",
           ],
         },

@@ -25,7 +25,7 @@ export default function ShopGuide() {
     <section className="bg-cream pb-24 dark:bg-night lg:pb-32">
       <JsonLd data={faqJsonLd(faq, lang)} />
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-        <section className="mb-12">
+        {PRODUCT_SIZES.length > 1 && <section className="mb-12">
           <h2 className={headingClass}>{t.sizesHeading}</h2>
           <div className="mt-3 h-px w-8 bg-secondary/50" />
           <ul className={`mt-4 flex list-disc flex-col gap-2 pl-5 ${bodyClass}`}>
@@ -36,7 +36,7 @@ export default function ShopGuide() {
               </li>
             ))}
           </ul>
-        </section>
+        </section>}
 
         <section className="mb-12">
           <h2 className={headingClass}>{t.oilHeading}</h2>

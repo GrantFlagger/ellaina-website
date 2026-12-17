@@ -37,7 +37,14 @@ export function dbProductToSize(p: DbProduct): ProductSize {
   };
 }
 
-export const PRODUCT_SIZES: ProductSize[] = [
+/**
+ * Products shown on the site (CEO, Dec 2026: only the 500 ml glass bottle for now).
+ * Pages, cards and the sitemap follow this list. When a size comes back, add its id
+ * here and remove its redirect in next.config.mjs.
+ */
+export const VISIBLE_PRODUCT_IDS = ["500ml"];
+
+const ALL_PRODUCT_SIZES: ProductSize[] = [
     {
     id:         "500ml",
     name:       { el: "Καθημερινή Επιλογή", en: "Everyday Choice" },
@@ -75,3 +82,5 @@ export const PRODUCT_SIZES: ProductSize[] = [
     image:      "/images/ellaina_can.png",
   },
 ];
+
+export const PRODUCT_SIZES = ALL_PRODUCT_SIZES.filter((p) => VISIBLE_PRODUCT_IDS.includes(p.id));

@@ -7,7 +7,7 @@ export { default } from "@/app/(el)/page";
 export const metadata: Metadata = pageMetadata({
   lang: "en",
   title: "Ellaina — Greek Extra Virgin Olive Oil",
-  description: "Koroneiki extra virgin olive oil from Greece. Cold pressed, acidity 0.24%, certified by an accredited laboratory. Available in 500 ml, 750 ml and 5 L.",
+  description: "Koroneiki extra virgin olive oil from Greece. Cold pressed, acidity 0.24%, certified by an accredited laboratory. In a 500 ml glass bottle.",
   path: "/",
   absoluteTitle: true,
 });

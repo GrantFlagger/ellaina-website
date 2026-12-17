@@ -7,7 +7,8 @@
  *   3. <Products />     — 4-card product grid with staggered fade-in
  *   4. <About />        — two-column brand story; text + image scroll reveal
  *   5. <Features />     — dark feature strip; 4 blocks with hover scale
- *   6. <Testimonials /> — auto-playing directional carousel
+ *   6. <Testimonials /> — off since Dec 2026: the quotes were placeholders. Bring it back
+ *      only with real customers who gave their permission.
  *   7. <Footer />       — 3-column footer with newsletter form
  *
  * HERO A/B: the video / 3D hero switch lives in components/HomeHero.tsx.
@@ -27,14 +28,13 @@ import HomeHero       from "@/components/HomeHero";
 import About          from "@/components/About";
 import Products       from "@/components/Products";
 import Features       from "@/components/Features";
-import Testimonials   from "@/components/Testimonials";
 import BottleFillAnimation from "@/components/BottleFillAnimation";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Ellaina — Εξαιρετικό Παρθένο Ελαιόλαδο από την Ελλάδα",
   description:
-    "Εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης ποικιλίας από την Ελλάδα. Ψυχρή έκθλιψη, οξύτητα 0,24%, πιστοποιημένο από εργαστήριο. Διαθέσιμο σε 500 ml, 750 ml, 5 L.",
+    "Εξαιρετικό παρθένο ελαιόλαδο Κορωνέικης ποικιλίας από την Ελλάδα. Ψυχρή έκθλιψη, οξύτητα 0,24%, πιστοποιημένο από εργαστήριο. Σε γυάλινη φιάλη 500 ml.",
   path: "/",
   absoluteTitle: true,
 });
@@ -48,7 +48,6 @@ export default function Home() {
         <Products />
         <About />
         <Features />
-        <Testimonials />
       </main>
     </PageTransition>
   );

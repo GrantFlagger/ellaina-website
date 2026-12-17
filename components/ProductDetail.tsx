@@ -227,6 +227,7 @@ export default function ProductDetail({ size }: { size: ProductSize }) {
       </section>
 
       {/* Other sizes — prev/next style navigation between the three products */}
+      {PRODUCT_SIZES.length > 1 && (
       <section className="bg-white dark:bg-night-surface py-16 lg:py-20 border-y border-light/70 dark:border-white/8">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 flex items-center justify-between">
@@ -282,6 +283,7 @@ export default function ProductDetail({ size }: { size: ProductSize }) {
           </div>
         </div>
       </section>
+      )}
 
       {/* Chemical Analysis */}
       <section id="chemical-analysis" className="bg-cream dark:bg-night py-20 lg:py-28">

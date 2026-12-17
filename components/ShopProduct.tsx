@@ -52,7 +52,7 @@ export default function ShopProduct() {
       </motion.div>
 
       <motion.div
-        className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3"
+        className={PRODUCT_SIZES.length === 1 ? "mx-auto grid max-w-sm grid-cols-1" : "grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3"}
         variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.12 } } }}
         initial="hidden"
         animate="visible"

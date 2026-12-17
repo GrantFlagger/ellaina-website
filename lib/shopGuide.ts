@@ -27,7 +27,7 @@ export const SHOP_GUIDE: Record<
       "5L": "για μεγάλη οικογένεια ή επαγγελματική κουζίνα.",
     },
     oilHeading: "Τι λάδι είναι",
-    oil: "Και στα τρία μεγέθη θα βρεις εξαιρετικό παρθένο ελαιόλαδο ποικιλίας Κορωνέικης, ψυχρής έκθλιψης, με οξύτητα 0,24% και εργαστηριακή ανάλυση. Οι ελιές μαζεύονται νωρίς στη σεζόν και με το χέρι. Σε κάθε σελίδα προϊόντος υπάρχουν η χημική ανάλυση και τα διατροφικά στοιχεία.",
+    oil: "Μέσα στη φιάλη θα βρεις εξαιρετικό παρθένο ελαιόλαδο ποικιλίας Κορωνέικης, ψυχρής έκθλιψης, με οξύτητα 0,24% και εργαστηριακή ανάλυση. Οι ελιές μαζεύονται νωρίς στη σεζόν και με το χέρι. Στη σελίδα του προϊόντος υπάρχουν η χημική ανάλυση και τα διατροφικά στοιχεία.",
     faqHeading: "Συχνές ερωτήσεις",
     faq: [
       {
@@ -41,8 +41,8 @@ export const SHOP_GUIDE: Record<
         onlyWhile: "open",
       },
       {
-        q: "Πώς φυλάω το δοχείο των 5 λίτρων;",
-        a: "Κλειστό, σε σκιερό και δροσερό μέρος. Βάζε λίγο λίγο σε μικρότερο σκούρο μπουκάλι για κάθε μέρα. Δες περισσότερα στα [οφέλη του ελαιολάδου](/benefits).",
+        q: "Πώς φυλάω το ελαιόλαδο;",
+        a: "Με το καπάκι κλειστό, σε σκιερό και δροσερό μέρος, μακριά από τα μάτια της κουζίνας και τον φούρνο. Δες περισσότερα στα [οφέλη του ελαιολάδου](/benefits).",
       },
       {
         q: "Συνεργάζεστε με καταστήματα και εστιατόρια;",
@@ -59,7 +59,7 @@ export const SHOP_GUIDE: Record<
       "5L": "for a large family or a professional kitchen.",
     },
     oilHeading: "About the oil",
-    oil: "All three sizes hold Koroneiki extra virgin olive oil, cold pressed, with an acidity of 0.24% and a lab analysis. The olives are picked early in the season and by hand. Each product page has the chemical analysis and the nutrition facts.",
+    oil: "The bottle holds Koroneiki extra virgin olive oil, cold pressed, with an acidity of 0.24% and a lab analysis. The olives are picked early in the season and by hand. The product page has the chemical analysis and the nutrition facts.",
     faqHeading: "Frequently asked questions",
     faq: [
       {
@@ -73,8 +73,8 @@ export const SHOP_GUIDE: Record<
         onlyWhile: "open",
       },
       {
-        q: "How do I store the 5-litre tin?",
-        a: "Closed, in a cool place out of the light. Decant a little at a time into a smaller dark bottle for daily use. See more under [olive oil benefits](/benefits).",
+        q: "How do I store the oil?",
+        a: "With the cap closed, in a cool place out of the light, away from the hob and the oven. See more under [olive oil benefits](/benefits).",
       },
       {
         q: "Do you work with shops and restaurants?",
