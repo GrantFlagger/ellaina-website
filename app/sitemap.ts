@@ -28,12 +28,14 @@ const CONTENT_UPDATED = new Date("2026-12-14");
 
 // Static pages changed after CONTENT_UPDATED.
 const ROUTE_UPDATED: Record<string, string> = {
-  "/shop": "2026-12-17",
+  "": "2026-12-18",
+  "/about": "2026-12-18",
+  "/shop": "2026-12-18",
   "/benefits": "2026-12-15",
   "/cookbook": "2026-12-15",
-  "/b2b": "2026-12-17",
-  "/b2b/wholesale": "2026-12-17",
-  "/b2b/restaurants": "2026-12-17",
+  "/b2b": "2026-12-18",
+  "/b2b/wholesale": "2026-12-18",
+  "/b2b/restaurants": "2026-12-18",
 };
 
 type Entry = { path: string; lastModified: Date };
