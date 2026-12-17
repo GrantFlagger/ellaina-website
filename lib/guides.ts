@@ -1,7 +1,8 @@
 /*
  * Educational guides (/guide). General, verifiable facts about Greek olive
- * varieties and regions only — never product claims (acidity, harvest, price)
- * and never a region claim about the traded oil. See .claude/CLAUDE.md.
+ * varieties and regions only. Product facts (e.g. the 0.24% acidity) appear only in the
+ * closing "and Ellaina" section and only when the owner has confirmed them; never a
+ * harvest, price or region claim about the traded oil. See .claude/CLAUDE.md.
  *
  * Paragraph text may contain inline links written as [text](/path).
  */
@@ -192,8 +193,8 @@ export const GUIDES: Guide[] = [
       "en": "What Koroneiki is, where it grows, what its oil tastes like and what changes when it is picked early. A plain guide to Greece's most common olive variety."
     },
     "lede": {
-      "el": "Μικρός καρπός, πολύ λάδι και μια γεύση που ξεχωρίζει. Η Κορωνέικη είναι η ελιά που συναντάς στους περισσότερους ελαιώνες της Ελλάδας για λάδι — και πολύ πιθανόν στο μπουκάλι της κουζίνας σου.",
-      "en": "Small fruit, plenty of oil and a taste that stands out. Koroneiki is the olive you find in most of Greece's groves grown for oil — and very likely in the bottle in your kitchen."
+      "el": "Μικρός καρπός, πολύ λάδι και μια γεύση που ξεχωρίζει. Η Κορωνέικη είναι η ελιά που συναντάς σε πάρα πολλούς ελαιώνες της Ελλάδας για λάδι — και πολύ πιθανόν στο μπουκάλι της κουζίνας σου.",
+      "en": "Small fruit, plenty of oil and a taste that stands out. Koroneiki is the olive you find in olive groves all over Greece — and very likely in the bottle in your kitchen."
     },
     "sections": [
       {
@@ -219,11 +220,11 @@ export const GUIDES: Guide[] = [
         },
         "paragraphs": {
           "el": [
-            "Η καρδιά της Κορωνέικης είναι η Πελοπόννησος και η Κρήτη, με τους ζεστούς, ξηρούς χειμώνες τους. Το δέντρο αντέχει πολύ καλά την ξηρασία και τον αέρα, αλλά όχι το έντονο κρύο. Γι' αυτό ευδοκιμεί στον νότο και λιγότερο σε ψυχρότερες, ορεινές περιοχές.",
+            "Η καρδιά της Κορωνέικης είναι η Πελοπόννησος και η Κρήτη, με το ζεστό, ξηρό κλίμα τους. Το δέντρο αντέχει πολύ καλά την ξηρασία, αλλά όχι το έντονο κρύο. Γι' αυτό ευδοκιμεί στον νότο και λιγότερο σε ψυχρότερες, ορεινές περιοχές.",
             "Η Κορωνέικη έχει ταξιδέψει και έξω από την Ελλάδα. Καλλιεργείται σήμερα, μεταξύ άλλων, στην Αυστραλία, στις Ηνωμένες Πολιτείες, στη Χιλή, στην Ισπανία, στην Ιταλία και στην Τυνησία, συχνά σε πυκνούς σύγχρονους ελαιώνες."
           ],
           "en": [
-            "The heartland of Koroneiki is the Peloponnese and Crete, with their warm, dry climate. The tree copes very well with drought and wind, but not with hard frost. That is why it thrives in the south and less so in colder, mountain areas.",
+            "The heartland of Koroneiki is the Peloponnese and Crete, with their warm, dry climate. The tree copes very well with drought, but not with hard frost. That is why it thrives in the south and less so in colder, mountain areas.",
             "Koroneiki has also travelled beyond Greece. Today it is grown in Australia, the United States, Chile, Spain, Italy and Tunisia, among other countries, often in dense modern groves."
           ]
         }
@@ -295,7 +296,7 @@ export const GUIDES: Guide[] = [
         },
         "paragraphs": {
           "el": [
-            "Το ελαιόλαδο που διαθέτουμε σήμερα είναι εξαιρετικό παρθένο από Κορωνέικη, ψυχρής έκθλιψης, με οξύτητα 0,24% και εργαστηριακή ανάλυση. Το βρίσκουμε μέσα από επιλεγμένους παραγωγούς. Δες το στη [φιάλη των 500 ml](/shop/500ml) ή, αν το θέλεις για την επιχείρησή σου, στη [χονδρική](/b2b/wholesale)."
+            "Το ελαιόλαδο που διαθέτουμε σήμερα είναι εξαιρετικό παρθένο από Κορωνέικη, ψυχρής έκθλιψης, με οξύτητα 0,24% και εργαστηριακή ανάλυση. Το προμηθευόμαστε από επιλεγμένους παραγωγούς. Δες το στη [φιάλη των 500 ml](/shop/500ml) ή, αν το θέλεις για την επιχείρησή σου, στη [χονδρική](/b2b/wholesale)."
           ],
           "en": [
             "The olive oil we offer today is Koroneiki extra virgin, cold pressed, with an acidity of 0.24% and a lab analysis. We source it from selected producers. See it in the [500 ml bottle](/shop/500ml) or, for your business, on our [wholesale page](/b2b/wholesale)."
