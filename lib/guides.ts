@@ -560,10 +560,10 @@ export const GUIDES: Guide[] = [
         },
         "paragraphs": {
           "el": [
-            "Η Μεσσηνία είναι από τις πιο σημαντικές ελαιοπαραγωγικές περιοχές της χώρας. Εκεί βρίσκεται και η Κορώνη, από την οποία πιθανότατα πήρε το όνομά της η Κορωνέικη. Η γειτονική Λακωνία και η Αργολίδα έχουν δικές τους ΠΟΠ, αλλά είναι διαφορετικές ονομασίες."
+            "Η Μεσσηνία είναι από τις πιο σημαντικές ελαιοπαραγωγικές περιοχές της χώρας. Εκεί βρίσκεται και η Κορώνη, από την οποία πιθανότατα πήρε το όνομά της η Κορωνέικη. Η γειτονική Λακωνία και η Αργολίδα έχουν δικές τους προστατευόμενες ονομασίες, αλλά είναι διαφορετικές."
           ],
           "en": [
-            "Messinia is one of the most important olive oil regions in the country. It is also home to Koroni, the town Koroneiki most likely takes its name from. Neighbouring Laconia and Argolida have PDOs of their own, but those are different names."
+            "Messinia is one of the most important olive oil regions in the country. It is also home to Koroni, the town Koroneiki most likely takes its name from. Neighbouring Laconia and Argolida have protected names of their own, but those are different."
           ]
         }
       },
